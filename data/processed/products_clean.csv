@@ -1,0 +1,13 @@
+product_id,product_name,category,unit_price
+PROD001,Laptop,Computers,85000
+PROD002,Smartphone,Phones,45000
+PROD003,Tablet,Computers,32000
+PROD004,Headphones,Accessories,6500
+PROD005,Smartwatch,Accessories,12000
+PROD006,Monitor,Computers,28000
+PROD007,Keyboard,Accessories,3500
+PROD008,Mouse,Accessories,1800
+PROD009,Printer,Office Equipment,22000
+PROD010,Router,Networking,5500
+PROD011,Speaker,Accessories,8000
+PROD012,Power Bank,Accessories,4000

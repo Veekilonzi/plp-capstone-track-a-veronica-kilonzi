@@ -1,0 +1,16 @@
+table,issue,rows_affected,action_taken
+customers,Missing customer IDs,0,Removed records without customer IDs
+customers,Duplicate customer IDs,0,Kept the first occurrence of each customer
+customers,Invalid registration dates,0,Removed records with invalid registration dates
+products,Missing product IDs,0,Removed records without product IDs
+products,Duplicate product IDs,0,Kept the first occurrence of each product
+products,Missing or invalid product prices,0,Removed records with missing or non-positive prices
+transactions,Missing transaction IDs,0,Removed records without transaction IDs
+transactions,Duplicate transaction IDs,10,Kept the first occurrence of each transaction
+transactions,Missing or invalid order dates,0,Removed records with invalid order dates
+transactions,Missing or non-positive quantities,5,Removed records with invalid quantities
+transactions,Missing or non-positive unit prices,3,Removed records with invalid prices
+transactions,Missing branch,0,Replaced missing branch values with Unknown
+transactions,Missing sales_channel,15,Replaced missing sales_channel values with Unknown
+transactions,Missing payment_method,20,Replaced missing payment_method values with Unknown
+transactions,Invalid customer or product references,0,Removed transactions without matching customer and product records

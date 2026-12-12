@@ -1,0 +1,8 @@
+metric,value
+Channel A,Online
+Channel B,Social Media
+Mean spending A,323061.27
+Mean spending B,319638.64
+T-statistic,0.2087
+P-value,0.834711
+Significance level,0.05

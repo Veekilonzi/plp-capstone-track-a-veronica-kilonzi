@@ -1,0 +1,1495 @@
+customer_id,recency,frequency,monetary,county,acquisition_channel,R_score,F_score,M_score,RFM_score,segment
+CUST00001,338,5,323970.0,Kiambu,Walk-in,1,2,3,123,Potential Loyalists
+CUST00002,82,9,398300.0,Nakuru,Social Media,3,4,3,343,Champions
+CUST00003,201,1,6840.0,Nairobi,Social Media,1,1,1,111,Lost Customers
+CUST00004,166,6,92500.0,Mombasa,Online,2,3,1,231,At Risk
+CUST00005,89,6,404080.0,Mombasa,Online,2,3,3,233,At Risk
+CUST00006,64,10,496330.0,Mombasa,Online,3,4,4,344,Champions
+CUST00007,116,4,237650.0,Kiambu,Walk-in,2,1,2,212,Potential Loyalists
+CUST00008,51,9,645610.0,Nairobi,Walk-in,3,4,4,344,Champions
+CUST00009,138,5,242575.0,Mombasa,Online,2,2,2,222,Potential Loyalists
+CUST00010,6,10,734530.0,Kiambu,Social Media,4,4,4,444,Champions
+CUST00011,45,8,134525.0,Kiambu,Social Media,3,4,1,341,Loyal Customers
+CUST00012,61,3,50500.0,Nakuru,Social Media,3,1,1,311,Potential Loyalists
+CUST00013,209,4,140475.0,Nairobi,Walk-in,1,1,1,111,Lost Customers
+CUST00014,1,1,22000.0,Mombasa,Social Media,4,1,1,411,New Customers
+CUST00015,89,5,284575.0,Kiambu,Walk-in,2,2,3,223,Potential Loyalists
+CUST00016,84,5,195200.0,Uasin Gishu,Walk-in,3,2,2,322,Loyal Customers
+CUST00017,14,3,32975.0,Kisumu,Social Media,4,1,1,411,New Customers
+CUST00018,180,6,205850.0,Nairobi,Online,1,3,2,132,At Risk
+CUST00019,48,3,103200.0,Kiambu,Walk-in,3,1,1,311,Potential Loyalists
+CUST00020,53,6,411215.0,Nairobi,Online,3,3,3,333,Champions
+CUST00021,40,9,205600.0,Mombasa,Online,3,4,2,342,Loyal Customers
+CUST00022,22,7,270720.0,Mombasa,Online,4,3,2,432,Loyal Customers
+CUST00023,264,3,68750.0,Mombasa,Walk-in,1,1,1,111,Lost Customers
+CUST00024,37,3,88400.0,Nairobi,Walk-in,4,1,1,411,New Customers
+CUST00025,49,7,446000.0,Nairobi,Social Media,3,3,4,334,Champions
+CUST00026,249,4,78850.0,Kiambu,Online,1,1,1,111,Lost Customers
+CUST00027,268,6,481710.0,Nairobi,Referral,1,3,4,134,At Risk
+CUST00028,142,6,197200.0,Mombasa,Walk-in,2,3,2,232,At Risk
+CUST00029,129,2,66200.0,Nairobi,Walk-in,2,1,1,211,Potential Loyalists
+CUST00030,11,3,109500.0,Nakuru,Online,4,1,1,411,New Customers
+CUST00031,101,6,548500.0,Nairobi,Social Media,2,3,4,234,At Risk
+CUST00032,24,4,197200.0,Nairobi,Referral,4,1,2,412,New Customers
+CUST00033,230,3,360900.0,Kiambu,Walk-in,1,1,3,113,Lost Customers
+CUST00034,7,4,146525.0,Nairobi,Online,4,1,1,411,New Customers
+CUST00035,12,8,543570.0,Kiambu,Referral,4,4,4,444,Champions
+CUST00036,30,8,615865.0,Nairobi,Online,4,4,4,444,Champions
+CUST00037,5,6,441800.0,Kiambu,Walk-in,4,3,3,433,Champions
+CUST00038,155,6,114600.0,Mombasa,Walk-in,2,3,1,231,At Risk
+CUST00039,61,6,540350.0,Kisumu,Referral,3,3,4,334,Champions
+CUST00041,156,6,625900.0,Nairobi,Social Media,2,3,4,234,At Risk
+CUST00042,76,7,242700.0,Kisumu,Online,3,3,2,332,Loyal Customers
+CUST00043,227,5,237825.0,Nairobi,Walk-in,1,2,2,122,Potential Loyalists
+CUST00044,147,5,238600.0,Nakuru,Social Media,2,2,2,222,Potential Loyalists
+CUST00045,110,5,146075.0,Nairobi,Online,2,2,1,221,Potential Loyalists
+CUST00046,51,4,131200.0,Kiambu,Walk-in,3,1,1,311,Potential Loyalists
+CUST00047,191,4,184225.0,Nairobi,Social Media,1,1,2,112,Lost Customers
+CUST00048,69,4,350935.0,Mombasa,Walk-in,3,1,3,313,Potential Loyalists
+CUST00049,73,7,184345.0,Nairobi,Social Media,3,3,2,332,Loyal Customers
+CUST00050,21,9,427550.0,Nakuru,Walk-in,4,4,3,443,Champions
+CUST00051,172,8,271125.0,Uasin Gishu,Referral,2,4,2,242,At Risk
+CUST00052,87,4,462050.0,Kiambu,Social Media,2,1,4,214,Potential Loyalists
+CUST00053,85,7,289200.0,Nakuru,Social Media,3,3,3,333,Champions
+CUST00054,74,4,114125.0,Uasin Gishu,Online,3,1,1,311,Potential Loyalists
+CUST00055,210,3,373750.0,Nakuru,Walk-in,1,1,3,113,Lost Customers
+CUST00056,13,4,175050.0,Nairobi,Walk-in,4,1,2,412,New Customers
+CUST00057,98,5,426700.0,Nairobi,Referral,2,2,3,223,Potential Loyalists
+CUST00058,303,5,213500.0,Kiambu,Online,1,2,2,122,Potential Loyalists
+CUST00059,214,6,385700.0,Nairobi,Walk-in,1,3,3,133,At Risk
+CUST00060,83,4,172850.0,Kisumu,Walk-in,3,1,2,312,Potential Loyalists
+CUST00061,128,9,475550.0,Kiambu,Online,2,4,4,244,At Risk
+CUST00062,37,8,436550.0,Nairobi,Walk-in,4,4,3,443,Champions
+CUST00063,13,9,885850.0,Kiambu,Online,4,4,4,444,Champions
+CUST00064,12,4,78800.0,Nairobi,Online,4,1,1,411,New Customers
+CUST00065,1,8,284225.0,Nairobi,Referral,4,4,3,443,Champions
+CUST00066,112,3,30595.0,Kisumu,Referral,2,1,1,211,Potential Loyalists
+CUST00067,219,3,273200.0,Mombasa,Walk-in,1,1,2,112,Lost Customers
+CUST00068,530,1,16000.0,Uasin Gishu,Referral,1,1,1,111,Lost Customers
+CUST00069,113,7,170875.0,Uasin Gishu,Online,2,3,2,232,At Risk
+CUST00070,227,7,413900.0,Kiambu,Online,1,3,3,133,At Risk
+CUST00071,80,3,304300.0,Kiambu,Walk-in,3,1,3,313,Potential Loyalists
+CUST00072,14,5,249165.0,Kisumu,Referral,4,2,2,422,Loyal Customers
+CUST00073,43,5,170300.0,Kiambu,Social Media,3,2,2,322,Loyal Customers
+CUST00074,129,3,28100.0,Mombasa,Social Media,2,1,1,211,Potential Loyalists
+CUST00075,137,6,459550.0,Uasin Gishu,Referral,2,3,4,234,At Risk
+CUST00076,311,8,558800.0,Kiambu,Walk-in,1,4,4,144,At Risk
+CUST00077,204,5,106320.0,Kiambu,Referral,1,2,1,121,Potential Loyalists
+CUST00078,29,6,193900.0,Nairobi,Online,4,3,2,432,Loyal Customers
+CUST00079,9,6,902500.0,Nairobi,Referral,4,3,4,434,Champions
+CUST00080,133,6,373210.0,Mombasa,Online,2,3,3,233,At Risk
+CUST00081,18,11,623125.0,Uasin Gishu,Online,4,4,4,444,Champions
+CUST00082,133,6,214375.0,Nakuru,Referral,2,3,2,232,At Risk
+CUST00083,81,7,239050.0,Kisumu,Social Media,3,3,2,332,Loyal Customers
+CUST00084,184,4,168040.0,Nakuru,Online,1,1,2,112,Lost Customers
+CUST00085,85,6,126550.0,Nakuru,Walk-in,3,3,1,331,Loyal Customers
+CUST00086,1,7,440300.0,Mombasa,Social Media,4,3,3,433,Champions
+CUST00087,199,5,222450.0,Nakuru,Referral,1,2,2,122,Potential Loyalists
+CUST00088,20,7,621000.0,Kiambu,Walk-in,4,3,4,434,Champions
+CUST00089,399,3,304700.0,Kiambu,Referral,1,1,3,113,Lost Customers
+CUST00090,495,3,339100.0,Uasin Gishu,Social Media,1,1,3,113,Lost Customers
+CUST00091,13,6,263175.0,Kiambu,Social Media,4,3,2,432,Loyal Customers
+CUST00092,104,7,221315.0,Nairobi,Online,2,3,2,232,At Risk
+CUST00093,128,2,12060.0,Nairobi,Walk-in,2,1,1,211,Potential Loyalists
+CUST00094,65,6,109650.0,Mombasa,Online,3,3,1,331,Loyal Customers
+CUST00095,128,6,920750.0,Nairobi,Social Media,2,3,4,234,At Risk
+CUST00096,176,3,55200.0,Uasin Gishu,Walk-in,1,1,1,111,Lost Customers
+CUST00097,74,4,204200.0,Kiambu,Social Media,3,1,2,312,Potential Loyalists
+CUST00098,293,6,128885.0,Mombasa,Referral,1,3,1,131,At Risk
+CUST00099,257,2,109725.0,Nairobi,Social Media,1,1,1,111,Lost Customers
+CUST00100,130,5,146500.0,Mombasa,Social Media,2,2,1,221,Potential Loyalists
+CUST00101,5,5,731600.0,Nairobi,Referral,4,2,4,424,Loyal Customers
+CUST00102,40,6,360300.0,Mombasa,Referral,3,3,3,333,Champions
+CUST00103,321,4,333375.0,Mombasa,Social Media,1,1,3,113,Lost Customers
+CUST00104,25,10,537050.0,Uasin Gishu,Walk-in,4,4,4,444,Champions
+CUST00105,233,5,296100.0,Mombasa,Online,1,2,3,123,Potential Loyalists
+CUST00106,166,7,235100.0,Nairobi,Walk-in,2,3,2,232,At Risk
+CUST00107,56,6,151450.0,Mombasa,Social Media,3,3,2,332,Loyal Customers
+CUST00108,80,4,529700.0,Nakuru,Social Media,3,1,4,314,Potential Loyalists
+CUST00109,10,3,399750.0,Mombasa,Referral,4,1,3,413,New Customers
+CUST00110,201,7,301500.0,Nairobi,Social Media,1,3,3,133,At Risk
+CUST00111,259,1,62700.0,Uasin Gishu,Online,1,1,1,111,Lost Customers
+CUST00112,28,10,586040.0,Nairobi,Referral,4,4,4,444,Champions
+CUST00113,173,5,236500.0,Kisumu,Referral,1,2,2,122,Potential Loyalists
+CUST00114,2,8,611500.0,Nakuru,Walk-in,4,4,4,444,Champions
+CUST00115,11,9,964500.0,Kiambu,Social Media,4,4,4,444,Champions
+CUST00116,51,11,639000.0,Kisumu,Referral,3,4,4,344,Champions
+CUST00117,124,4,328700.0,Nairobi,Online,2,1,3,213,Potential Loyalists
+CUST00118,273,4,665800.0,Nairobi,Referral,1,1,4,114,Lost Customers
+CUST00119,190,7,368825.0,Nairobi,Referral,1,3,3,133,At Risk
+CUST00120,92,5,246275.0,Kisumu,Walk-in,2,2,2,222,Potential Loyalists
+CUST00121,137,7,416500.0,Nairobi,Referral,2,3,3,233,At Risk
+CUST00122,46,7,222165.0,Nairobi,Social Media,3,3,2,332,Loyal Customers
+CUST00123,89,7,975300.0,Mombasa,Online,2,3,4,234,At Risk
+CUST00124,39,3,135975.0,Nairobi,Online,3,1,1,311,Potential Loyalists
+CUST00125,220,4,471350.0,Uasin Gishu,Social Media,1,1,4,114,Lost Customers
+CUST00126,108,6,380150.0,Kisumu,Walk-in,2,3,3,233,At Risk
+CUST00127,103,7,268625.0,Kisumu,Referral,2,3,2,232,At Risk
+CUST00128,182,6,467450.0,Kiambu,Social Media,1,3,4,134,At Risk
+CUST00129,128,3,254500.0,Uasin Gishu,Social Media,2,1,2,212,Potential Loyalists
+CUST00130,196,5,189500.0,Nairobi,Referral,1,2,2,122,Potential Loyalists
+CUST00131,185,6,378225.0,Kiambu,Social Media,1,3,3,133,At Risk
+CUST00132,87,3,191400.0,Kiambu,Walk-in,2,1,2,212,Potential Loyalists
+CUST00133,52,6,320095.0,Nakuru,Social Media,3,3,3,333,Champions
+CUST00134,410,1,12600.0,Nairobi,Online,1,1,1,111,Lost Customers
+CUST00135,176,4,178300.0,Kiambu,Referral,1,1,2,112,Lost Customers
+CUST00136,114,7,797675.0,Nairobi,Referral,2,3,4,234,At Risk
+CUST00137,505,1,20900.0,Uasin Gishu,Social Media,1,1,1,111,Lost Customers
+CUST00138,81,7,293325.0,Nairobi,Social Media,3,3,3,333,Champions
+CUST00139,203,4,57655.0,Kiambu,Online,1,1,1,111,Lost Customers
+CUST00140,43,7,357120.0,Kisumu,Walk-in,3,3,3,333,Champions
+CUST00141,158,4,587900.0,Kisumu,Walk-in,2,1,4,214,Potential Loyalists
+CUST00142,183,4,207600.0,Kisumu,Social Media,1,1,2,112,Lost Customers
+CUST00143,329,3,106275.0,Nairobi,Walk-in,1,1,1,111,Lost Customers
+CUST00144,134,5,94600.0,Nairobi,Online,2,2,1,221,Potential Loyalists
+CUST00145,168,8,453770.0,Kisumu,Walk-in,2,4,4,244,At Risk
+CUST00146,109,6,329800.0,Nakuru,Social Media,2,3,3,233,At Risk
+CUST00147,183,6,843600.0,Nairobi,Referral,1,3,4,134,At Risk
+CUST00148,271,3,149250.0,Kiambu,Online,1,1,2,112,Lost Customers
+CUST00149,40,7,821575.0,Kiambu,Social Media,3,3,4,334,Champions
+CUST00150,304,3,40300.0,Kiambu,Online,1,1,1,111,Lost Customers
+CUST00151,13,9,645400.0,Nairobi,Social Media,4,4,4,444,Champions
+CUST00152,163,4,40450.0,Kiambu,Walk-in,2,1,1,211,Potential Loyalists
+CUST00153,29,4,317500.0,Mombasa,Referral,4,1,3,413,New Customers
+CUST00154,37,1,1620.0,Kiambu,Social Media,4,1,1,411,New Customers
+CUST00155,38,8,116475.0,Kiambu,Walk-in,3,4,1,341,Loyal Customers
+CUST00156,72,3,37320.0,Kisumu,Walk-in,3,1,1,311,Potential Loyalists
+CUST00157,70,9,780950.0,Nakuru,Referral,3,4,4,344,Champions
+CUST00158,155,6,324250.0,Nakuru,Online,2,3,3,233,At Risk
+CUST00159,181,4,129425.0,Nakuru,Online,1,1,1,111,Lost Customers
+CUST00160,74,2,249850.0,Nakuru,Walk-in,3,1,2,312,Potential Loyalists
+CUST00161,179,6,386000.0,Uasin Gishu,Online,1,3,3,133,At Risk
+CUST00162,38,5,427400.0,Nairobi,Social Media,3,2,3,323,Loyal Customers
+CUST00163,39,7,371600.0,Kiambu,Referral,3,3,3,333,Champions
+CUST00164,154,4,177850.0,Uasin Gishu,Referral,2,1,2,212,Potential Loyalists
+CUST00165,55,8,540080.0,Kisumu,Online,3,4,4,344,Champions
+CUST00166,47,13,396150.0,Uasin Gishu,Walk-in,3,4,3,343,Champions
+CUST00167,131,8,651090.0,Mombasa,Online,2,4,4,244,At Risk
+CUST00168,90,8,174100.0,Kisumu,Online,2,4,2,242,At Risk
+CUST00169,203,4,248000.0,Nakuru,Referral,1,1,2,112,Lost Customers
+CUST00170,152,7,283700.0,Mombasa,Social Media,2,3,3,233,At Risk
+CUST00171,76,3,157800.0,Nairobi,Referral,3,1,2,312,Potential Loyalists
+CUST00172,204,3,299250.0,Uasin Gishu,Referral,1,1,3,113,Lost Customers
+CUST00173,71,5,364950.0,Nairobi,Walk-in,3,2,3,323,Loyal Customers
+CUST00174,68,4,119875.0,Kiambu,Online,3,1,1,311,Potential Loyalists
+CUST00175,10,5,434050.0,Uasin Gishu,Walk-in,4,2,3,423,Loyal Customers
+CUST00176,97,4,539300.0,Nakuru,Online,2,1,4,214,Potential Loyalists
+CUST00177,66,3,307400.0,Nairobi,Social Media,3,1,3,313,Potential Loyalists
+CUST00178,282,4,715500.0,Nakuru,Social Media,1,1,4,114,Lost Customers
+CUST00179,342,3,113250.0,Nakuru,Online,1,1,1,111,Lost Customers
+CUST00180,84,4,81320.0,Mombasa,Social Media,3,1,1,311,Potential Loyalists
+CUST00181,87,11,521825.0,Kisumu,Online,2,4,4,244,At Risk
+CUST00182,244,4,101530.0,Kiambu,Walk-in,1,1,1,111,Lost Customers
+CUST00183,116,8,1045620.0,Kisumu,Walk-in,2,4,4,244,At Risk
+CUST00184,131,9,408000.0,Nairobi,Walk-in,2,4,3,243,At Risk
+CUST00185,227,3,287250.0,Uasin Gishu,Walk-in,1,1,3,113,Lost Customers
+CUST00186,14,3,12770.0,Mombasa,Referral,4,1,1,411,New Customers
+CUST00187,39,2,52000.0,Uasin Gishu,Online,3,1,1,311,Potential Loyalists
+CUST00188,102,6,365625.0,Mombasa,Social Media,2,3,3,233,At Risk
+CUST00189,289,6,718800.0,Kisumu,Social Media,1,3,4,134,At Risk
+CUST00190,57,5,180325.0,Mombasa,Referral,3,2,2,322,Loyal Customers
+CUST00191,154,7,622900.0,Kisumu,Online,2,3,4,234,At Risk
+CUST00192,212,3,102400.0,Kiambu,Online,1,1,1,111,Lost Customers
+CUST00193,3,4,344750.0,Kiambu,Referral,4,1,3,413,New Customers
+CUST00194,52,3,519125.0,Nakuru,Referral,3,1,4,314,Potential Loyalists
+CUST00195,108,2,35275.0,Nakuru,Online,2,1,1,211,Potential Loyalists
+CUST00196,300,4,297900.0,Nakuru,Referral,1,1,3,113,Lost Customers
+CUST00197,4,8,497400.0,Kisumu,Referral,4,4,4,444,Champions
+CUST00198,160,8,511700.0,Kiambu,Social Media,2,4,4,244,At Risk
+CUST00199,403,4,104500.0,Nairobi,Online,1,1,1,111,Lost Customers
+CUST00200,350,2,121350.0,Nairobi,Referral,1,1,1,111,Lost Customers
+CUST00201,38,2,26000.0,Nairobi,Walk-in,3,1,1,311,Potential Loyalists
+CUST00202,26,2,265500.0,Mombasa,Online,4,1,2,412,New Customers
+CUST00203,43,7,206600.0,Mombasa,Online,3,3,2,332,Loyal Customers
+CUST00204,148,5,120400.0,Mombasa,Social Media,2,2,1,221,Potential Loyalists
+CUST00205,102,7,697225.0,Mombasa,Referral,2,3,4,234,At Risk
+CUST00206,40,2,20900.0,Uasin Gishu,Social Media,3,1,1,311,Potential Loyalists
+CUST00207,72,3,419300.0,Nairobi,Walk-in,3,1,3,313,Potential Loyalists
+CUST00208,6,9,445220.0,Kisumu,Walk-in,4,4,4,444,Champions
+CUST00209,25,10,878325.0,Mombasa,Online,4,4,4,444,Champions
+CUST00210,152,2,9825.0,Nairobi,Social Media,2,1,1,211,Potential Loyalists
+CUST00211,8,8,318425.0,Nakuru,Referral,4,4,3,443,Champions
+CUST00212,131,6,256950.0,Kiambu,Referral,2,3,2,232,At Risk
+CUST00213,115,5,630700.0,Nairobi,Online,2,2,4,224,Potential Loyalists
+CUST00214,114,2,14200.0,Uasin Gishu,Walk-in,2,1,1,211,Potential Loyalists
+CUST00215,216,3,26620.0,Nairobi,Referral,1,1,1,111,Lost Customers
+CUST00216,50,6,162000.0,Kisumu,Social Media,3,3,2,332,Loyal Customers
+CUST00217,39,6,636930.0,Kiambu,Online,3,3,4,334,Champions
+CUST00218,4,7,288400.0,Uasin Gishu,Walk-in,4,3,3,433,Champions
+CUST00219,59,5,181700.0,Kisumu,Walk-in,3,2,2,322,Loyal Customers
+CUST00220,126,7,272650.0,Nakuru,Referral,2,3,2,232,At Risk
+CUST00221,86,7,402300.0,Nairobi,Online,3,3,3,333,Champions
+CUST00222,34,8,885625.0,Uasin Gishu,Walk-in,4,4,4,444,Champions
+CUST00223,58,5,288000.0,Kisumu,Walk-in,3,2,3,323,Loyal Customers
+CUST00224,15,3,411550.0,Nairobi,Social Media,4,1,3,413,New Customers
+CUST00225,65,5,335975.0,Nakuru,Referral,3,2,3,323,Loyal Customers
+CUST00226,131,8,93575.0,Nakuru,Online,2,4,1,241,At Risk
+CUST00227,108,5,676250.0,Uasin Gishu,Online,2,2,4,224,Potential Loyalists
+CUST00228,430,2,47400.0,Nairobi,Walk-in,1,1,1,111,Lost Customers
+CUST00229,59,5,244750.0,Mombasa,Referral,3,2,2,322,Loyal Customers
+CUST00230,331,3,77200.0,Kiambu,Referral,1,1,1,111,Lost Customers
+CUST00231,38,2,112000.0,Uasin Gishu,Walk-in,3,1,1,311,Potential Loyalists
+CUST00232,80,6,286750.0,Nairobi,Online,3,3,3,333,Champions
+CUST00233,159,5,488400.0,Kiambu,Walk-in,2,2,4,224,Potential Loyalists
+CUST00234,317,5,427825.0,Nairobi,Online,1,2,3,123,Potential Loyalists
+CUST00235,52,7,525900.0,Mombasa,Social Media,3,3,4,334,Champions
+CUST00236,139,3,130600.0,Kiambu,Referral,2,1,1,211,Potential Loyalists
+CUST00237,170,5,56710.0,Kisumu,Walk-in,2,2,1,221,Potential Loyalists
+CUST00238,3,3,261650.0,Nairobi,Social Media,4,1,2,412,New Customers
+CUST00239,32,5,316510.0,Nakuru,Social Media,4,2,3,423,Loyal Customers
+CUST00240,135,7,254875.0,Mombasa,Walk-in,2,3,2,232,At Risk
+CUST00241,27,5,292050.0,Nairobi,Referral,4,2,3,423,Loyal Customers
+CUST00242,63,3,351525.0,Nairobi,Walk-in,3,1,3,313,Potential Loyalists
+CUST00243,147,8,526400.0,Nakuru,Walk-in,2,4,4,244,At Risk
+CUST00244,2,5,159250.0,Mombasa,Referral,4,2,2,422,Loyal Customers
+CUST00245,250,4,482950.0,Mombasa,Referral,1,1,4,114,Lost Customers
+CUST00246,81,3,158800.0,Nairobi,Referral,3,1,2,312,Potential Loyalists
+CUST00247,179,4,55250.0,Nakuru,Social Media,1,1,1,111,Lost Customers
+CUST00248,115,7,355850.0,Kiambu,Online,2,3,3,233,At Risk
+CUST00249,15,3,102550.0,Kiambu,Walk-in,4,1,1,411,New Customers
+CUST00250,61,5,276725.0,Nairobi,Walk-in,3,2,3,323,Loyal Customers
+CUST00251,170,6,716600.0,Nairobi,Social Media,2,3,4,234,At Risk
+CUST00252,50,10,667600.0,Mombasa,Walk-in,3,4,4,344,Champions
+CUST00253,15,3,57200.0,Mombasa,Social Media,4,1,1,411,New Customers
+CUST00254,505,3,46525.0,Mombasa,Walk-in,1,1,1,111,Lost Customers
+CUST00255,139,2,133000.0,Mombasa,Online,2,1,1,211,Potential Loyalists
+CUST00256,53,5,64210.0,Kisumu,Walk-in,3,2,1,321,Loyal Customers
+CUST00257,16,8,311200.0,Kiambu,Referral,4,4,3,443,Champions
+CUST00258,45,5,395800.0,Kisumu,Referral,3,2,3,323,Loyal Customers
+CUST00259,414,6,182150.0,Nakuru,Online,1,3,2,132,At Risk
+CUST00260,25,6,284925.0,Kisumu,Social Media,4,3,3,433,Champions
+CUST00261,230,3,228500.0,Nakuru,Walk-in,1,1,2,112,Lost Customers
+CUST00262,63,3,95200.0,Nairobi,Social Media,3,1,1,311,Potential Loyalists
+CUST00263,43,4,416625.0,Nairobi,Social Media,3,1,3,313,Potential Loyalists
+CUST00264,6,4,276350.0,Uasin Gishu,Referral,4,1,3,413,New Customers
+CUST00265,72,4,278000.0,Nairobi,Referral,3,1,3,313,Potential Loyalists
+CUST00266,113,6,295730.0,Nairobi,Social Media,2,3,3,233,At Risk
+CUST00267,265,7,406250.0,Nakuru,Social Media,1,3,3,133,At Risk
+CUST00268,70,3,190000.0,Uasin Gishu,Social Media,3,1,2,312,Potential Loyalists
+CUST00269,35,7,184515.0,Nairobi,Walk-in,4,3,2,432,Loyal Customers
+CUST00270,114,5,661625.0,Kiambu,Social Media,2,2,4,224,Potential Loyalists
+CUST00271,69,7,276475.0,Nairobi,Online,3,3,3,333,Champions
+CUST00272,174,4,61300.0,Nairobi,Online,1,1,1,111,Lost Customers
+CUST00273,296,6,359800.0,Mombasa,Walk-in,1,3,3,133,At Risk
+CUST00274,305,7,440550.0,Kisumu,Referral,1,3,3,133,At Risk
+CUST00275,65,8,373750.0,Uasin Gishu,Social Media,3,4,3,343,Champions
+CUST00276,180,9,335275.0,Nairobi,Social Media,1,4,3,143,At Risk
+CUST00277,569,3,82725.0,Mombasa,Referral,1,1,1,111,Lost Customers
+CUST00278,282,4,56565.0,Mombasa,Walk-in,1,1,1,111,Lost Customers
+CUST00279,282,3,56800.0,Nairobi,Online,1,1,1,111,Lost Customers
+CUST00280,61,5,426700.0,Nairobi,Referral,3,2,3,323,Loyal Customers
+CUST00281,102,5,128100.0,Kiambu,Referral,2,2,1,221,Potential Loyalists
+CUST00282,36,6,580800.0,Uasin Gishu,Social Media,4,3,4,434,Champions
+CUST00283,267,6,374450.0,Nairobi,Social Media,1,3,3,133,At Risk
+CUST00284,298,4,42200.0,Nairobi,Referral,1,1,1,111,Lost Customers
+CUST00285,11,8,533000.0,Kiambu,Referral,4,4,4,444,Champions
+CUST00286,313,7,349920.0,Nairobi,Referral,1,3,3,133,At Risk
+CUST00287,53,8,547590.0,Uasin Gishu,Social Media,3,4,4,344,Champions
+CUST00288,136,5,104450.0,Mombasa,Online,2,2,1,221,Potential Loyalists
+CUST00289,136,4,201370.0,Mombasa,Walk-in,2,2,2,222,Potential Loyalists
+CUST00290,80,6,620800.0,Mombasa,Online,3,3,4,334,Champions
+CUST00291,84,3,330450.0,Nairobi,Referral,3,1,3,313,Potential Loyalists
+CUST00292,80,3,109225.0,Mombasa,Walk-in,3,1,1,311,Potential Loyalists
+CUST00293,107,5,119800.0,Mombasa,Referral,2,2,1,221,Potential Loyalists
+CUST00294,4,8,377475.0,Nakuru,Social Media,4,4,3,443,Champions
+CUST00295,317,3,146830.0,Nairobi,Online,1,1,1,111,Lost Customers
+CUST00296,31,6,208975.0,Nairobi,Online,4,3,2,432,Loyal Customers
+CUST00297,9,7,235725.0,Uasin Gishu,Online,4,3,2,432,Loyal Customers
+CUST00298,206,4,74125.0,Mombasa,Social Media,1,2,1,121,Potential Loyalists
+CUST00299,15,3,117600.0,Nairobi,Social Media,4,1,1,411,New Customers
+CUST00300,143,7,304275.0,Nakuru,Online,2,3,3,233,At Risk
+CUST00301,3,4,254000.0,Uasin Gishu,Online,4,2,2,422,Loyal Customers
+CUST00302,118,7,158025.0,Kiambu,Referral,2,3,2,232,At Risk
+CUST00303,218,2,31500.0,Mombasa,Walk-in,1,1,1,111,Lost Customers
+CUST00304,54,6,587875.0,Nairobi,Referral,3,3,4,334,Champions
+CUST00305,81,6,223960.0,Nairobi,Online,3,3,2,332,Loyal Customers
+CUST00306,126,4,605950.0,Uasin Gishu,Social Media,2,2,4,224,Potential Loyalists
+CUST00307,123,4,252000.0,Mombasa,Referral,2,2,2,222,Potential Loyalists
+CUST00308,10,5,291500.0,Nakuru,Social Media,4,2,3,423,Loyal Customers
+CUST00309,43,5,474800.0,Nairobi,Social Media,3,2,4,324,Loyal Customers
+CUST00310,196,6,273260.0,Nakuru,Online,1,3,2,132,At Risk
+CUST00311,9,2,166840.0,Kiambu,Online,4,1,2,412,New Customers
+CUST00312,131,7,242560.0,Kiambu,Social Media,2,3,2,232,At Risk
+CUST00313,65,5,326200.0,Uasin Gishu,Referral,3,2,3,323,Loyal Customers
+CUST00314,75,7,201300.0,Mombasa,Online,3,3,2,332,Loyal Customers
+CUST00315,91,11,617450.0,Mombasa,Referral,2,4,4,244,At Risk
+CUST00316,154,9,336250.0,Kisumu,Online,2,4,3,243,At Risk
+CUST00317,504,3,410000.0,Nairobi,Social Media,1,1,3,113,Lost Customers
+CUST00318,13,10,1091325.0,Nairobi,Referral,4,4,4,444,Champions
+CUST00319,33,6,638650.0,Mombasa,Social Media,4,3,4,434,Champions
+CUST00320,436,4,602375.0,Uasin Gishu,Social Media,1,2,4,124,Potential Loyalists
+CUST00321,565,1,64000.0,Uasin Gishu,Walk-in,1,1,1,111,Lost Customers
+CUST00322,182,6,137850.0,Mombasa,Social Media,1,3,1,131,At Risk
+CUST00323,107,4,618500.0,Kiambu,Online,2,2,4,224,Potential Loyalists
+CUST00324,352,4,140375.0,Nairobi,Walk-in,1,2,1,121,Potential Loyalists
+CUST00325,19,5,302210.0,Kisumu,Social Media,4,2,3,423,Loyal Customers
+CUST00326,14,6,226650.0,Mombasa,Online,4,3,2,432,Loyal Customers
+CUST00327,155,5,489545.0,Uasin Gishu,Walk-in,2,2,4,224,Potential Loyalists
+CUST00328,58,6,253375.0,Mombasa,Social Media,3,3,2,332,Loyal Customers
+CUST00329,285,3,76850.0,Nairobi,Referral,1,1,1,111,Lost Customers
+CUST00330,76,7,761950.0,Mombasa,Referral,3,3,4,334,Champions
+CUST00331,81,8,586200.0,Kiambu,Referral,3,4,4,344,Champions
+CUST00332,2,5,308800.0,Nairobi,Referral,4,2,3,423,Loyal Customers
+CUST00333,319,3,38000.0,Kisumu,Online,1,1,1,111,Lost Customers
+CUST00334,79,4,596900.0,Nairobi,Walk-in,3,2,4,324,Loyal Customers
+CUST00335,97,5,734500.0,Nairobi,Online,2,2,4,224,Potential Loyalists
+CUST00336,196,5,358700.0,Mombasa,Referral,1,2,3,123,Potential Loyalists
+CUST00337,89,12,1033350.0,Kisumu,Online,2,4,4,244,At Risk
+CUST00338,189,3,293200.0,Nairobi,Walk-in,1,1,3,113,Lost Customers
+CUST00339,216,9,523475.0,Nairobi,Referral,1,4,4,144,At Risk
+CUST00340,187,4,181450.0,Kiambu,Social Media,1,2,2,122,Potential Loyalists
+CUST00341,11,7,463125.0,Uasin Gishu,Online,4,3,4,434,Champions
+CUST00342,98,6,283600.0,Nairobi,Social Media,2,3,3,233,At Risk
+CUST00343,84,1,8100.0,Kiambu,Online,3,1,1,311,Potential Loyalists
+CUST00344,7,5,218260.0,Nakuru,Online,4,2,2,422,Loyal Customers
+CUST00345,250,6,357750.0,Nairobi,Walk-in,1,3,3,133,At Risk
+CUST00346,23,2,18900.0,Nairobi,Referral,4,1,1,411,New Customers
+CUST00347,107,8,163300.0,Nakuru,Referral,2,4,2,242,At Risk
+CUST00348,14,4,405000.0,Kisumu,Social Media,4,2,3,423,Loyal Customers
+CUST00349,72,5,444825.0,Nairobi,Online,3,2,4,324,Loyal Customers
+CUST00350,231,3,122200.0,Kisumu,Social Media,1,1,1,111,Lost Customers
+CUST00351,23,7,310500.0,Kiambu,Referral,4,4,3,443,Champions
+CUST00352,227,4,57420.0,Nakuru,Online,1,2,1,121,Potential Loyalists
+CUST00353,103,5,767600.0,Nakuru,Referral,2,2,4,224,Potential Loyalists
+CUST00354,269,5,67075.0,Mombasa,Online,1,2,1,121,Potential Loyalists
+CUST00355,345,4,135000.0,Nairobi,Online,1,2,1,121,Potential Loyalists
+CUST00356,55,6,384925.0,Kisumu,Social Media,3,3,3,333,Champions
+CUST00357,51,12,980050.0,Nairobi,Walk-in,3,4,4,344,Champions
+CUST00358,48,4,133695.0,Kisumu,Walk-in,3,2,1,321,Loyal Customers
+CUST00359,100,8,341650.0,Kisumu,Online,2,4,3,243,At Risk
+CUST00360,60,7,766500.0,Nairobi,Referral,3,4,4,344,Champions
+CUST00361,6,8,1006950.0,Mombasa,Walk-in,4,4,4,444,Champions
+CUST00362,147,2,132900.0,Mombasa,Social Media,2,1,1,211,Potential Loyalists
+CUST00363,37,6,476800.0,Mombasa,Social Media,3,3,4,334,Champions
+CUST00364,101,2,226350.0,Kiambu,Online,2,1,2,212,Potential Loyalists
+CUST00365,539,3,318300.0,Nairobi,Walk-in,1,1,3,113,Lost Customers
+CUST00366,244,4,167250.0,Uasin Gishu,Online,1,2,2,122,Potential Loyalists
+CUST00367,228,2,165875.0,Mombasa,Online,1,1,2,112,Lost Customers
+CUST00368,40,8,330755.0,Kiambu,Referral,3,4,3,343,Champions
+CUST00369,75,10,921700.0,Nairobi,Walk-in,3,4,4,344,Champions
+CUST00370,160,3,124100.0,Nairobi,Referral,2,1,1,211,Potential Loyalists
+CUST00371,112,7,281900.0,Nairobi,Online,2,4,3,243,At Risk
+CUST00372,566,2,52500.0,Uasin Gishu,Social Media,1,1,1,111,Lost Customers
+CUST00373,104,5,170000.0,Nairobi,Referral,2,2,2,222,Potential Loyalists
+CUST00374,8,4,213860.0,Kiambu,Social Media,4,2,2,422,Loyal Customers
+CUST00375,37,7,703950.0,Nairobi,Walk-in,3,4,4,344,Champions
+CUST00376,144,4,163750.0,Nairobi,Walk-in,2,2,2,222,Potential Loyalists
+CUST00377,445,2,402800.0,Uasin Gishu,Referral,1,1,3,113,Lost Customers
+CUST00378,55,11,463950.0,Uasin Gishu,Walk-in,3,4,4,344,Champions
+CUST00379,39,4,71400.0,Nairobi,Online,3,2,1,321,Loyal Customers
+CUST00380,15,5,810600.0,Mombasa,Walk-in,4,2,4,424,Loyal Customers
+CUST00381,339,7,457900.0,Uasin Gishu,Walk-in,1,4,4,144,At Risk
+CUST00382,559,1,382500.0,Mombasa,Referral,1,1,3,113,Lost Customers
+CUST00383,47,10,366300.0,Nakuru,Online,3,4,3,343,Champions
+CUST00384,349,5,417100.0,Uasin Gishu,Online,1,2,3,123,Potential Loyalists
+CUST00385,68,3,149800.0,Uasin Gishu,Online,3,1,2,312,Potential Loyalists
+CUST00386,369,3,45600.0,Nairobi,Online,1,1,1,111,Lost Customers
+CUST00387,31,7,571015.0,Kiambu,Walk-in,4,4,4,444,Champions
+CUST00388,24,7,234150.0,Mombasa,Social Media,4,4,2,442,Loyal Customers
+CUST00389,226,6,435220.0,Kiambu,Walk-in,1,3,3,133,At Risk
+CUST00390,72,6,242900.0,Kiambu,Walk-in,3,3,2,332,Loyal Customers
+CUST00391,20,5,426400.0,Kiambu,Referral,4,2,3,423,Loyal Customers
+CUST00392,22,3,346000.0,Mombasa,Online,4,1,3,413,New Customers
+CUST00393,136,5,144800.0,Uasin Gishu,Online,2,2,1,221,Potential Loyalists
+CUST00394,252,5,250210.0,Uasin Gishu,Online,1,2,2,122,Potential Loyalists
+CUST00395,58,10,432150.0,Nakuru,Referral,3,4,3,343,Champions
+CUST00396,227,3,110950.0,Nairobi,Social Media,1,1,1,111,Lost Customers
+CUST00397,33,4,343175.0,Kiambu,Walk-in,4,2,3,423,Loyal Customers
+CUST00398,37,6,652800.0,Kisumu,Walk-in,3,3,4,334,Champions
+CUST00399,78,7,276500.0,Mombasa,Online,3,4,3,343,Champions
+CUST00400,308,2,25100.0,Nairobi,Social Media,1,1,1,111,Lost Customers
+CUST00401,29,3,246400.0,Nairobi,Online,4,1,2,412,New Customers
+CUST00402,79,5,234625.0,Mombasa,Online,3,2,2,322,Loyal Customers
+CUST00403,311,4,226200.0,Nairobi,Walk-in,1,2,2,122,Potential Loyalists
+CUST00404,7,11,527875.0,Kiambu,Online,4,4,4,444,Champions
+CUST00405,10,4,356640.0,Nairobi,Social Media,4,2,3,423,Loyal Customers
+CUST00406,124,3,53200.0,Nakuru,Social Media,2,1,1,211,Potential Loyalists
+CUST00407,117,4,104250.0,Kiambu,Walk-in,2,2,1,221,Potential Loyalists
+CUST00408,12,9,773055.0,Kiambu,Online,4,4,4,444,Champions
+CUST00409,118,3,52700.0,Uasin Gishu,Online,2,1,1,211,Potential Loyalists
+CUST00410,70,2,83300.0,Nakuru,Walk-in,3,1,1,311,Potential Loyalists
+CUST00411,24,3,67875.0,Mombasa,Referral,4,1,1,411,New Customers
+CUST00412,8,3,155400.0,Nairobi,Online,4,1,2,412,New Customers
+CUST00413,12,7,232110.0,Nakuru,Social Media,4,4,2,442,Loyal Customers
+CUST00414,477,3,37600.0,Nakuru,Referral,1,1,1,111,Lost Customers
+CUST00415,3,9,365650.0,Nairobi,Online,4,4,3,443,Champions
+CUST00416,55,5,467200.0,Nairobi,Social Media,3,2,4,324,Loyal Customers
+CUST00417,5,3,386800.0,Nakuru,Referral,4,1,3,413,New Customers
+CUST00418,126,8,619875.0,Kiambu,Online,2,4,4,244,At Risk
+CUST00419,8,5,169710.0,Nairobi,Online,4,2,2,422,Loyal Customers
+CUST00420,22,8,550425.0,Kisumu,Referral,4,4,4,444,Champions
+CUST00421,100,5,529490.0,Nairobi,Referral,2,2,4,224,Potential Loyalists
+CUST00422,13,5,79900.0,Mombasa,Walk-in,4,2,1,421,Loyal Customers
+CUST00423,20,8,784380.0,Kisumu,Walk-in,4,4,4,444,Champions
+CUST00424,194,8,671750.0,Kisumu,Online,1,4,4,144,At Risk
+CUST00425,109,6,382525.0,Mombasa,Online,2,3,3,233,At Risk
+CUST00426,6,5,164035.0,Nairobi,Online,4,2,2,422,Loyal Customers
+CUST00427,18,9,444025.0,Nairobi,Referral,4,4,4,444,Champions
+CUST00428,175,5,261750.0,Kisumu,Walk-in,1,2,2,122,Potential Loyalists
+CUST00429,153,9,649300.0,Mombasa,Referral,2,4,4,244,At Risk
+CUST00430,96,10,356400.0,Kiambu,Walk-in,2,4,3,243,At Risk
+CUST00431,194,3,172350.0,Mombasa,Walk-in,1,1,2,112,Lost Customers
+CUST00432,150,2,61000.0,Kiambu,Social Media,2,1,1,211,Potential Loyalists
+CUST00433,108,7,157510.0,Uasin Gishu,Walk-in,2,4,2,242,At Risk
+CUST00434,147,5,242550.0,Nairobi,Social Media,2,2,2,222,Potential Loyalists
+CUST00435,25,9,444225.0,Mombasa,Social Media,4,4,4,444,Champions
+CUST00436,89,6,506450.0,Nairobi,Social Media,2,3,4,234,At Risk
+CUST00437,36,9,810350.0,Nairobi,Social Media,4,4,4,444,Champions
+CUST00438,310,2,111800.0,Mombasa,Social Media,1,1,1,111,Lost Customers
+CUST00439,3,5,139300.0,Nairobi,Social Media,4,2,1,421,Loyal Customers
+CUST00440,193,7,498250.0,Nakuru,Online,1,4,4,144,At Risk
+CUST00441,116,3,140700.0,Mombasa,Referral,2,1,1,211,Potential Loyalists
+CUST00442,31,7,838125.0,Kisumu,Online,4,4,4,444,Champions
+CUST00443,18,8,319220.0,Mombasa,Online,4,4,3,443,Champions
+CUST00444,62,12,555790.0,Mombasa,Walk-in,3,4,4,344,Champions
+CUST00445,107,2,10925.0,Nairobi,Walk-in,2,1,1,211,Potential Loyalists
+CUST00446,129,7,469225.0,Kiambu,Referral,2,4,4,244,At Risk
+CUST00447,85,7,309775.0,Mombasa,Walk-in,3,4,3,343,Champions
+CUST00448,47,5,401850.0,Nairobi,Referral,3,2,3,323,Loyal Customers
+CUST00449,209,4,590300.0,Nakuru,Social Media,1,2,4,124,Potential Loyalists
+CUST00450,84,5,169500.0,Uasin Gishu,Online,3,2,2,322,Loyal Customers
+CUST00451,44,6,263575.0,Nairobi,Referral,3,3,2,332,Loyal Customers
+CUST00452,23,2,72500.0,Kiambu,Online,4,1,1,411,New Customers
+CUST00453,135,6,104550.0,Nairobi,Referral,2,3,1,231,At Risk
+CUST00454,78,6,536225.0,Kiambu,Referral,3,3,4,334,Champions
+CUST00455,45,5,219125.0,Kiambu,Social Media,3,2,2,322,Loyal Customers
+CUST00456,8,5,308250.0,Nairobi,Online,4,2,3,423,Loyal Customers
+CUST00457,12,9,612900.0,Mombasa,Social Media,4,4,4,444,Champions
+CUST00458,3,6,206725.0,Kiambu,Social Media,4,3,2,432,Loyal Customers
+CUST00459,75,7,336620.0,Mombasa,Social Media,3,4,3,343,Champions
+CUST00460,60,7,377650.0,Kiambu,Referral,3,4,3,343,Champions
+CUST00461,6,8,673125.0,Kisumu,Social Media,4,4,4,444,Champions
+CUST00462,10,9,485450.0,Nairobi,Referral,4,4,4,444,Champions
+CUST00463,6,5,94400.0,Kiambu,Social Media,4,2,1,421,Loyal Customers
+CUST00464,122,8,212605.0,Nairobi,Walk-in,2,4,2,242,At Risk
+CUST00465,43,4,285000.0,Nairobi,Referral,3,2,3,323,Loyal Customers
+CUST00466,235,3,169075.0,Nakuru,Walk-in,1,1,2,112,Lost Customers
+CUST00467,134,4,198090.0,Kiambu,Walk-in,2,2,2,222,Potential Loyalists
+CUST00468,433,4,132200.0,Nakuru,Referral,1,2,1,121,Potential Loyalists
+CUST00469,306,2,55000.0,Kisumu,Social Media,1,1,1,111,Lost Customers
+CUST00470,132,4,105440.0,Kiambu,Referral,2,2,1,221,Potential Loyalists
+CUST00471,1,3,443200.0,Nairobi,Social Media,4,1,3,413,New Customers
+CUST00472,21,3,269090.0,Nairobi,Social Media,4,1,2,412,New Customers
+CUST00473,81,5,105700.0,Nakuru,Social Media,3,2,1,321,Loyal Customers
+CUST00474,177,5,480400.0,Nairobi,Referral,1,2,4,124,Potential Loyalists
+CUST00475,251,6,197425.0,Nakuru,Social Media,1,3,2,132,At Risk
+CUST00476,238,3,99790.0,Nakuru,Social Media,1,1,1,111,Lost Customers
+CUST00477,201,8,475125.0,Nairobi,Online,1,4,4,144,At Risk
+CUST00478,80,3,291150.0,Nakuru,Social Media,3,1,3,313,Potential Loyalists
+CUST00479,49,7,540950.0,Nakuru,Social Media,3,4,4,344,Champions
+CUST00480,10,6,289675.0,Kiambu,Social Media,4,3,3,433,Champions
+CUST00481,201,5,228550.0,Kiambu,Social Media,1,2,2,122,Potential Loyalists
+CUST00482,115,5,56585.0,Nakuru,Online,2,2,1,221,Potential Loyalists
+CUST00483,21,3,107950.0,Kisumu,Social Media,4,1,1,411,New Customers
+CUST00484,127,6,138050.0,Kiambu,Social Media,2,3,1,231,At Risk
+CUST00485,47,8,328775.0,Uasin Gishu,Referral,3,4,3,343,Champions
+CUST00486,96,3,38430.0,Nairobi,Walk-in,2,1,1,211,Potential Loyalists
+CUST00487,54,9,886550.0,Nairobi,Social Media,3,4,4,344,Champions
+CUST00488,140,4,37700.0,Kiambu,Social Media,2,2,1,221,Potential Loyalists
+CUST00489,156,7,182925.0,Nairobi,Walk-in,2,4,2,242,At Risk
+CUST00490,77,4,328600.0,Mombasa,Referral,3,2,3,323,Loyal Customers
+CUST00491,39,5,182910.0,Uasin Gishu,Social Media,3,2,2,322,Loyal Customers
+CUST00492,61,5,311300.0,Nairobi,Referral,3,2,3,323,Loyal Customers
+CUST00493,67,4,97370.0,Nairobi,Referral,3,2,1,321,Loyal Customers
+CUST00494,20,5,378150.0,Kisumu,Walk-in,4,2,3,423,Loyal Customers
+CUST00495,65,5,93450.0,Nakuru,Online,3,2,1,321,Loyal Customers
+CUST00496,205,4,280800.0,Nairobi,Online,1,2,3,123,Potential Loyalists
+CUST00497,36,3,120420.0,Nairobi,Social Media,4,1,1,411,New Customers
+CUST00498,112,5,273200.0,Kiambu,Online,2,2,2,222,Potential Loyalists
+CUST00499,11,7,230660.0,Nairobi,Walk-in,4,4,2,442,Loyal Customers
+CUST00500,2,4,74400.0,Kiambu,Referral,4,2,1,421,Loyal Customers
+CUST00501,15,4,155900.0,Nairobi,Walk-in,4,2,2,422,Loyal Customers
+CUST00502,68,3,184000.0,Nairobi,Social Media,3,1,2,312,Potential Loyalists
+CUST00503,236,5,345820.0,Nakuru,Walk-in,1,2,3,123,Potential Loyalists
+CUST00504,55,3,214025.0,Nairobi,Referral,3,1,2,312,Potential Loyalists
+CUST00505,113,6,99625.0,Kisumu,Online,2,3,1,231,At Risk
+CUST00506,70,5,186800.0,Uasin Gishu,Referral,3,2,2,322,Loyal Customers
+CUST00507,59,7,611650.0,Nairobi,Walk-in,3,4,4,344,Champions
+CUST00508,56,11,369565.0,Kisumu,Social Media,3,4,3,343,Champions
+CUST00509,64,8,765850.0,Nakuru,Referral,3,4,4,344,Champions
+CUST00510,88,5,141500.0,Nakuru,Referral,2,2,1,221,Potential Loyalists
+CUST00511,107,5,71810.0,Nairobi,Walk-in,2,2,1,221,Potential Loyalists
+CUST00512,39,2,125800.0,Nakuru,Social Media,3,1,1,311,Potential Loyalists
+CUST00513,90,5,231050.0,Nairobi,Online,2,2,2,222,Potential Loyalists
+CUST00514,302,3,324800.0,Kisumu,Walk-in,1,1,3,113,Lost Customers
+CUST00515,143,10,696125.0,Uasin Gishu,Walk-in,2,4,4,244,At Risk
+CUST00516,22,1,24000.0,Mombasa,Social Media,4,1,1,411,New Customers
+CUST00517,95,5,219500.0,Nakuru,Referral,2,2,2,222,Potential Loyalists
+CUST00518,41,4,335200.0,Kiambu,Referral,3,2,3,323,Loyal Customers
+CUST00519,107,7,845750.0,Uasin Gishu,Social Media,2,4,4,244,At Risk
+CUST00520,240,3,199000.0,Nakuru,Referral,1,1,2,112,Lost Customers
+CUST00521,21,6,187450.0,Uasin Gishu,Referral,4,3,2,432,Loyal Customers
+CUST00522,15,9,749600.0,Nakuru,Social Media,4,4,4,444,Champions
+CUST00523,563,1,4590.0,Nairobi,Online,1,1,1,111,Lost Customers
+CUST00524,168,11,1301375.0,Kisumu,Referral,2,4,4,244,At Risk
+CUST00525,39,5,214500.0,Nakuru,Referral,3,2,2,322,Loyal Customers
+CUST00526,466,1,19800.0,Nairobi,Social Media,1,1,1,111,Lost Customers
+CUST00527,145,4,204185.0,Nairobi,Walk-in,2,2,2,222,Potential Loyalists
+CUST00528,21,5,68050.0,Nakuru,Online,4,2,1,421,Loyal Customers
+CUST00529,26,5,238900.0,Nairobi,Online,4,2,2,422,Loyal Customers
+CUST00530,281,6,626175.0,Nairobi,Online,1,3,4,134,At Risk
+CUST00531,95,3,106900.0,Mombasa,Social Media,2,1,1,211,Potential Loyalists
+CUST00532,31,2,38500.0,Nakuru,Social Media,4,1,1,411,New Customers
+CUST00533,19,7,211275.0,Mombasa,Walk-in,4,4,2,442,Loyal Customers
+CUST00534,115,9,719800.0,Kiambu,Referral,2,4,4,244,At Risk
+CUST00535,164,7,549925.0,Nakuru,Referral,2,4,4,244,At Risk
+CUST00536,114,6,187100.0,Mombasa,Online,2,3,2,232,At Risk
+CUST00537,141,5,314900.0,Nairobi,Walk-in,2,2,3,223,Potential Loyalists
+CUST00538,15,8,528795.0,Mombasa,Referral,4,4,4,444,Champions
+CUST00539,292,6,701640.0,Uasin Gishu,Social Media,1,3,4,134,At Risk
+CUST00540,108,4,615200.0,Kisumu,Walk-in,2,2,4,224,Potential Loyalists
+CUST00541,494,2,217170.0,Kiambu,Social Media,1,1,2,112,Lost Customers
+CUST00542,269,5,195700.0,Nairobi,Walk-in,1,2,2,122,Potential Loyalists
+CUST00543,32,6,633920.0,Nairobi,Social Media,4,3,4,434,Champions
+CUST00544,28,5,163350.0,Kiambu,Referral,4,2,2,422,Loyal Customers
+CUST00545,8,7,478575.0,Kisumu,Referral,4,4,4,444,Champions
+CUST00546,12,6,430300.0,Nairobi,Social Media,4,3,3,433,Champions
+CUST00547,63,5,125650.0,Kisumu,Referral,3,2,1,321,Loyal Customers
+CUST00548,47,15,1261170.0,Nairobi,Social Media,3,4,4,344,Champions
+CUST00549,206,2,64300.0,Mombasa,Social Media,1,1,1,111,Lost Customers
+CUST00550,214,3,181400.0,Kiambu,Walk-in,1,1,2,112,Lost Customers
+CUST00551,6,5,205200.0,Nairobi,Online,4,2,2,422,Loyal Customers
+CUST00552,275,5,222275.0,Kiambu,Social Media,1,2,2,122,Potential Loyalists
+CUST00553,14,5,163175.0,Kisumu,Online,4,2,2,422,Loyal Customers
+CUST00554,138,4,621700.0,Mombasa,Online,2,2,4,224,Potential Loyalists
+CUST00555,113,5,374550.0,Uasin Gishu,Online,2,2,3,223,Potential Loyalists
+CUST00556,12,6,279000.0,Nakuru,Referral,4,3,3,433,Champions
+CUST00557,187,3,474750.0,Nairobi,Online,1,1,4,114,Lost Customers
+CUST00558,149,4,93600.0,Kiambu,Social Media,2,2,1,221,Potential Loyalists
+CUST00559,18,2,33225.0,Nairobi,Referral,4,1,1,411,New Customers
+CUST00560,9,9,319800.0,Nairobi,Walk-in,4,4,3,443,Champions
+CUST00561,50,6,942750.0,Uasin Gishu,Referral,3,3,4,334,Champions
+CUST00562,397,3,104700.0,Uasin Gishu,Social Media,1,1,1,111,Lost Customers
+CUST00563,50,5,218875.0,Mombasa,Walk-in,3,2,2,322,Loyal Customers
+CUST00565,193,4,107900.0,Nakuru,Online,1,2,1,121,Potential Loyalists
+CUST00566,165,5,112110.0,Mombasa,Referral,2,2,1,221,Potential Loyalists
+CUST00567,435,2,102000.0,Nairobi,Social Media,1,1,1,111,Lost Customers
+CUST00568,81,6,325000.0,Uasin Gishu,Social Media,3,3,3,333,Champions
+CUST00569,12,10,699900.0,Nairobi,Walk-in,4,4,4,444,Champions
+CUST00570,28,3,206575.0,Kiambu,Social Media,4,1,2,412,New Customers
+CUST00571,9,3,268500.0,Nairobi,Referral,4,1,2,412,New Customers
+CUST00572,100,7,431950.0,Uasin Gishu,Social Media,2,4,3,243,At Risk
+CUST00573,176,8,480825.0,Kisumu,Walk-in,1,4,4,144,At Risk
+CUST00574,44,3,122800.0,Nairobi,Referral,3,1,1,311,Potential Loyalists
+CUST00575,86,10,283450.0,Nakuru,Online,3,4,3,343,Champions
+CUST00576,30,7,227325.0,Nairobi,Online,4,4,2,442,Loyal Customers
+CUST00577,281,2,119800.0,Mombasa,Walk-in,1,1,1,111,Lost Customers
+CUST00578,2,6,753250.0,Nairobi,Social Media,4,3,4,434,Champions
+CUST00579,54,6,194050.0,Kiambu,Referral,3,3,2,332,Loyal Customers
+CUST00580,79,6,336875.0,Nakuru,Social Media,3,3,3,333,Champions
+CUST00581,8,7,273100.0,Nakuru,Referral,4,4,2,442,Loyal Customers
+CUST00582,125,2,47500.0,Mombasa,Social Media,2,1,1,211,Potential Loyalists
+CUST00583,226,4,270725.0,Mombasa,Referral,1,2,2,122,Potential Loyalists
+CUST00584,236,3,50425.0,Kisumu,Social Media,1,1,1,111,Lost Customers
+CUST00585,236,6,516750.0,Mombasa,Referral,1,3,4,134,At Risk
+CUST00586,127,5,229800.0,Kiambu,Walk-in,2,2,2,222,Potential Loyalists
+CUST00587,66,4,292000.0,Uasin Gishu,Social Media,3,2,3,323,Loyal Customers
+CUST00588,232,3,57650.0,Nakuru,Social Media,1,1,1,111,Lost Customers
+CUST00589,517,2,14800.0,Kisumu,Online,1,1,1,111,Lost Customers
+CUST00590,114,5,151925.0,Mombasa,Online,2,2,2,222,Potential Loyalists
+CUST00591,174,6,543120.0,Nakuru,Walk-in,1,3,4,134,At Risk
+CUST00592,193,4,204200.0,Kisumu,Walk-in,1,2,2,122,Potential Loyalists
+CUST00593,250,5,163000.0,Kiambu,Walk-in,1,2,2,122,Potential Loyalists
+CUST00594,14,6,251440.0,Nairobi,Social Media,4,3,2,432,Loyal Customers
+CUST00595,471,2,132800.0,Kisumu,Social Media,1,1,1,111,Lost Customers
+CUST00596,372,5,631250.0,Nairobi,Online,1,2,4,124,Potential Loyalists
+CUST00597,68,8,700975.0,Mombasa,Social Media,3,4,4,344,Champions
+CUST00598,44,5,97240.0,Nakuru,Online,3,2,1,321,Loyal Customers
+CUST00599,69,11,980425.0,Nairobi,Social Media,3,4,4,344,Champions
+CUST00600,45,4,359300.0,Nakuru,Walk-in,3,2,3,323,Loyal Customers
+CUST00601,42,7,264690.0,Kiambu,Walk-in,3,4,2,342,Loyal Customers
+CUST00602,76,6,403900.0,Uasin Gishu,Online,3,3,3,333,Champions
+CUST00603,42,5,176500.0,Mombasa,Social Media,3,2,2,322,Loyal Customers
+CUST00604,2,3,217200.0,Kisumu,Social Media,4,1,2,412,New Customers
+CUST00605,73,7,712850.0,Kiambu,Referral,3,4,4,344,Champions
+CUST00606,171,5,297200.0,Uasin Gishu,Social Media,2,2,3,223,Potential Loyalists
+CUST00607,36,4,157450.0,Nairobi,Referral,4,2,2,422,Loyal Customers
+CUST00608,45,4,77450.0,Kiambu,Referral,3,2,1,321,Loyal Customers
+CUST00609,52,6,674100.0,Nairobi,Social Media,3,3,4,334,Champions
+CUST00610,51,9,711800.0,Nakuru,Referral,3,4,4,344,Champions
+CUST00611,214,4,332375.0,Nakuru,Walk-in,1,2,3,123,Potential Loyalists
+CUST00612,169,3,226100.0,Nairobi,Online,2,1,2,212,Potential Loyalists
+CUST00613,3,11,716475.0,Nairobi,Social Media,4,4,4,444,Champions
+CUST00614,41,4,70275.0,Mombasa,Social Media,3,2,1,321,Loyal Customers
+CUST00615,108,5,307250.0,Nairobi,Online,2,2,3,223,Potential Loyalists
+CUST00616,281,4,134900.0,Nairobi,Referral,1,2,1,121,Potential Loyalists
+CUST00617,12,8,282450.0,Kisumu,Walk-in,4,4,3,443,Champions
+CUST00618,114,9,416770.0,Mombasa,Referral,2,4,3,243,At Risk
+CUST00619,289,5,146050.0,Mombasa,Walk-in,1,2,1,121,Potential Loyalists
+CUST00620,143,3,170910.0,Mombasa,Walk-in,2,1,2,212,Potential Loyalists
+CUST00621,7,10,733200.0,Kisumu,Online,4,4,4,444,Champions
+CUST00622,210,7,138515.0,Kisumu,Online,1,4,1,141,At Risk
+CUST00623,127,2,23650.0,Kiambu,Online,2,1,1,211,Potential Loyalists
+CUST00624,111,5,76130.0,Mombasa,Social Media,2,2,1,221,Potential Loyalists
+CUST00625,91,4,379150.0,Nakuru,Online,2,2,3,223,Potential Loyalists
+CUST00626,122,6,98850.0,Kisumu,Online,2,3,1,231,At Risk
+CUST00627,74,5,309330.0,Kisumu,Referral,3,2,3,323,Loyal Customers
+CUST00628,28,11,1297150.0,Nairobi,Online,4,4,4,444,Champions
+CUST00629,131,5,457310.0,Kiambu,Social Media,2,2,4,224,Potential Loyalists
+CUST00630,70,5,84695.0,Nairobi,Social Media,3,2,1,321,Loyal Customers
+CUST00631,84,7,437300.0,Kisumu,Online,3,4,3,343,Champions
+CUST00632,53,3,506700.0,Nakuru,Walk-in,3,1,4,314,Potential Loyalists
+CUST00633,265,10,535475.0,Kiambu,Walk-in,1,4,4,144,At Risk
+CUST00634,65,8,497420.0,Nairobi,Online,3,4,4,344,Champions
+CUST00635,34,3,67170.0,Mombasa,Social Media,4,1,1,411,New Customers
+CUST00636,189,5,143435.0,Nairobi,Online,1,2,1,121,Potential Loyalists
+CUST00637,127,6,534780.0,Mombasa,Walk-in,2,3,4,234,At Risk
+CUST00638,181,3,42325.0,Nakuru,Social Media,1,1,1,111,Lost Customers
+CUST00639,123,7,398000.0,Nakuru,Online,2,4,3,243,At Risk
+CUST00640,262,2,66150.0,Nairobi,Social Media,1,1,1,111,Lost Customers
+CUST00641,36,5,283600.0,Nakuru,Social Media,4,2,3,423,Loyal Customers
+CUST00642,159,3,223000.0,Mombasa,Online,2,1,2,212,Potential Loyalists
+CUST00643,51,4,188500.0,Kiambu,Online,3,2,2,322,Loyal Customers
+CUST00644,28,4,307100.0,Nairobi,Social Media,4,2,3,423,Loyal Customers
+CUST00645,169,5,74825.0,Nairobi,Online,2,2,1,221,Potential Loyalists
+CUST00646,3,7,457050.0,Mombasa,Referral,4,4,4,444,Champions
+CUST00647,46,4,551500.0,Mombasa,Referral,3,2,4,324,Loyal Customers
+CUST00648,18,2,120875.0,Mombasa,Online,4,1,1,411,New Customers
+CUST00649,61,5,169050.0,Nakuru,Referral,3,2,2,322,Loyal Customers
+CUST00650,114,2,17300.0,Uasin Gishu,Referral,2,1,1,211,Potential Loyalists
+CUST00651,6,6,74210.0,Nairobi,Social Media,4,3,1,431,Loyal Customers
+CUST00652,87,3,66875.0,Uasin Gishu,Walk-in,2,1,1,211,Potential Loyalists
+CUST00653,177,7,369600.0,Mombasa,Social Media,1,4,3,143,At Risk
+CUST00654,46,11,980100.0,Nakuru,Online,3,4,4,344,Champions
+CUST00655,73,7,372125.0,Kisumu,Walk-in,3,4,3,343,Champions
+CUST00656,86,4,144100.0,Uasin Gishu,Social Media,3,2,1,321,Loyal Customers
+CUST00657,151,8,251435.0,Nairobi,Online,2,4,2,242,At Risk
+CUST00658,275,2,70000.0,Nairobi,Walk-in,1,1,1,111,Lost Customers
+CUST00659,47,10,781750.0,Nairobi,Social Media,3,4,4,344,Champions
+CUST00660,399,3,131000.0,Kiambu,Referral,1,1,1,111,Lost Customers
+CUST00661,137,8,226530.0,Mombasa,Social Media,2,4,2,242,At Risk
+CUST00662,323,6,108090.0,Mombasa,Walk-in,1,3,1,131,At Risk
+CUST00663,282,5,325400.0,Nairobi,Social Media,1,2,3,123,Potential Loyalists
+CUST00664,56,4,79250.0,Mombasa,Social Media,3,2,1,321,Loyal Customers
+CUST00665,152,7,355710.0,Nakuru,Online,2,4,3,243,At Risk
+CUST00666,14,4,125400.0,Nairobi,Online,4,2,1,421,Loyal Customers
+CUST00667,1,11,703755.0,Mombasa,Referral,4,4,4,444,Champions
+CUST00668,89,4,214300.0,Uasin Gishu,Social Media,2,2,2,222,Potential Loyalists
+CUST00669,116,4,529100.0,Kisumu,Online,2,2,4,224,Potential Loyalists
+CUST00670,20,10,658000.0,Mombasa,Online,4,4,4,444,Champions
+CUST00671,52,6,277220.0,Mombasa,Walk-in,3,3,3,333,Champions
+CUST00672,73,7,409000.0,Kiambu,Social Media,3,4,3,343,Champions
+CUST00673,36,6,417025.0,Nairobi,Walk-in,4,3,3,433,Champions
+CUST00674,9,9,300975.0,Mombasa,Social Media,4,4,3,443,Champions
+CUST00675,141,1,8000.0,Kisumu,Walk-in,2,1,1,211,Potential Loyalists
+CUST00676,92,4,393050.0,Nairobi,Online,2,2,3,223,Potential Loyalists
+CUST00677,121,5,199400.0,Nakuru,Walk-in,2,2,2,222,Potential Loyalists
+CUST00678,118,5,219085.0,Nakuru,Walk-in,2,2,2,222,Potential Loyalists
+CUST00679,18,7,296350.0,Nairobi,Social Media,4,4,3,443,Champions
+CUST00680,53,5,426925.0,Kisumu,Referral,3,2,3,323,Loyal Customers
+CUST00681,102,2,338500.0,Uasin Gishu,Online,2,1,3,213,Potential Loyalists
+CUST00682,37,5,986100.0,Kiambu,Referral,3,2,4,324,Loyal Customers
+CUST00683,29,8,906450.0,Mombasa,Walk-in,4,4,4,444,Champions
+CUST00684,33,8,293400.0,Nairobi,Online,4,4,3,443,Champions
+CUST00685,340,5,250400.0,Kiambu,Walk-in,1,2,2,122,Potential Loyalists
+CUST00686,31,7,720675.0,Nairobi,Online,4,4,4,444,Champions
+CUST00687,10,5,186380.0,Mombasa,Social Media,4,2,2,422,Loyal Customers
+CUST00688,7,14,895920.0,Nairobi,Social Media,4,4,4,444,Champions
+CUST00689,56,8,385840.0,Kisumu,Social Media,3,4,3,343,Champions
+CUST00690,165,9,637010.0,Nakuru,Referral,2,4,4,244,At Risk
+CUST00691,17,6,260850.0,Nakuru,Walk-in,4,3,2,432,Loyal Customers
+CUST00692,463,6,209300.0,Mombasa,Online,1,3,2,132,At Risk
+CUST00693,84,2,11875.0,Kisumu,Social Media,3,1,1,311,Potential Loyalists
+CUST00694,46,7,854275.0,Nairobi,Online,3,4,4,344,Champions
+CUST00695,53,5,211900.0,Nairobi,Online,3,2,2,322,Loyal Customers
+CUST00696,201,3,68400.0,Nairobi,Referral,1,1,1,111,Lost Customers
+CUST00697,198,4,62950.0,Kisumu,Walk-in,1,2,1,121,Potential Loyalists
+CUST00698,29,8,446500.0,Nairobi,Walk-in,4,4,4,444,Champions
+CUST00699,67,6,471540.0,Kiambu,Online,3,3,4,334,Champions
+CUST00700,118,5,843000.0,Kisumu,Social Media,2,2,4,224,Potential Loyalists
+CUST00701,2,4,209600.0,Nairobi,Walk-in,4,2,2,422,Loyal Customers
+CUST00702,15,3,110500.0,Nakuru,Online,4,1,1,411,New Customers
+CUST00703,280,3,126850.0,Kisumu,Online,1,1,1,111,Lost Customers
+CUST00704,36,6,457525.0,Nakuru,Online,4,3,4,434,Champions
+CUST00705,159,6,412985.0,Nairobi,Referral,2,3,3,233,At Risk
+CUST00706,172,3,94000.0,Mombasa,Online,2,1,1,211,Potential Loyalists
+CUST00707,2,9,896000.0,Kiambu,Online,4,4,4,444,Champions
+CUST00708,13,8,492190.0,Mombasa,Referral,4,4,4,444,Champions
+CUST00709,362,3,51500.0,Kiambu,Walk-in,1,1,1,111,Lost Customers
+CUST00710,169,6,151225.0,Mombasa,Referral,2,3,2,232,At Risk
+CUST00711,6,3,207700.0,Mombasa,Referral,4,1,2,412,New Customers
+CUST00712,265,4,199250.0,Kisumu,Social Media,1,2,2,122,Potential Loyalists
+CUST00713,129,9,533650.0,Nakuru,Referral,2,4,4,244,At Risk
+CUST00714,79,7,324625.0,Kiambu,Social Media,3,4,3,343,Champions
+CUST00715,63,3,64700.0,Nairobi,Walk-in,3,1,1,311,Potential Loyalists
+CUST00716,90,5,225230.0,Uasin Gishu,Referral,2,2,2,222,Potential Loyalists
+CUST00717,26,5,171000.0,Nairobi,Walk-in,4,2,2,422,Loyal Customers
+CUST00718,116,8,422500.0,Uasin Gishu,Walk-in,2,4,3,243,At Risk
+CUST00719,49,6,168100.0,Mombasa,Walk-in,3,3,2,332,Loyal Customers
+CUST00720,62,4,49175.0,Mombasa,Walk-in,3,2,1,321,Loyal Customers
+CUST00721,69,10,312750.0,Nairobi,Walk-in,3,4,3,343,Champions
+CUST00722,106,4,188575.0,Kiambu,Social Media,2,2,2,222,Potential Loyalists
+CUST00723,168,2,48500.0,Kiambu,Social Media,2,1,1,211,Potential Loyalists
+CUST00724,161,4,151990.0,Nakuru,Referral,2,2,2,222,Potential Loyalists
+CUST00725,80,4,110840.0,Kisumu,Referral,3,2,1,321,Loyal Customers
+CUST00726,49,4,244250.0,Nairobi,Online,3,2,2,322,Loyal Customers
+CUST00727,382,4,156000.0,Kisumu,Walk-in,1,2,2,122,Potential Loyalists
+CUST00728,126,4,267650.0,Kiambu,Referral,2,2,2,222,Potential Loyalists
+CUST00729,96,4,58800.0,Uasin Gishu,Walk-in,2,2,1,221,Potential Loyalists
+CUST00730,50,7,392400.0,Nakuru,Referral,3,4,3,343,Champions
+CUST00731,38,8,680300.0,Kiambu,Social Media,3,4,4,344,Champions
+CUST00732,302,4,96475.0,Mombasa,Referral,1,2,1,121,Potential Loyalists
+CUST00733,4,4,188020.0,Nairobi,Online,4,2,2,422,Loyal Customers
+CUST00734,58,6,629350.0,Mombasa,Social Media,3,3,4,334,Champions
+CUST00735,19,1,22000.0,Kisumu,Walk-in,4,1,1,411,New Customers
+CUST00736,211,3,432200.0,Nakuru,Online,1,1,3,113,Lost Customers
+CUST00737,10,8,496075.0,Nakuru,Walk-in,4,4,4,444,Champions
+CUST00738,66,4,55250.0,Nairobi,Online,3,2,1,321,Loyal Customers
+CUST00739,587,3,34700.0,Nairobi,Referral,1,1,1,111,Lost Customers
+CUST00740,14,7,396200.0,Kisumu,Walk-in,4,4,3,443,Champions
+CUST00741,55,7,504800.0,Kisumu,Social Media,3,4,4,344,Champions
+CUST00743,37,9,675600.0,Uasin Gishu,Referral,3,4,4,344,Champions
+CUST00744,126,3,102150.0,Kisumu,Referral,2,1,1,211,Potential Loyalists
+CUST00745,41,4,150825.0,Nakuru,Social Media,3,2,2,322,Loyal Customers
+CUST00746,126,6,658300.0,Kiambu,Online,2,3,4,234,At Risk
+CUST00747,155,5,415680.0,Kiambu,Walk-in,2,2,3,223,Potential Loyalists
+CUST00748,192,8,592240.0,Nairobi,Referral,1,4,4,144,At Risk
+CUST00749,130,1,110000.0,Nairobi,Social Media,2,1,1,211,Potential Loyalists
+CUST00750,10,5,160700.0,Nakuru,Walk-in,4,2,2,422,Loyal Customers
+CUST00751,331,2,137500.0,Nairobi,Referral,1,1,1,111,Lost Customers
+CUST00752,50,5,386600.0,Mombasa,Online,3,2,3,323,Loyal Customers
+CUST00753,11,5,139200.0,Nairobi,Online,4,2,1,421,Loyal Customers
+CUST00754,237,5,368625.0,Kisumu,Social Media,1,2,3,123,Potential Loyalists
+CUST00755,77,7,646760.0,Nakuru,Referral,3,4,4,344,Champions
+CUST00756,234,6,443150.0,Nairobi,Referral,1,3,3,133,At Risk
+CUST00757,83,6,244300.0,Kisumu,Referral,3,3,2,332,Loyal Customers
+CUST00758,171,6,381450.0,Kisumu,Referral,2,3,3,233,At Risk
+CUST00759,87,9,529920.0,Nairobi,Online,2,4,4,244,At Risk
+CUST00760,273,2,208800.0,Kisumu,Online,1,1,2,112,Lost Customers
+CUST00761,28,6,219825.0,Kiambu,Referral,4,3,2,432,Loyal Customers
+CUST00762,58,5,363540.0,Mombasa,Referral,3,2,3,323,Loyal Customers
+CUST00763,118,4,191350.0,Nairobi,Referral,2,2,2,222,Potential Loyalists
+CUST00764,97,6,546240.0,Kiambu,Referral,2,3,4,234,At Risk
+CUST00765,107,5,114950.0,Kisumu,Walk-in,2,2,1,221,Potential Loyalists
+CUST00766,334,6,827500.0,Nairobi,Walk-in,1,3,4,134,At Risk
+CUST00767,90,6,209600.0,Nairobi,Social Media,2,3,2,232,At Risk
+CUST00768,150,2,23300.0,Uasin Gishu,Online,2,1,1,211,Potential Loyalists
+CUST00769,17,7,626900.0,Nakuru,Referral,4,4,4,444,Champions
+CUST00770,40,4,181000.0,Nakuru,Online,3,2,2,322,Loyal Customers
+CUST00771,111,10,406820.0,Kisumu,Referral,2,4,3,243,At Risk
+CUST00772,92,2,35325.0,Kisumu,Walk-in,2,1,1,211,Potential Loyalists
+CUST00773,110,5,212800.0,Nakuru,Online,2,2,2,222,Potential Loyalists
+CUST00774,215,3,62500.0,Uasin Gishu,Referral,1,1,1,111,Lost Customers
+CUST00775,98,4,204300.0,Mombasa,Online,2,2,2,222,Potential Loyalists
+CUST00776,161,5,885600.0,Nairobi,Online,2,2,4,224,Potential Loyalists
+CUST00777,13,4,310250.0,Nairobi,Social Media,4,2,3,423,Loyal Customers
+CUST00778,108,4,217800.0,Nairobi,Online,2,2,2,222,Potential Loyalists
+CUST00779,7,8,818775.0,Nairobi,Referral,4,4,4,444,Champions
+CUST00780,97,6,157280.0,Kisumu,Walk-in,2,3,2,232,At Risk
+CUST00781,163,5,196840.0,Nakuru,Referral,2,2,2,222,Potential Loyalists
+CUST00782,53,6,542600.0,Nairobi,Referral,3,3,4,334,Champions
+CUST00783,15,7,179425.0,Uasin Gishu,Online,4,4,2,442,Loyal Customers
+CUST00784,67,5,636725.0,Kisumu,Social Media,3,2,4,324,Loyal Customers
+CUST00785,210,6,304950.0,Nairobi,Online,1,3,3,133,At Risk
+CUST00786,99,4,101325.0,Nairobi,Social Media,2,2,1,221,Potential Loyalists
+CUST00787,62,8,522950.0,Nairobi,Walk-in,3,4,4,344,Champions
+CUST00788,56,10,726110.0,Mombasa,Online,3,4,4,344,Champions
+CUST00789,30,3,619310.0,Kisumu,Referral,4,1,4,414,New Customers
+CUST00790,64,6,178800.0,Mombasa,Social Media,3,3,2,332,Loyal Customers
+CUST00791,318,2,18050.0,Uasin Gishu,Social Media,1,1,1,111,Lost Customers
+CUST00792,11,5,661200.0,Nairobi,Social Media,4,2,4,424,Loyal Customers
+CUST00793,23,6,309575.0,Uasin Gishu,Online,4,3,3,433,Champions
+CUST00794,226,6,105500.0,Kisumu,Online,1,3,1,131,At Risk
+CUST00795,263,5,70250.0,Kiambu,Online,1,2,1,121,Potential Loyalists
+CUST00796,15,6,99765.0,Kiambu,Social Media,4,3,1,431,Loyal Customers
+CUST00797,117,7,996350.0,Uasin Gishu,Referral,2,4,4,244,At Risk
+CUST00798,100,3,275970.0,Mombasa,Online,2,1,3,213,Potential Loyalists
+CUST00799,6,5,363620.0,Mombasa,Social Media,4,2,3,423,Loyal Customers
+CUST00800,243,5,431375.0,Uasin Gishu,Online,1,2,3,123,Potential Loyalists
+CUST00801,325,5,327100.0,Mombasa,Online,1,2,3,123,Potential Loyalists
+CUST00802,10,4,218000.0,Nairobi,Referral,4,2,2,422,Loyal Customers
+CUST00803,108,7,184860.0,Kiambu,Social Media,2,4,2,242,At Risk
+CUST00804,158,2,118000.0,Kisumu,Walk-in,2,1,1,211,Potential Loyalists
+CUST00805,85,6,214575.0,Nairobi,Social Media,3,3,2,332,Loyal Customers
+CUST00806,197,6,299200.0,Uasin Gishu,Walk-in,1,3,3,133,At Risk
+CUST00807,28,3,150000.0,Nairobi,Online,4,1,2,412,New Customers
+CUST00808,55,4,282825.0,Nairobi,Walk-in,3,2,3,323,Loyal Customers
+CUST00809,10,10,459690.0,Nakuru,Walk-in,4,4,4,444,Champions
+CUST00810,148,4,83725.0,Kiambu,Walk-in,2,2,1,221,Potential Loyalists
+CUST00811,113,6,382425.0,Nakuru,Walk-in,2,3,3,233,At Risk
+CUST00812,28,7,269400.0,Nakuru,Online,4,4,2,442,Loyal Customers
+CUST00813,156,5,174305.0,Mombasa,Online,2,2,2,222,Potential Loyalists
+CUST00814,212,1,50400.0,Nakuru,Walk-in,1,1,1,111,Lost Customers
+CUST00815,27,7,212500.0,Mombasa,Online,4,4,2,442,Loyal Customers
+CUST00816,297,4,324690.0,Kiambu,Online,1,2,3,123,Potential Loyalists
+CUST00817,47,5,179600.0,Nakuru,Online,3,2,2,322,Loyal Customers
+CUST00818,37,6,216620.0,Nakuru,Social Media,3,3,2,332,Loyal Customers
+CUST00819,155,6,94245.0,Nairobi,Referral,2,3,1,231,At Risk
+CUST00820,17,8,550710.0,Mombasa,Online,4,4,4,444,Champions
+CUST00821,43,7,205440.0,Nairobi,Online,3,4,2,342,Loyal Customers
+CUST00822,55,6,190325.0,Kiambu,Walk-in,3,3,2,332,Loyal Customers
+CUST00823,341,1,14850.0,Mombasa,Referral,1,1,1,111,Lost Customers
+CUST00824,13,6,450100.0,Uasin Gishu,Walk-in,4,3,4,434,Champions
+CUST00825,703,1,4000.0,Kiambu,Online,1,1,1,111,Lost Customers
+CUST00826,49,10,633175.0,Nairobi,Online,3,4,4,344,Champions
+CUST00827,53,4,214575.0,Nakuru,Referral,3,2,2,322,Loyal Customers
+CUST00828,374,2,191900.0,Mombasa,Walk-in,1,1,2,112,Lost Customers
+CUST00829,267,9,577500.0,Mombasa,Online,1,4,4,144,At Risk
+CUST00830,112,4,77160.0,Uasin Gishu,Walk-in,2,2,1,221,Potential Loyalists
+CUST00831,5,6,875750.0,Nakuru,Referral,4,3,4,434,Champions
+CUST00832,138,4,153325.0,Nakuru,Walk-in,2,2,2,222,Potential Loyalists
+CUST00833,29,6,513900.0,Nakuru,Walk-in,4,3,4,434,Champions
+CUST00834,161,6,345000.0,Kisumu,Referral,2,3,3,233,At Risk
+CUST00835,209,6,310500.0,Nakuru,Walk-in,1,3,3,133,At Risk
+CUST00836,23,9,264575.0,Nakuru,Referral,4,4,2,442,Loyal Customers
+CUST00837,50,4,176350.0,Kisumu,Social Media,3,2,2,322,Loyal Customers
+CUST00838,52,7,455550.0,Kisumu,Walk-in,3,4,4,344,Champions
+CUST00839,241,5,352450.0,Mombasa,Referral,1,2,3,123,Potential Loyalists
+CUST00840,146,5,163825.0,Nairobi,Social Media,2,2,2,222,Potential Loyalists
+CUST00841,593,2,87250.0,Mombasa,Social Media,1,1,1,111,Lost Customers
+CUST00842,122,7,511825.0,Kiambu,Social Media,2,4,4,244,At Risk
+CUST00843,223,6,165900.0,Nairobi,Walk-in,1,3,2,132,At Risk
+CUST00844,13,4,854950.0,Nakuru,Social Media,4,2,4,424,Loyal Customers
+CUST00845,329,2,37700.0,Nairobi,Online,1,1,1,111,Lost Customers
+CUST00846,18,3,151375.0,Nakuru,Walk-in,4,1,2,412,New Customers
+CUST00847,131,1,9000.0,Nairobi,Referral,2,1,1,211,Potential Loyalists
+CUST00848,182,2,77000.0,Kiambu,Online,1,1,1,111,Lost Customers
+CUST00849,42,4,434750.0,Nakuru,Online,3,2,3,323,Loyal Customers
+CUST00850,30,11,882775.0,Kisumu,Online,4,4,4,444,Champions
+CUST00851,62,5,861250.0,Nairobi,Social Media,3,2,4,324,Loyal Customers
+CUST00852,69,7,332755.0,Nairobi,Online,3,4,3,343,Champions
+CUST00853,229,7,375500.0,Kiambu,Social Media,1,4,3,143,At Risk
+CUST00854,112,4,340600.0,Mombasa,Social Media,2,2,3,223,Potential Loyalists
+CUST00855,43,5,265700.0,Mombasa,Walk-in,3,2,2,322,Loyal Customers
+CUST00856,15,7,565525.0,Nairobi,Online,4,4,4,444,Champions
+CUST00857,114,5,217500.0,Mombasa,Walk-in,2,2,2,222,Potential Loyalists
+CUST00858,55,6,278150.0,Nakuru,Online,3,3,3,333,Champions
+CUST00859,59,9,333675.0,Kisumu,Social Media,3,4,3,343,Champions
+CUST00860,391,3,199300.0,Nairobi,Walk-in,1,1,2,112,Lost Customers
+CUST00861,18,10,444425.0,Nakuru,Social Media,4,4,4,444,Champions
+CUST00862,15,6,788300.0,Kisumu,Referral,4,3,4,434,Champions
+CUST00863,69,6,371900.0,Mombasa,Online,3,3,3,333,Champions
+CUST00864,55,8,269820.0,Kiambu,Social Media,3,4,2,342,Loyal Customers
+CUST00865,113,4,197300.0,Nairobi,Walk-in,2,2,2,222,Potential Loyalists
+CUST00866,81,3,267960.0,Kisumu,Online,3,1,2,312,Potential Loyalists
+CUST00867,214,4,136600.0,Kiambu,Online,1,2,1,121,Potential Loyalists
+CUST00868,270,5,180125.0,Mombasa,Walk-in,1,2,2,122,Potential Loyalists
+CUST00869,262,4,275200.0,Mombasa,Social Media,1,2,3,123,Potential Loyalists
+CUST00870,161,5,229700.0,Uasin Gishu,Social Media,2,2,2,222,Potential Loyalists
+CUST00871,81,7,384975.0,Mombasa,Online,3,4,3,343,Champions
+CUST00872,94,4,51200.0,Kiambu,Referral,2,2,1,221,Potential Loyalists
+CUST00873,20,7,213600.0,Mombasa,Social Media,4,4,2,442,Loyal Customers
+CUST00874,99,4,91400.0,Kisumu,Social Media,2,2,1,221,Potential Loyalists
+CUST00875,9,8,407425.0,Kisumu,Social Media,4,4,3,443,Champions
+CUST00876,7,7,442000.0,Mombasa,Online,4,4,3,443,Champions
+CUST00877,245,4,351350.0,Kiambu,Online,1,2,3,123,Potential Loyalists
+CUST00878,68,6,371400.0,Uasin Gishu,Social Media,3,3,3,333,Champions
+CUST00879,76,8,592320.0,Nakuru,Walk-in,3,4,4,344,Champions
+CUST00880,280,3,364310.0,Nakuru,Online,1,1,3,113,Lost Customers
+CUST00881,16,4,121650.0,Kiambu,Referral,4,2,1,421,Loyal Customers
+CUST00882,13,5,561000.0,Uasin Gishu,Online,4,2,4,424,Loyal Customers
+CUST00883,306,3,115200.0,Kiambu,Social Media,1,1,1,111,Lost Customers
+CUST00884,285,4,416300.0,Nairobi,Social Media,1,2,3,123,Potential Loyalists
+CUST00885,92,6,803930.0,Kiambu,Online,2,3,4,234,At Risk
+CUST00886,99,9,521250.0,Nairobi,Walk-in,2,4,4,244,At Risk
+CUST00887,61,7,347925.0,Nakuru,Referral,3,4,3,343,Champions
+CUST00888,122,3,52250.0,Nairobi,Walk-in,2,1,1,211,Potential Loyalists
+CUST00889,279,3,426250.0,Nairobi,Online,1,1,3,113,Lost Customers
+CUST00890,81,6,1328700.0,Nairobi,Online,3,3,4,334,Champions
+CUST00891,257,3,82200.0,Uasin Gishu,Online,1,1,1,111,Lost Customers
+CUST00892,43,6,259210.0,Nairobi,Social Media,3,3,2,332,Loyal Customers
+CUST00893,55,8,148900.0,Mombasa,Referral,3,4,2,342,Loyal Customers
+CUST00894,7,3,439400.0,Nairobi,Walk-in,4,1,3,413,New Customers
+CUST00895,94,4,182850.0,Nairobi,Referral,2,2,2,222,Potential Loyalists
+CUST00896,49,7,346300.0,Nairobi,Walk-in,3,4,3,343,Champions
+CUST00897,45,9,181775.0,Mombasa,Walk-in,3,4,2,342,Loyal Customers
+CUST00898,274,3,160625.0,Mombasa,Social Media,1,1,2,112,Lost Customers
+CUST00899,28,5,428100.0,Kisumu,Social Media,4,2,3,423,Loyal Customers
+CUST00900,232,5,309250.0,Kisumu,Referral,1,2,3,123,Potential Loyalists
+CUST00901,689,2,54625.0,Kisumu,Social Media,1,1,1,111,Lost Customers
+CUST00902,386,3,378825.0,Kiambu,Walk-in,1,1,3,113,Lost Customers
+CUST00903,12,6,392450.0,Mombasa,Online,4,3,3,433,Champions
+CUST00904,81,8,262800.0,Mombasa,Referral,3,4,2,342,Loyal Customers
+CUST00905,326,3,52015.0,Mombasa,Online,1,1,1,111,Lost Customers
+CUST00906,20,8,243450.0,Nairobi,Social Media,4,4,2,442,Loyal Customers
+CUST00907,16,8,515825.0,Nairobi,Online,4,4,4,444,Champions
+CUST00908,115,5,431375.0,Uasin Gishu,Social Media,2,2,3,223,Potential Loyalists
+CUST00909,16,7,276925.0,Nakuru,Online,4,4,3,443,Champions
+CUST00910,145,5,86000.0,Mombasa,Online,2,2,1,221,Potential Loyalists
+CUST00911,176,3,148590.0,Nairobi,Social Media,1,1,2,112,Lost Customers
+CUST00912,337,4,273000.0,Kiambu,Referral,1,2,2,122,Potential Loyalists
+CUST00913,77,2,250200.0,Nairobi,Online,3,1,2,312,Potential Loyalists
+CUST00914,20,9,531700.0,Kisumu,Social Media,4,4,4,444,Champions
+CUST00915,151,3,72810.0,Uasin Gishu,Walk-in,2,1,1,211,Potential Loyalists
+CUST00916,142,6,374300.0,Uasin Gishu,Walk-in,2,3,3,233,At Risk
+CUST00917,23,6,258550.0,Kisumu,Referral,4,3,2,432,Loyal Customers
+CUST00918,112,2,24000.0,Nakuru,Social Media,2,1,1,211,Potential Loyalists
+CUST00919,53,5,812000.0,Mombasa,Walk-in,3,2,4,324,Loyal Customers
+CUST00920,18,6,663200.0,Kiambu,Walk-in,4,3,4,434,Champions
+CUST00921,4,5,442800.0,Kiambu,Online,4,2,3,423,Loyal Customers
+CUST00922,6,9,667200.0,Nairobi,Referral,4,4,4,444,Champions
+CUST00923,396,2,24125.0,Nairobi,Social Media,1,1,1,111,Lost Customers
+CUST00924,53,6,382835.0,Uasin Gishu,Social Media,3,3,3,333,Champions
+CUST00925,40,6,157250.0,Nairobi,Online,3,3,2,332,Loyal Customers
+CUST00926,67,3,71375.0,Kiambu,Referral,3,1,1,311,Potential Loyalists
+CUST00927,138,6,313440.0,Nakuru,Online,2,3,3,233,At Risk
+CUST00928,80,12,885825.0,Kiambu,Social Media,3,4,4,344,Champions
+CUST00929,355,4,92075.0,Uasin Gishu,Walk-in,1,2,1,121,Potential Loyalists
+CUST00930,39,6,401225.0,Nairobi,Walk-in,3,3,3,333,Champions
+CUST00931,92,6,710450.0,Nairobi,Social Media,2,3,4,234,At Risk
+CUST00932,151,5,400300.0,Uasin Gishu,Online,2,2,3,223,Potential Loyalists
+CUST00933,269,4,218850.0,Nairobi,Referral,1,2,2,122,Potential Loyalists
+CUST00934,41,6,250900.0,Uasin Gishu,Referral,3,3,2,332,Loyal Customers
+CUST00935,95,7,593700.0,Uasin Gishu,Walk-in,2,4,4,244,At Risk
+CUST00936,46,4,372250.0,Kiambu,Walk-in,3,2,3,323,Loyal Customers
+CUST00937,50,5,187650.0,Kiambu,Referral,3,2,2,322,Loyal Customers
+CUST00938,50,6,228820.0,Mombasa,Online,3,3,2,332,Loyal Customers
+CUST00939,103,3,155000.0,Kisumu,Social Media,2,1,2,212,Potential Loyalists
+CUST00940,34,7,547750.0,Kiambu,Referral,4,4,4,444,Champions
+CUST00941,49,8,710650.0,Mombasa,Referral,3,4,4,344,Champions
+CUST00942,88,11,330675.0,Nairobi,Online,2,4,3,243,At Risk
+CUST00943,36,6,476650.0,Uasin Gishu,Walk-in,4,3,4,434,Champions
+CUST00944,134,6,204310.0,Kisumu,Walk-in,2,3,2,232,At Risk
+CUST00945,15,6,967900.0,Nairobi,Online,4,3,4,434,Champions
+CUST00946,227,5,238975.0,Nakuru,Referral,1,2,2,122,Potential Loyalists
+CUST00947,100,3,69300.0,Nairobi,Walk-in,2,1,1,211,Potential Loyalists
+CUST00948,34,6,234400.0,Nairobi,Referral,4,3,2,432,Loyal Customers
+CUST00949,111,6,148080.0,Mombasa,Social Media,2,3,1,231,At Risk
+CUST00950,7,2,31400.0,Uasin Gishu,Walk-in,4,1,1,411,New Customers
+CUST00951,221,5,227375.0,Kiambu,Social Media,1,2,2,122,Potential Loyalists
+CUST00952,144,9,1086730.0,Nairobi,Online,2,4,4,244,At Risk
+CUST00953,141,6,385200.0,Uasin Gishu,Walk-in,2,3,3,233,At Risk
+CUST00954,65,2,70600.0,Nairobi,Referral,3,1,1,311,Potential Loyalists
+CUST00955,82,6,524250.0,Kiambu,Walk-in,3,3,4,334,Champions
+CUST00956,177,2,315000.0,Mombasa,Social Media,1,1,3,113,Lost Customers
+CUST00957,86,4,85300.0,Nairobi,Referral,2,2,1,221,Potential Loyalists
+CUST00958,255,7,333450.0,Kiambu,Social Media,1,4,3,143,At Risk
+CUST00959,119,5,93750.0,Nakuru,Social Media,2,2,1,221,Potential Loyalists
+CUST00960,5,7,666550.0,Nairobi,Walk-in,4,4,4,444,Champions
+CUST00961,287,2,107000.0,Nakuru,Social Media,1,1,1,111,Lost Customers
+CUST00962,73,5,478100.0,Nairobi,Online,3,2,4,324,Loyal Customers
+CUST00963,15,9,395200.0,Kisumu,Online,4,4,3,443,Champions
+CUST00964,49,7,363600.0,Uasin Gishu,Referral,3,4,3,343,Champions
+CUST00965,12,5,298020.0,Kisumu,Online,4,2,3,423,Loyal Customers
+CUST00966,223,4,518150.0,Kiambu,Referral,1,2,4,124,Potential Loyalists
+CUST00967,167,6,405540.0,Uasin Gishu,Online,2,3,3,233,At Risk
+CUST00968,80,9,262450.0,Mombasa,Referral,3,4,2,342,Loyal Customers
+CUST00969,3,7,844175.0,Mombasa,Social Media,4,4,4,444,Champions
+CUST00970,113,7,320155.0,Nairobi,Walk-in,2,4,3,243,At Risk
+CUST00971,233,4,100300.0,Uasin Gishu,Referral,1,2,1,121,Potential Loyalists
+CUST00972,4,2,20825.0,Mombasa,Online,4,1,1,411,New Customers
+CUST00973,8,6,957975.0,Mombasa,Social Media,4,3,4,434,Champions
+CUST00974,138,6,631850.0,Nairobi,Walk-in,2,3,4,234,At Risk
+CUST00975,9,4,304450.0,Mombasa,Walk-in,4,2,3,423,Loyal Customers
+CUST00976,14,3,182700.0,Nairobi,Walk-in,4,1,2,412,New Customers
+CUST00977,194,6,199700.0,Nairobi,Social Media,1,3,2,132,At Risk
+CUST00978,127,3,249250.0,Nakuru,Online,2,1,2,212,Potential Loyalists
+CUST00979,239,7,144875.0,Nairobi,Walk-in,1,4,1,141,At Risk
+CUST00980,31,6,358750.0,Uasin Gishu,Referral,4,3,3,433,Champions
+CUST00981,45,8,148700.0,Kiambu,Social Media,3,4,2,342,Loyal Customers
+CUST00982,26,5,170050.0,Mombasa,Walk-in,4,2,2,422,Loyal Customers
+CUST00983,323,5,271210.0,Nairobi,Online,1,2,2,122,Potential Loyalists
+CUST00984,270,2,110300.0,Nakuru,Online,1,1,1,111,Lost Customers
+CUST00985,166,4,208890.0,Nakuru,Online,2,2,2,222,Potential Loyalists
+CUST00986,218,5,191000.0,Mombasa,Walk-in,1,2,2,122,Potential Loyalists
+CUST00987,41,7,1345150.0,Nakuru,Referral,3,4,4,344,Champions
+CUST00988,16,6,114075.0,Nairobi,Online,4,3,1,431,Loyal Customers
+CUST00989,124,2,62400.0,Kiambu,Walk-in,2,1,1,211,Potential Loyalists
+CUST00990,159,5,357100.0,Uasin Gishu,Online,2,2,3,223,Potential Loyalists
+CUST00991,110,10,721765.0,Nakuru,Walk-in,2,4,4,244,At Risk
+CUST00992,23,12,845720.0,Kiambu,Online,4,4,4,444,Champions
+CUST00993,615,1,42750.0,Nairobi,Online,1,1,1,111,Lost Customers
+CUST00994,232,4,119925.0,Kisumu,Walk-in,1,2,1,121,Potential Loyalists
+CUST00995,66,4,638000.0,Nairobi,Referral,3,2,4,324,Loyal Customers
+CUST00996,33,4,176775.0,Nairobi,Referral,4,2,2,422,Loyal Customers
+CUST00997,57,5,255500.0,Nakuru,Walk-in,3,2,2,322,Loyal Customers
+CUST00998,288,3,147000.0,Kiambu,Online,1,1,1,111,Lost Customers
+CUST00999,336,2,19300.0,Uasin Gishu,Online,1,1,1,111,Lost Customers
+CUST01000,208,3,284000.0,Nairobi,Online,1,1,3,113,Lost Customers
+CUST01001,206,5,77000.0,Nairobi,Referral,1,2,1,121,Potential Loyalists
+CUST01002,229,3,558725.0,Nakuru,Referral,1,1,4,114,Lost Customers
+CUST01003,421,3,33325.0,Nakuru,Online,1,1,1,111,Lost Customers
+CUST01004,66,6,226335.0,Uasin Gishu,Online,3,3,2,332,Loyal Customers
+CUST01005,24,5,94450.0,Uasin Gishu,Online,4,2,1,421,Loyal Customers
+CUST01006,343,6,488775.0,Mombasa,Social Media,1,3,4,134,At Risk
+CUST01007,139,2,15425.0,Kiambu,Referral,2,1,1,211,Potential Loyalists
+CUST01008,118,6,367700.0,Mombasa,Referral,2,3,3,233,At Risk
+CUST01009,23,9,581720.0,Kiambu,Social Media,4,4,4,444,Champions
+CUST01010,4,9,353100.0,Mombasa,Social Media,4,4,3,443,Champions
+CUST01011,60,2,84350.0,Kisumu,Walk-in,3,1,1,311,Potential Loyalists
+CUST01012,64,6,287545.0,Uasin Gishu,Online,3,3,3,333,Champions
+CUST01013,5,8,296550.0,Nakuru,Online,4,4,3,443,Champions
+CUST01014,209,5,137660.0,Uasin Gishu,Walk-in,1,3,1,131,At Risk
+CUST01015,62,7,440990.0,Mombasa,Social Media,3,4,3,343,Champions
+CUST01016,23,9,135820.0,Mombasa,Online,4,4,1,441,Loyal Customers
+CUST01017,74,8,553850.0,Uasin Gishu,Walk-in,3,4,4,344,Champions
+CUST01018,5,4,558850.0,Uasin Gishu,Walk-in,4,2,4,424,Loyal Customers
+CUST01019,356,5,118350.0,Kisumu,Walk-in,1,3,1,131,At Risk
+CUST01020,388,2,403750.0,Kisumu,Social Media,1,1,3,113,Lost Customers
+CUST01021,298,4,198500.0,Kisumu,Referral,1,2,2,122,Potential Loyalists
+CUST01022,144,2,9800.0,Mombasa,Referral,2,1,1,211,Potential Loyalists
+CUST01023,6,9,799600.0,Nakuru,Social Media,4,4,4,444,Champions
+CUST01024,396,3,326265.0,Kisumu,Online,1,1,3,113,Lost Customers
+CUST01025,228,8,438025.0,Uasin Gishu,Online,1,4,3,143,At Risk
+CUST01026,236,9,452950.0,Kiambu,Online,1,4,4,144,At Risk
+CUST01027,16,6,342100.0,Mombasa,Walk-in,4,3,3,433,Champions
+CUST01028,113,6,829350.0,Nakuru,Walk-in,2,3,4,234,At Risk
+CUST01029,86,6,368650.0,Mombasa,Social Media,2,3,3,233,At Risk
+CUST01030,134,3,246500.0,Nakuru,Online,2,1,2,212,Potential Loyalists
+CUST01031,103,6,720350.0,Nairobi,Walk-in,2,3,4,234,At Risk
+CUST01032,6,6,415400.0,Nairobi,Online,4,3,3,433,Champions
+CUST01033,82,5,365500.0,Mombasa,Online,3,3,3,333,Champions
+CUST01034,16,8,268100.0,Kiambu,Online,4,4,2,442,Loyal Customers
+CUST01035,92,5,148175.0,Nairobi,Walk-in,2,3,1,231,At Risk
+CUST01036,250,3,167750.0,Uasin Gishu,Online,1,1,2,112,Lost Customers
+CUST01037,17,7,561075.0,Mombasa,Referral,4,4,4,444,Champions
+CUST01038,27,4,228425.0,Nakuru,Walk-in,4,2,2,422,Loyal Customers
+CUST01039,231,7,219515.0,Nairobi,Online,1,4,2,142,At Risk
+CUST01040,30,11,312150.0,Nairobi,Online,4,4,3,443,Champions
+CUST01041,60,5,596800.0,Mombasa,Walk-in,3,3,4,334,Champions
+CUST01042,120,6,422550.0,Nairobi,Social Media,2,3,3,233,At Risk
+CUST01043,103,8,392400.0,Uasin Gishu,Online,2,4,3,243,At Risk
+CUST01044,25,5,291100.0,Nakuru,Walk-in,4,3,3,433,Champions
+CUST01045,101,4,248500.0,Kisumu,Referral,2,2,2,222,Potential Loyalists
+CUST01046,256,2,178550.0,Nakuru,Walk-in,1,1,2,112,Lost Customers
+CUST01047,29,4,277400.0,Nairobi,Referral,4,2,3,423,Loyal Customers
+CUST01048,255,3,269800.0,Nairobi,Walk-in,1,1,2,112,Lost Customers
+CUST01049,233,2,106600.0,Kisumu,Social Media,1,1,1,111,Lost Customers
+CUST01050,44,7,487125.0,Kisumu,Referral,3,4,4,344,Champions
+CUST01051,97,5,169750.0,Mombasa,Referral,2,3,2,232,At Risk
+CUST01052,15,4,75950.0,Nakuru,Referral,4,2,1,421,Loyal Customers
+CUST01053,24,7,208475.0,Nairobi,Social Media,4,4,2,442,Loyal Customers
+CUST01054,51,2,62000.0,Mombasa,Walk-in,3,1,1,311,Potential Loyalists
+CUST01055,264,4,137550.0,Kisumu,Social Media,1,2,1,121,Potential Loyalists
+CUST01056,318,3,250600.0,Nakuru,Online,1,1,2,112,Lost Customers
+CUST01057,16,5,155350.0,Nairobi,Referral,4,3,2,432,Loyal Customers
+CUST01058,65,7,297825.0,Nairobi,Social Media,3,4,3,343,Champions
+CUST01059,54,4,147590.0,Kisumu,Online,3,2,1,321,Loyal Customers
+CUST01060,20,7,611900.0,Kisumu,Referral,4,4,4,444,Champions
+CUST01061,80,7,557515.0,Nairobi,Walk-in,3,4,4,344,Champions
+CUST01062,75,7,307200.0,Kiambu,Referral,3,4,3,343,Champions
+CUST01063,174,3,221675.0,Mombasa,Online,1,1,2,112,Lost Customers
+CUST01064,143,6,512330.0,Uasin Gishu,Social Media,2,3,4,234,At Risk
+CUST01065,49,8,647100.0,Nairobi,Online,3,4,4,344,Champions
+CUST01066,98,4,218200.0,Uasin Gishu,Referral,2,2,2,222,Potential Loyalists
+CUST01067,47,5,122350.0,Uasin Gishu,Walk-in,3,3,1,331,Loyal Customers
+CUST01068,190,2,156000.0,Nairobi,Online,1,1,2,112,Lost Customers
+CUST01069,35,6,198200.0,Nakuru,Walk-in,4,3,2,432,Loyal Customers
+CUST01070,62,5,276250.0,Uasin Gishu,Walk-in,3,3,3,333,Champions
+CUST01071,64,5,265400.0,Kisumu,Online,3,3,2,332,Loyal Customers
+CUST01072,197,4,381000.0,Nairobi,Online,1,2,3,123,Potential Loyalists
+CUST01073,24,9,623000.0,Kiambu,Online,4,4,4,444,Champions
+CUST01074,22,6,487090.0,Nairobi,Referral,4,3,4,434,Champions
+CUST01075,64,5,99850.0,Mombasa,Referral,3,3,1,331,Loyal Customers
+CUST01076,40,5,146600.0,Uasin Gishu,Referral,3,3,1,331,Loyal Customers
+CUST01077,20,4,272500.0,Kisumu,Online,4,2,2,422,Loyal Customers
+CUST01078,155,9,515800.0,Mombasa,Social Media,2,4,4,244,At Risk
+CUST01079,98,7,521120.0,Kiambu,Walk-in,2,4,4,244,At Risk
+CUST01080,75,5,184675.0,Uasin Gishu,Social Media,3,3,2,332,Loyal Customers
+CUST01081,353,6,598450.0,Kiambu,Online,1,3,4,134,At Risk
+CUST01082,135,3,114300.0,Mombasa,Walk-in,2,1,1,211,Potential Loyalists
+CUST01083,223,2,151050.0,Nakuru,Walk-in,1,1,2,112,Lost Customers
+CUST01084,95,5,141780.0,Nairobi,Walk-in,2,3,1,231,At Risk
+CUST01085,129,4,179500.0,Kiambu,Referral,2,2,2,222,Potential Loyalists
+CUST01086,4,9,490675.0,Nairobi,Online,4,4,4,444,Champions
+CUST01087,155,6,276000.0,Nakuru,Social Media,2,3,3,233,At Risk
+CUST01088,18,5,142100.0,Kisumu,Social Media,4,3,1,431,Loyal Customers
+CUST01089,240,4,264000.0,Kisumu,Online,1,2,2,122,Potential Loyalists
+CUST01090,124,7,442220.0,Nakuru,Online,2,4,3,243,At Risk
+CUST01091,268,3,74600.0,Nakuru,Social Media,1,1,1,111,Lost Customers
+CUST01092,14,5,144800.0,Nairobi,Online,4,3,1,431,Loyal Customers
+CUST01093,127,6,279240.0,Kiambu,Walk-in,2,3,3,233,At Risk
+CUST01094,107,8,793350.0,Nakuru,Referral,2,4,4,244,At Risk
+CUST01095,1,8,322940.0,Nairobi,Online,4,4,3,443,Champions
+CUST01096,109,1,75600.0,Nairobi,Walk-in,2,1,1,211,Potential Loyalists
+CUST01097,328,3,186500.0,Nairobi,Walk-in,1,1,2,112,Lost Customers
+CUST01098,152,7,340850.0,Kisumu,Online,2,4,3,243,At Risk
+CUST01099,71,8,269050.0,Nakuru,Online,3,4,2,342,Loyal Customers
+CUST01100,109,5,78575.0,Kiambu,Walk-in,2,3,1,231,At Risk
+CUST01101,62,7,517005.0,Kiambu,Referral,3,4,4,344,Champions
+CUST01102,245,5,527090.0,Kisumu,Referral,1,3,4,134,At Risk
+CUST01103,14,7,512125.0,Nairobi,Social Media,4,4,4,444,Champions
+CUST01104,11,8,708800.0,Mombasa,Social Media,4,4,4,444,Champions
+CUST01105,160,7,913875.0,Mombasa,Walk-in,2,4,4,244,At Risk
+CUST01106,21,7,571700.0,Mombasa,Social Media,4,4,4,444,Champions
+CUST01107,33,6,974400.0,Uasin Gishu,Online,4,3,4,434,Champions
+CUST01108,370,6,556700.0,Nakuru,Referral,1,3,4,134,At Risk
+CUST01109,121,3,214400.0,Mombasa,Referral,2,1,2,212,Potential Loyalists
+CUST01110,72,7,332525.0,Nairobi,Online,3,4,3,343,Champions
+CUST01111,94,6,407300.0,Nairobi,Walk-in,2,3,3,233,At Risk
+CUST01112,14,6,196400.0,Kisumu,Referral,4,3,2,432,Loyal Customers
+CUST01113,172,6,352725.0,Mombasa,Social Media,2,3,3,233,At Risk
+CUST01114,631,2,484000.0,Nakuru,Referral,1,1,4,114,Lost Customers
+CUST01115,121,3,98300.0,Kisumu,Social Media,2,1,1,211,Potential Loyalists
+CUST01116,34,4,139400.0,Nairobi,Social Media,4,2,1,421,Loyal Customers
+CUST01118,8,8,504325.0,Nairobi,Walk-in,4,4,4,444,Champions
+CUST01119,14,5,554375.0,Nairobi,Walk-in,4,3,4,434,Champions
+CUST01120,123,4,67760.0,Uasin Gishu,Walk-in,2,2,1,221,Potential Loyalists
+CUST01121,3,5,184575.0,Nairobi,Online,4,3,2,432,Loyal Customers
+CUST01122,66,9,509815.0,Nairobi,Social Media,3,4,4,344,Champions
+CUST01123,277,3,92375.0,Nairobi,Walk-in,1,1,1,111,Lost Customers
+CUST01124,13,8,101945.0,Uasin Gishu,Online,4,4,1,441,Loyal Customers
+CUST01125,21,6,208200.0,Nairobi,Online,4,3,2,432,Loyal Customers
+CUST01126,105,3,36100.0,Nakuru,Social Media,2,1,1,211,Potential Loyalists
+CUST01127,131,4,544050.0,Nairobi,Online,2,2,4,224,Potential Loyalists
+CUST01128,22,9,507200.0,Mombasa,Online,4,4,4,444,Champions
+CUST01129,246,4,283300.0,Kiambu,Online,1,2,3,123,Potential Loyalists
+CUST01130,87,7,461425.0,Mombasa,Referral,2,4,4,244,At Risk
+CUST01131,82,5,224150.0,Kiambu,Online,3,3,2,332,Loyal Customers
+CUST01132,163,7,334960.0,Mombasa,Social Media,2,4,3,243,At Risk
+CUST01133,191,8,268925.0,Nakuru,Social Media,1,4,2,142,At Risk
+CUST01134,32,4,399900.0,Nairobi,Social Media,4,2,3,423,Loyal Customers
+CUST01135,120,4,212025.0,Kisumu,Walk-in,2,2,2,222,Potential Loyalists
+CUST01136,127,4,362000.0,Kiambu,Walk-in,2,2,3,223,Potential Loyalists
+CUST01137,489,2,31000.0,Mombasa,Referral,1,1,1,111,Lost Customers
+CUST01138,25,6,221940.0,Nairobi,Referral,4,3,2,432,Loyal Customers
+CUST01139,88,8,469850.0,Uasin Gishu,Social Media,2,4,4,244,At Risk
+CUST01140,319,6,265400.0,Nairobi,Online,1,3,2,132,At Risk
+CUST01141,29,5,419400.0,Nairobi,Online,4,3,3,433,Champions
+CUST01142,105,5,150200.0,Mombasa,Walk-in,2,3,2,232,At Risk
+CUST01143,70,8,281085.0,Nairobi,Walk-in,3,4,3,343,Champions
+CUST01144,494,2,349000.0,Nakuru,Social Media,1,1,3,113,Lost Customers
+CUST01145,458,7,183725.0,Kisumu,Online,1,4,2,142,At Risk
+CUST01146,7,8,391900.0,Mombasa,Online,4,4,3,443,Champions
+CUST01147,322,4,222800.0,Nairobi,Walk-in,1,2,2,122,Potential Loyalists
+CUST01148,43,5,535200.0,Mombasa,Walk-in,3,3,4,334,Champions
+CUST01149,1,9,509250.0,Mombasa,Walk-in,4,4,4,444,Champions
+CUST01150,57,5,402650.0,Mombasa,Walk-in,3,3,3,333,Champions
+CUST01151,256,4,181450.0,Kisumu,Walk-in,1,2,2,122,Potential Loyalists
+CUST01152,16,5,853050.0,Nairobi,Online,4,3,4,434,Champions
+CUST01153,34,3,409000.0,Kisumu,Referral,4,1,3,413,New Customers
+CUST01154,199,3,194800.0,Mombasa,Online,1,1,2,112,Lost Customers
+CUST01155,662,2,161800.0,Kiambu,Referral,1,1,2,112,Lost Customers
+CUST01156,9,10,475095.0,Kisumu,Online,4,4,4,444,Champions
+CUST01157,394,5,475300.0,Nakuru,Referral,1,3,4,134,At Risk
+CUST01158,55,9,349900.0,Kisumu,Referral,3,4,3,343,Champions
+CUST01159,61,5,94700.0,Nairobi,Walk-in,3,3,1,331,Loyal Customers
+CUST01160,93,6,349200.0,Mombasa,Online,2,3,3,233,At Risk
+CUST01161,313,3,348100.0,Kisumu,Referral,1,1,3,113,Lost Customers
+CUST01162,331,5,215400.0,Uasin Gishu,Social Media,1,3,2,132,At Risk
+CUST01163,163,9,841275.0,Nakuru,Walk-in,2,4,4,244,At Risk
+CUST01164,399,4,185500.0,Nakuru,Walk-in,1,2,2,122,Potential Loyalists
+CUST01165,68,8,277935.0,Nairobi,Online,3,4,3,343,Champions
+CUST01166,270,2,267750.0,Nakuru,Walk-in,1,1,2,112,Lost Customers
+CUST01167,6,7,618310.0,Nakuru,Referral,4,4,4,444,Champions
+CUST01168,4,6,215000.0,Kiambu,Online,4,3,2,432,Loyal Customers
+CUST01169,141,2,68800.0,Nakuru,Walk-in,2,1,1,211,Potential Loyalists
+CUST01170,15,6,483100.0,Nairobi,Social Media,4,3,4,434,Champions
+CUST01171,227,7,696000.0,Uasin Gishu,Referral,1,4,4,144,At Risk
+CUST01172,195,9,619320.0,Kisumu,Online,1,4,4,144,At Risk
+CUST01173,29,6,391030.0,Kiambu,Referral,4,3,3,433,Champions
+CUST01174,205,7,373475.0,Kiambu,Social Media,1,4,3,143,At Risk
+CUST01175,73,4,58100.0,Kisumu,Referral,3,2,1,321,Loyal Customers
+CUST01176,275,4,453450.0,Nakuru,Walk-in,1,2,4,124,Potential Loyalists
+CUST01177,8,3,41650.0,Mombasa,Online,4,1,1,411,New Customers
+CUST01178,161,6,542350.0,Kisumu,Walk-in,2,3,4,234,At Risk
+CUST01179,266,3,189600.0,Kisumu,Online,1,1,2,112,Lost Customers
+CUST01180,20,3,122075.0,Kiambu,Walk-in,4,1,1,411,New Customers
+CUST01181,52,4,209700.0,Kisumu,Online,3,2,2,322,Loyal Customers
+CUST01182,34,4,427700.0,Nairobi,Referral,4,2,3,423,Loyal Customers
+CUST01183,33,4,229500.0,Uasin Gishu,Referral,4,2,2,422,Loyal Customers
+CUST01184,2,6,168300.0,Nairobi,Referral,4,3,2,432,Loyal Customers
+CUST01185,260,5,307200.0,Nairobi,Online,1,3,3,133,At Risk
+CUST01186,82,4,405500.0,Nakuru,Referral,3,2,3,323,Loyal Customers
+CUST01187,39,4,237400.0,Nakuru,Referral,3,2,2,322,Loyal Customers
+CUST01188,633,1,32000.0,Uasin Gishu,Walk-in,1,1,1,111,Lost Customers
+CUST01189,9,4,201050.0,Nakuru,Walk-in,4,2,2,422,Loyal Customers
+CUST01190,146,5,206125.0,Nairobi,Social Media,2,3,2,232,At Risk
+CUST01191,35,8,1344400.0,Kisumu,Referral,4,4,4,444,Champions
+CUST01192,46,4,71320.0,Nakuru,Referral,3,2,1,321,Loyal Customers
+CUST01193,9,4,193700.0,Kisumu,Online,4,2,2,422,Loyal Customers
+CUST01194,63,4,482750.0,Kisumu,Online,3,2,4,324,Loyal Customers
+CUST01195,129,5,438950.0,Nairobi,Referral,2,3,3,233,At Risk
+CUST01196,133,5,249125.0,Kisumu,Referral,2,3,2,232,At Risk
+CUST01197,328,5,570900.0,Nairobi,Referral,1,3,4,134,At Risk
+CUST01198,52,8,386295.0,Mombasa,Social Media,3,4,3,343,Champions
+CUST01199,114,5,286400.0,Kiambu,Referral,2,3,3,233,At Risk
+CUST01200,53,4,274500.0,Kisumu,Walk-in,3,2,3,323,Loyal Customers
+CUST01201,110,10,246340.0,Nakuru,Referral,2,4,2,242,At Risk
+CUST01202,65,4,595000.0,Kiambu,Social Media,3,2,4,324,Loyal Customers
+CUST01203,13,3,120900.0,Mombasa,Walk-in,4,1,1,411,New Customers
+CUST01204,34,6,445800.0,Kiambu,Referral,4,3,4,434,Champions
+CUST01205,215,8,848225.0,Nakuru,Social Media,1,4,4,144,At Risk
+CUST01206,162,3,90650.0,Nairobi,Social Media,2,1,1,211,Potential Loyalists
+CUST01208,162,5,504630.0,Mombasa,Social Media,2,3,4,234,At Risk
+CUST01209,80,5,188770.0,Nairobi,Social Media,3,3,2,332,Loyal Customers
+CUST01210,260,6,218350.0,Nakuru,Social Media,1,3,2,132,At Risk
+CUST01211,237,6,132630.0,Nairobi,Online,1,3,1,131,At Risk
+CUST01212,74,3,237500.0,Nakuru,Social Media,3,1,2,312,Potential Loyalists
+CUST01213,36,2,57000.0,Uasin Gishu,Walk-in,4,1,1,411,New Customers
+CUST01214,172,6,370700.0,Nairobi,Referral,2,3,3,233,At Risk
+CUST01215,215,6,332225.0,Nakuru,Social Media,1,3,3,133,At Risk
+CUST01216,74,4,424150.0,Nakuru,Social Media,3,2,3,323,Loyal Customers
+CUST01217,567,4,75050.0,Kiambu,Walk-in,1,2,1,121,Potential Loyalists
+CUST01218,7,9,750100.0,Kiambu,Walk-in,4,4,4,444,Champions
+CUST01219,59,3,155850.0,Nairobi,Social Media,3,1,2,312,Potential Loyalists
+CUST01220,89,6,352260.0,Uasin Gishu,Referral,2,3,3,233,At Risk
+CUST01221,342,4,739625.0,Nairobi,Referral,1,2,4,124,Potential Loyalists
+CUST01222,118,2,26450.0,Mombasa,Social Media,2,1,1,211,Potential Loyalists
+CUST01223,331,6,462800.0,Nairobi,Referral,1,3,4,134,At Risk
+CUST01224,226,6,371800.0,Mombasa,Walk-in,1,3,3,133,At Risk
+CUST01225,63,6,342130.0,Nairobi,Social Media,3,3,3,333,Champions
+CUST01226,30,4,135500.0,Nairobi,Social Media,4,2,1,421,Loyal Customers
+CUST01227,48,8,473240.0,Nakuru,Social Media,3,4,4,344,Champions
+CUST01228,27,3,63725.0,Kiambu,Online,4,1,1,411,New Customers
+CUST01229,121,8,238025.0,Nairobi,Online,2,4,2,242,At Risk
+CUST01230,18,8,546380.0,Kiambu,Online,4,4,4,444,Champions
+CUST01231,20,6,353025.0,Nairobi,Walk-in,4,3,3,433,Champions
+CUST01232,281,3,35350.0,Kiambu,Online,1,1,1,111,Lost Customers
+CUST01233,35,3,32200.0,Mombasa,Walk-in,4,1,1,411,New Customers
+CUST01234,211,8,317600.0,Kiambu,Referral,1,4,3,143,At Risk
+CUST01235,33,6,112000.0,Nairobi,Referral,4,3,1,431,Loyal Customers
+CUST01236,119,2,33725.0,Nairobi,Referral,2,1,1,211,Potential Loyalists
+CUST01237,110,8,454210.0,Kiambu,Walk-in,2,4,4,244,At Risk
+CUST01238,32,9,391640.0,Mombasa,Online,4,4,3,443,Champions
+CUST01239,248,4,579500.0,Nairobi,Walk-in,1,2,4,124,Potential Loyalists
+CUST01240,106,4,129550.0,Nairobi,Referral,2,2,1,221,Potential Loyalists
+CUST01241,29,7,240200.0,Uasin Gishu,Referral,4,4,2,442,Loyal Customers
+CUST01242,94,7,370400.0,Nairobi,Online,2,4,3,243,At Risk
+CUST01243,173,6,372600.0,Nairobi,Online,1,3,3,133,At Risk
+CUST01244,14,6,414260.0,Nakuru,Referral,4,3,3,433,Champions
+CUST01245,66,5,271620.0,Nairobi,Social Media,3,3,2,332,Loyal Customers
+CUST01246,106,9,717700.0,Mombasa,Online,2,4,4,244,At Risk
+CUST01247,16,5,185300.0,Uasin Gishu,Referral,4,3,2,432,Loyal Customers
+CUST01248,232,4,534810.0,Kisumu,Social Media,1,2,4,124,Potential Loyalists
+CUST01249,99,4,78350.0,Nairobi,Online,2,2,1,221,Potential Loyalists
+CUST01250,246,2,36400.0,Kisumu,Social Media,1,1,1,111,Lost Customers
+CUST01251,106,3,106000.0,Nakuru,Online,2,1,1,211,Potential Loyalists
+CUST01252,43,6,539300.0,Kisumu,Online,3,3,4,334,Champions
+CUST01253,65,5,247900.0,Uasin Gishu,Walk-in,3,3,2,332,Loyal Customers
+CUST01254,172,3,292000.0,Nairobi,Social Media,2,1,3,213,Potential Loyalists
+CUST01255,43,9,590850.0,Kisumu,Referral,3,4,4,344,Champions
+CUST01256,51,5,298350.0,Kisumu,Online,3,3,3,333,Champions
+CUST01257,63,4,123425.0,Nakuru,Online,3,2,1,321,Loyal Customers
+CUST01258,7,8,528210.0,Nairobi,Social Media,4,4,4,444,Champions
+CUST01259,238,6,293295.0,Uasin Gishu,Referral,1,3,3,133,At Risk
+CUST01260,138,6,265855.0,Mombasa,Referral,2,3,2,232,At Risk
+CUST01261,80,2,20700.0,Uasin Gishu,Online,3,1,1,311,Potential Loyalists
+CUST01262,39,5,261600.0,Uasin Gishu,Online,3,3,2,332,Loyal Customers
+CUST01263,153,6,166900.0,Mombasa,Online,2,3,2,232,At Risk
+CUST01264,319,5,202175.0,Kisumu,Online,1,3,2,132,At Risk
+CUST01265,269,4,241300.0,Uasin Gishu,Walk-in,1,2,2,122,Potential Loyalists
+CUST01266,17,6,98100.0,Nairobi,Social Media,4,3,1,431,Loyal Customers
+CUST01267,37,3,134200.0,Nakuru,Referral,3,1,1,311,Potential Loyalists
+CUST01268,35,5,56955.0,Kiambu,Social Media,4,3,1,431,Loyal Customers
+CUST01269,27,6,323225.0,Kisumu,Online,4,3,3,433,Champions
+CUST01270,251,3,29925.0,Uasin Gishu,Online,1,1,1,111,Lost Customers
+CUST01271,4,5,183400.0,Kisumu,Social Media,4,3,2,432,Loyal Customers
+CUST01272,326,3,267700.0,Kiambu,Walk-in,1,1,2,112,Lost Customers
+CUST01273,32,3,65280.0,Nakuru,Online,4,1,1,411,New Customers
+CUST01274,242,2,39150.0,Kiambu,Walk-in,1,1,1,111,Lost Customers
+CUST01275,53,4,136400.0,Nairobi,Social Media,3,2,1,321,Loyal Customers
+CUST01276,230,6,217550.0,Kisumu,Referral,1,3,2,132,At Risk
+CUST01277,36,5,207550.0,Nairobi,Online,4,3,2,432,Loyal Customers
+CUST01278,154,2,74875.0,Kisumu,Walk-in,2,1,1,211,Potential Loyalists
+CUST01279,96,4,515200.0,Uasin Gishu,Referral,2,2,4,224,Potential Loyalists
+CUST01280,77,8,392000.0,Mombasa,Referral,3,4,3,343,Champions
+CUST01281,104,9,648175.0,Nakuru,Referral,2,4,4,244,At Risk
+CUST01282,136,3,228800.0,Uasin Gishu,Referral,2,1,2,212,Potential Loyalists
+CUST01283,152,6,570000.0,Nairobi,Referral,2,3,4,234,At Risk
+CUST01284,35,8,205600.0,Mombasa,Social Media,4,4,2,442,Loyal Customers
+CUST01285,33,7,267075.0,Nairobi,Social Media,4,4,2,442,Loyal Customers
+CUST01286,32,12,490865.0,Kiambu,Online,4,4,4,444,Champions
+CUST01287,1,8,441000.0,Uasin Gishu,Social Media,4,4,3,443,Champions
+CUST01288,80,7,1086050.0,Kiambu,Referral,3,4,4,344,Champions
+CUST01289,376,5,708000.0,Uasin Gishu,Online,1,3,4,134,At Risk
+CUST01290,49,6,318750.0,Nakuru,Online,3,3,3,333,Champions
+CUST01291,12,7,479125.0,Kisumu,Walk-in,4,4,4,444,Champions
+CUST01292,52,4,429650.0,Mombasa,Social Media,3,2,3,323,Loyal Customers
+CUST01293,41,3,115250.0,Nairobi,Online,3,1,1,311,Potential Loyalists
+CUST01294,193,6,247120.0,Nakuru,Social Media,1,3,2,132,At Risk
+CUST01295,15,10,407175.0,Mombasa,Referral,4,4,3,443,Champions
+CUST01296,7,6,361300.0,Kisumu,Online,4,3,3,433,Champions
+CUST01297,31,5,463175.0,Nakuru,Online,4,3,4,434,Champions
+CUST01298,355,4,58450.0,Nairobi,Walk-in,1,2,1,121,Potential Loyalists
+CUST01299,157,5,129325.0,Uasin Gishu,Walk-in,2,3,1,231,At Risk
+CUST01300,68,4,102300.0,Uasin Gishu,Walk-in,3,2,1,321,Loyal Customers
+CUST01301,77,6,236950.0,Nakuru,Online,3,3,2,332,Loyal Customers
+CUST01302,169,5,403175.0,Mombasa,Referral,2,3,3,233,At Risk
+CUST01303,195,3,335100.0,Nairobi,Social Media,1,1,3,113,Lost Customers
+CUST01304,16,7,608200.0,Kiambu,Social Media,4,4,4,444,Champions
+CUST01305,10,7,952070.0,Kisumu,Referral,4,4,4,444,Champions
+CUST01306,50,5,357590.0,Uasin Gishu,Online,3,3,3,333,Champions
+CUST01307,18,7,501525.0,Nairobi,Walk-in,4,4,4,444,Champions
+CUST01308,29,7,266525.0,Uasin Gishu,Referral,4,4,2,442,Loyal Customers
+CUST01309,7,10,487845.0,Nairobi,Online,4,4,4,444,Champions
+CUST01310,79,1,162000.0,Nakuru,Online,3,1,2,312,Potential Loyalists
+CUST01311,52,5,308400.0,Uasin Gishu,Walk-in,3,3,3,333,Champions
+CUST01312,43,4,60075.0,Nairobi,Referral,3,2,1,321,Loyal Customers
+CUST01313,111,6,275900.0,Kisumu,Online,2,3,3,233,At Risk
+CUST01314,63,7,563700.0,Nakuru,Walk-in,3,4,4,344,Champions
+CUST01315,273,4,119100.0,Nairobi,Social Media,1,2,1,121,Potential Loyalists
+CUST01316,71,8,370400.0,Kisumu,Social Media,3,4,3,343,Champions
+CUST01317,90,9,818380.0,Mombasa,Walk-in,2,4,4,244,At Risk
+CUST01318,54,5,468700.0,Nairobi,Referral,3,3,4,334,Champions
+CUST01319,38,4,307250.0,Nakuru,Social Media,3,2,3,323,Loyal Customers
+CUST01320,528,1,12350.0,Uasin Gishu,Social Media,1,1,1,111,Lost Customers
+CUST01321,3,5,145750.0,Kisumu,Social Media,4,3,1,431,Loyal Customers
+CUST01322,143,8,370550.0,Nakuru,Social Media,2,4,3,243,At Risk
+CUST01323,539,2,62750.0,Kiambu,Social Media,1,1,1,111,Lost Customers
+CUST01324,157,5,90925.0,Nakuru,Referral,2,3,1,231,At Risk
+CUST01325,58,5,259800.0,Uasin Gishu,Social Media,3,3,2,332,Loyal Customers
+CUST01326,195,6,374100.0,Mombasa,Walk-in,1,3,3,133,At Risk
+CUST01327,42,5,255400.0,Kisumu,Walk-in,3,3,2,332,Loyal Customers
+CUST01328,9,5,203375.0,Mombasa,Referral,4,3,2,432,Loyal Customers
+CUST01329,154,5,259800.0,Nairobi,Walk-in,2,3,2,232,At Risk
+CUST01330,220,8,223350.0,Nairobi,Social Media,1,4,2,142,At Risk
+CUST01331,513,4,267000.0,Nairobi,Social Media,1,2,2,122,Potential Loyalists
+CUST01332,114,9,642200.0,Nakuru,Social Media,2,4,4,244,At Risk
+CUST01333,93,1,28000.0,Kisumu,Walk-in,2,1,1,211,Potential Loyalists
+CUST01334,53,6,508600.0,Nairobi,Online,3,3,4,334,Champions
+CUST01335,7,11,461775.0,Nakuru,Online,4,4,4,444,Champions
+CUST01336,36,10,384700.0,Uasin Gishu,Walk-in,4,4,3,443,Champions
+CUST01337,13,9,366375.0,Nakuru,Referral,4,4,3,443,Champions
+CUST01338,334,2,176500.0,Kiambu,Social Media,1,1,2,112,Lost Customers
+CUST01339,82,3,255225.0,Mombasa,Walk-in,3,1,2,312,Potential Loyalists
+CUST01340,41,5,285050.0,Kiambu,Walk-in,3,3,3,333,Champions
+CUST01341,108,7,244750.0,Kisumu,Online,2,4,2,242,At Risk
+CUST01342,61,3,250525.0,Nairobi,Walk-in,3,1,2,312,Potential Loyalists
+CUST01343,261,5,295050.0,Uasin Gishu,Walk-in,1,3,3,133,At Risk
+CUST01344,363,4,492950.0,Nairobi,Referral,1,2,4,124,Potential Loyalists
+CUST01345,355,1,4000.0,Uasin Gishu,Online,1,1,1,111,Lost Customers
+CUST01346,133,5,465990.0,Mombasa,Referral,2,3,4,234,At Risk
+CUST01347,29,10,342300.0,Nairobi,Social Media,4,4,3,443,Champions
+CUST01348,123,3,116100.0,Uasin Gishu,Referral,2,1,1,211,Potential Loyalists
+CUST01349,135,3,49700.0,Uasin Gishu,Referral,2,1,1,211,Potential Loyalists
+CUST01351,72,4,261500.0,Kisumu,Referral,3,2,2,322,Loyal Customers
+CUST01352,21,7,284300.0,Nairobi,Online,4,4,3,443,Champions
+CUST01353,538,2,178000.0,Nairobi,Social Media,1,1,2,112,Lost Customers
+CUST01354,31,6,306850.0,Uasin Gishu,Referral,4,3,3,433,Champions
+CUST01355,88,7,530325.0,Nakuru,Social Media,2,4,4,244,At Risk
+CUST01356,43,11,955600.0,Nairobi,Walk-in,3,4,4,344,Champions
+CUST01357,85,5,171975.0,Mombasa,Walk-in,3,3,2,332,Loyal Customers
+CUST01358,43,9,607600.0,Nakuru,Online,3,4,4,344,Champions
+CUST01359,76,6,955600.0,Kisumu,Walk-in,3,3,4,334,Champions
+CUST01360,157,7,183940.0,Kisumu,Online,2,4,2,242,At Risk
+CUST01361,167,3,617000.0,Kisumu,Walk-in,2,1,4,214,Potential Loyalists
+CUST01362,205,8,394150.0,Kiambu,Referral,1,4,3,143,At Risk
+CUST01363,59,4,128100.0,Mombasa,Social Media,3,2,1,321,Loyal Customers
+CUST01364,26,6,161530.0,Nakuru,Social Media,4,3,2,432,Loyal Customers
+CUST01365,3,12,662270.0,Kiambu,Referral,4,4,4,444,Champions
+CUST01366,67,5,370250.0,Kiambu,Online,3,3,3,333,Champions
+CUST01367,75,9,513710.0,Uasin Gishu,Social Media,3,4,4,344,Champions
+CUST01368,111,3,102600.0,Kisumu,Social Media,2,1,1,211,Potential Loyalists
+CUST01369,15,8,535650.0,Nairobi,Online,4,4,4,444,Champions
+CUST01370,65,9,582170.0,Mombasa,Online,3,4,4,344,Champions
+CUST01371,16,7,421175.0,Kiambu,Walk-in,4,4,3,443,Champions
+CUST01372,100,4,183700.0,Mombasa,Referral,2,2,2,222,Potential Loyalists
+CUST01373,179,3,94000.0,Mombasa,Walk-in,1,1,1,111,Lost Customers
+CUST01374,107,5,207600.0,Kisumu,Social Media,2,3,2,232,At Risk
+CUST01375,58,5,221250.0,Nairobi,Walk-in,3,3,2,332,Loyal Customers
+CUST01376,124,4,71150.0,Nakuru,Referral,2,2,1,221,Potential Loyalists
+CUST01377,88,6,313500.0,Nairobi,Social Media,2,3,3,233,At Risk
+CUST01378,178,6,146350.0,Nairobi,Social Media,1,3,1,131,At Risk
+CUST01379,186,4,75250.0,Mombasa,Walk-in,1,2,1,121,Potential Loyalists
+CUST01380,26,4,475500.0,Kiambu,Social Media,4,2,4,424,Loyal Customers
+CUST01381,39,6,674000.0,Nairobi,Referral,3,3,4,334,Champions
+CUST01382,197,7,521270.0,Nairobi,Social Media,1,4,4,144,At Risk
+CUST01383,84,2,176500.0,Kiambu,Walk-in,3,1,2,312,Potential Loyalists
+CUST01384,38,6,370825.0,Nairobi,Online,3,3,3,333,Champions
+CUST01385,248,5,220750.0,Nairobi,Social Media,1,3,2,132,At Risk
+CUST01386,68,3,36725.0,Kiambu,Referral,3,1,1,311,Potential Loyalists
+CUST01387,249,7,641075.0,Nairobi,Referral,1,4,4,144,At Risk
+CUST01388,74,5,169800.0,Nairobi,Social Media,3,3,2,332,Loyal Customers
+CUST01389,107,7,575600.0,Nairobi,Social Media,2,4,4,244,At Risk
+CUST01390,77,6,757350.0,Nairobi,Online,3,3,4,334,Champions
+CUST01391,142,9,305925.0,Nairobi,Online,2,4,3,243,At Risk
+CUST01392,354,6,121175.0,Mombasa,Social Media,1,3,1,131,At Risk
+CUST01393,22,8,334400.0,Kisumu,Walk-in,4,4,3,443,Champions
+CUST01394,198,3,309500.0,Kiambu,Referral,1,1,3,113,Lost Customers
+CUST01395,227,3,31860.0,Kiambu,Walk-in,1,1,1,111,Lost Customers
+CUST01396,128,2,43000.0,Mombasa,Referral,2,1,1,211,Potential Loyalists
+CUST01397,129,3,115950.0,Nairobi,Walk-in,2,1,1,211,Potential Loyalists
+CUST01398,152,7,636950.0,Nairobi,Online,2,4,4,244,At Risk
+CUST01399,2,3,58400.0,Kisumu,Referral,4,1,1,411,New Customers
+CUST01400,288,4,142880.0,Nairobi,Walk-in,1,2,1,121,Potential Loyalists
+CUST01401,54,8,424900.0,Kiambu,Social Media,3,4,3,343,Champions
+CUST01402,151,5,338000.0,Kiambu,Online,2,3,3,233,At Risk
+CUST01403,111,7,496325.0,Kisumu,Referral,2,4,4,244,At Risk
+CUST01404,91,4,59325.0,Nairobi,Referral,2,2,1,221,Potential Loyalists
+CUST01405,237,2,49000.0,Uasin Gishu,Referral,1,1,1,111,Lost Customers
+CUST01406,10,5,537100.0,Kiambu,Walk-in,4,3,4,434,Champions
+CUST01407,41,7,1190150.0,Kisumu,Referral,3,4,4,344,Champions
+CUST01408,45,6,189700.0,Kiambu,Walk-in,3,3,2,332,Loyal Customers
+CUST01409,26,5,316200.0,Nakuru,Referral,4,3,3,433,Champions
+CUST01410,7,6,365880.0,Mombasa,Walk-in,4,3,3,433,Champions
+CUST01411,140,3,395225.0,Nakuru,Referral,2,1,3,213,Potential Loyalists
+CUST01412,176,5,571800.0,Kiambu,Walk-in,1,3,4,134,At Risk
+CUST01413,68,1,79800.0,Nakuru,Social Media,3,1,1,311,Potential Loyalists
+CUST01414,68,7,425350.0,Nairobi,Social Media,3,4,3,343,Champions
+CUST01415,105,5,107975.0,Kisumu,Referral,2,3,1,231,At Risk
+CUST01416,231,5,309800.0,Nairobi,Referral,1,3,3,133,At Risk
+CUST01417,48,7,418750.0,Nairobi,Referral,3,4,3,343,Champions
+CUST01418,450,4,375800.0,Mombasa,Online,1,2,3,123,Potential Loyalists
+CUST01419,23,11,497300.0,Nairobi,Online,4,4,4,444,Champions
+CUST01420,9,8,481100.0,Mombasa,Online,4,4,4,444,Champions
+CUST01421,231,5,496875.0,Uasin Gishu,Referral,1,3,4,134,At Risk
+CUST01422,4,3,126525.0,Kiambu,Online,4,1,1,411,New Customers
+CUST01423,37,5,579075.0,Nairobi,Social Media,3,3,4,334,Champions
+CUST01424,143,5,183850.0,Nairobi,Social Media,2,3,2,232,At Risk
+CUST01425,176,3,57725.0,Uasin Gishu,Online,1,1,1,111,Lost Customers
+CUST01426,8,7,238650.0,Nairobi,Social Media,4,4,2,442,Loyal Customers
+CUST01427,162,3,507500.0,Nairobi,Online,2,1,4,214,Potential Loyalists
+CUST01428,95,3,235000.0,Mombasa,Referral,2,1,2,212,Potential Loyalists
+CUST01429,50,3,315750.0,Nakuru,Online,3,1,3,313,Potential Loyalists
+CUST01430,155,9,1080150.0,Nairobi,Social Media,2,4,4,244,At Risk
+CUST01431,227,4,63625.0,Kisumu,Online,1,2,1,121,Potential Loyalists
+CUST01432,26,3,67200.0,Kisumu,Walk-in,4,1,1,411,New Customers
+CUST01433,187,6,208085.0,Nakuru,Walk-in,1,3,2,132,At Risk
+CUST01434,205,4,335420.0,Nairobi,Social Media,1,2,3,123,Potential Loyalists
+CUST01435,115,4,374050.0,Kiambu,Walk-in,2,2,3,223,Potential Loyalists
+CUST01436,5,6,594700.0,Nairobi,Referral,4,3,4,434,Champions
+CUST01437,176,4,73050.0,Nairobi,Referral,1,2,1,121,Potential Loyalists
+CUST01438,178,6,222975.0,Uasin Gishu,Social Media,1,3,2,132,At Risk
+CUST01439,199,3,112000.0,Uasin Gishu,Online,1,1,1,111,Lost Customers
+CUST01440,14,6,388700.0,Mombasa,Referral,4,3,3,433,Champions
+CUST01441,220,3,57175.0,Kiambu,Walk-in,1,1,1,111,Lost Customers
+CUST01442,127,6,327100.0,Nairobi,Online,2,3,3,233,At Risk
+CUST01443,219,3,128925.0,Nairobi,Online,1,1,1,111,Lost Customers
+CUST01444,48,4,49290.0,Mombasa,Referral,3,2,1,321,Loyal Customers
+CUST01445,19,4,233600.0,Kisumu,Online,4,2,2,422,Loyal Customers
+CUST01446,158,2,144800.0,Mombasa,Walk-in,2,1,1,211,Potential Loyalists
+CUST01447,379,6,245100.0,Kisumu,Referral,1,3,2,132,At Risk
+CUST01448,202,8,319270.0,Mombasa,Referral,1,4,3,143,At Risk
+CUST01449,46,6,253500.0,Mombasa,Social Media,3,3,2,332,Loyal Customers
+CUST01450,232,6,705000.0,Nairobi,Referral,1,3,4,134,At Risk
+CUST01451,579,4,169500.0,Nakuru,Walk-in,1,2,2,122,Potential Loyalists
+CUST01452,322,6,567000.0,Uasin Gishu,Social Media,1,3,4,134,At Risk
+CUST01453,230,4,154950.0,Nakuru,Walk-in,1,2,2,122,Potential Loyalists
+CUST01454,66,7,375950.0,Mombasa,Referral,3,4,3,343,Champions
+CUST01455,58,5,702350.0,Kisumu,Online,3,3,4,334,Champions
+CUST01456,256,4,531250.0,Mombasa,Walk-in,1,2,4,124,Potential Loyalists
+CUST01457,142,1,425000.0,Mombasa,Social Media,2,1,3,213,Potential Loyalists
+CUST01458,57,8,395800.0,Nakuru,Online,3,4,3,343,Champions
+CUST01459,52,2,262600.0,Kiambu,Online,3,1,2,312,Potential Loyalists
+CUST01460,36,5,417800.0,Nairobi,Social Media,4,3,3,433,Champions
+CUST01461,280,9,704670.0,Mombasa,Walk-in,1,4,4,144,At Risk
+CUST01462,156,10,404170.0,Kiambu,Online,2,4,3,243,At Risk
+CUST01463,23,4,146040.0,Mombasa,Online,4,2,1,421,Loyal Customers
+CUST01464,97,6,230230.0,Nakuru,Online,2,3,2,232,At Risk
+CUST01465,22,8,294425.0,Nairobi,Online,4,4,3,443,Champions
+CUST01466,10,4,97200.0,Mombasa,Online,4,2,1,421,Loyal Customers
+CUST01467,1,5,964250.0,Nairobi,Online,4,3,4,434,Champions
+CUST01468,46,2,33000.0,Nairobi,Online,3,1,1,311,Potential Loyalists
+CUST01469,193,3,83250.0,Mombasa,Referral,1,1,1,111,Lost Customers
+CUST01470,32,7,207530.0,Nairobi,Referral,4,4,2,442,Loyal Customers
+CUST01471,98,6,808100.0,Nairobi,Online,2,3,4,234,At Risk
+CUST01472,20,4,210300.0,Uasin Gishu,Online,4,2,2,422,Loyal Customers
+CUST01473,76,7,513500.0,Kiambu,Walk-in,3,4,4,344,Champions
+CUST01474,149,6,432025.0,Nairobi,Online,2,3,3,233,At Risk
+CUST01475,66,9,359100.0,Nairobi,Online,3,4,3,343,Champions
+CUST01476,114,11,836775.0,Nakuru,Walk-in,2,4,4,244,At Risk
+CUST01477,279,7,348335.0,Kisumu,Referral,1,4,3,143,At Risk
+CUST01478,36,10,386655.0,Mombasa,Online,4,4,3,443,Champions
+CUST01479,1,6,105800.0,Mombasa,Referral,4,3,1,431,Loyal Customers
+CUST01480,54,4,448350.0,Mombasa,Social Media,3,2,4,324,Loyal Customers
+CUST01481,70,9,862125.0,Mombasa,Online,3,4,4,344,Champions
+CUST01482,38,4,28370.0,Nairobi,Walk-in,3,2,1,321,Loyal Customers
+CUST01483,223,5,105525.0,Uasin Gishu,Walk-in,1,3,1,131,At Risk
+CUST01484,59,5,139000.0,Uasin Gishu,Walk-in,3,3,1,331,Loyal Customers
+CUST01485,6,2,32575.0,Nairobi,Walk-in,4,1,1,411,New Customers
+CUST01486,57,9,840675.0,Nakuru,Online,3,4,4,344,Champions
+CUST01487,24,3,68900.0,Nairobi,Walk-in,4,1,1,411,New Customers
+CUST01488,11,8,387740.0,Kiambu,Referral,4,4,3,443,Champions
+CUST01489,25,4,184185.0,Uasin Gishu,Walk-in,4,2,2,422,Loyal Customers
+CUST01490,117,4,147425.0,Kiambu,Online,2,2,1,221,Potential Loyalists
+CUST01491,5,4,286190.0,Nakuru,Walk-in,4,2,3,423,Loyal Customers
+CUST01492,240,5,319425.0,Kisumu,Walk-in,1,3,3,133,At Risk
+CUST01493,398,3,201900.0,Nairobi,Online,1,1,2,112,Lost Customers
+CUST01494,30,7,500275.0,Nairobi,Online,4,4,4,444,Champions
+CUST01495,284,5,191100.0,Kiambu,Walk-in,1,3,2,132,At Risk
+CUST01496,7,8,614020.0,Uasin Gishu,Online,4,4,4,444,Champions
+CUST01497,244,5,422230.0,Kisumu,Walk-in,1,3,3,133,At Risk
+CUST01498,137,4,174200.0,Kisumu,Social Media,2,2,2,222,Potential Loyalists
+CUST01499,135,10,336475.0,Uasin Gishu,Walk-in,2,4,3,243,At Risk
+CUST01500,335,8,202450.0,Nairobi,Social Media,1,4,2,142,At Risk

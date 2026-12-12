@@ -1,0 +1,13 @@
+product_id,revenue,units_sold,orders,product_name,category
+PROD001,164738500.0,2020,668,Laptop,Computers
+PROD002,84386250.0,1963,649,Smartphone,Phones
+PROD003,57780800.0,1881,639,Tablet,Computers
+PROD006,54552400.0,2037,676,Monitor,Computers
+PROD009,41945200.0,1989,658,Printer,Office Equipment
+PROD005,23192400.0,2016,703,Smartwatch,Accessories
+PROD011,16121200.0,2101,701,Speaker,Accessories
+PROD004,12433200.0,2004,677,Headphones,Accessories
+PROD010,10428550.0,1984,681,Router,Networking
+PROD012,7555600.0,1974,673,Power Bank,Accessories
+PROD007,6089125.0,1818,616,Keyboard,Accessories
+PROD008,3391740.0,1967,651,Mouse,Accessories

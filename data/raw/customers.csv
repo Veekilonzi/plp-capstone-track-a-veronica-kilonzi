@@ -1,0 +1,1501 @@
+customer_id,county,registration_date,acquisition_channel
+CUST00001,Kiambu,2024-12-04,Walk-in
+CUST00002,Nakuru,2025-11-01,Social Media
+CUST00003,Nairobi,2024-04-11,Social Media
+CUST00004,Mombasa,2024-02-25,Online
+CUST00005,Mombasa,2025-01-14,Online
+CUST00006,Mombasa,2025-09-01,Online
+CUST00007,Kiambu,2025-05-29,Walk-in
+CUST00008,Nairobi,2024-07-04,Walk-in
+CUST00009,Mombasa,2025-06-12,Online
+CUST00010,Kiambu,2025-01-11,Social Media
+CUST00011,Kiambu,2024-07-13,Social Media
+CUST00012,Nakuru,2025-10-20,Social Media
+CUST00013,Nairobi,2025-01-23,Walk-in
+CUST00014,Mombasa,2024-09-03,Social Media
+CUST00015,Kiambu,2024-11-25,Walk-in
+CUST00016,Uasin Gishu,2025-07-10,Walk-in
+CUST00017,Kisumu,2024-12-18,Social Media
+CUST00018,Nairobi,2025-12-14,Online
+CUST00019,Kiambu,2024-03-10,Walk-in
+CUST00020,Nairobi,2025-06-22,Online
+CUST00021,Mombasa,2024-11-19,Online
+CUST00022,Mombasa,2024-04-21,Online
+CUST00023,Mombasa,2024-03-27,Walk-in
+CUST00024,Nairobi,2024-10-31,Walk-in
+CUST00025,Nairobi,2025-10-30,Social Media
+CUST00026,Kiambu,2024-05-01,Online
+CUST00027,Nairobi,2024-03-10,Referral
+CUST00028,Mombasa,2024-06-06,Walk-in
+CUST00029,Nairobi,2025-10-28,Walk-in
+CUST00030,Nakuru,2024-01-25,Online
+CUST00031,Nairobi,2024-12-20,Social Media
+CUST00032,Nairobi,2025-07-04,Referral
+CUST00033,Kiambu,2024-05-26,Walk-in
+CUST00034,Nairobi,2025-06-30,Online
+CUST00035,Kiambu,2024-03-23,Referral
+CUST00036,Nairobi,2025-04-26,Online
+CUST00037,Kiambu,2025-06-04,Walk-in
+CUST00038,Mombasa,2025-03-03,Walk-in
+CUST00039,Kisumu,2024-05-26,Referral
+CUST00040,Uasin Gishu,2024-11-01,Social Media
+CUST00041,Nairobi,2024-05-09,Social Media
+CUST00042,Kisumu,2024-10-15,Online
+CUST00043,Nairobi,2024-10-25,Walk-in
+CUST00044,Nakuru,2025-04-09,Social Media
+CUST00045,Nairobi,2024-07-04,Online
+CUST00046,Kiambu,2025-10-02,Walk-in
+CUST00047,Nairobi,2025-02-28,Social Media
+CUST00048,Mombasa,2025-07-16,Walk-in
+CUST00049,Nairobi,2025-01-18,Social Media
+CUST00050,Nakuru,2025-07-04,Walk-in
+CUST00051,Uasin Gishu,2024-12-15,Referral
+CUST00052,Kiambu,2025-03-20,Social Media
+CUST00053,Nakuru,2024-12-10,Social Media
+CUST00054,Uasin Gishu,2024-07-22,Online
+CUST00055,Nakuru,2024-05-04,Walk-in
+CUST00056,Nairobi,2024-10-13,Walk-in
+CUST00057,Nairobi,2024-09-19,Referral
+CUST00058,Kiambu,2024-02-09,Online
+CUST00059,Nairobi,2025-10-24,Walk-in
+CUST00060,Kisumu,2024-07-01,Walk-in
+CUST00061,Kiambu,2025-10-12,Online
+CUST00062,Nairobi,2024-08-30,Walk-in
+CUST00063,Kiambu,2025-07-19,Online
+CUST00064,Nairobi,2024-07-21,Online
+CUST00065,Nairobi,2024-11-27,Referral
+CUST00066,Kisumu,2024-03-21,Referral
+CUST00067,Mombasa,2024-07-19,Walk-in
+CUST00068,Uasin Gishu,2024-06-08,Referral
+CUST00069,Uasin Gishu,2025-06-27,Online
+CUST00070,Kiambu,2024-01-16,Online
+CUST00071,Kiambu,2024-07-02,Walk-in
+CUST00072,Kisumu,2024-02-15,Referral
+CUST00073,Kiambu,2025-08-18,Social Media
+CUST00074,Mombasa,2025-11-10,Social Media
+CUST00075,Uasin Gishu,2024-02-21,Referral
+CUST00076,Kiambu,2025-06-19,Walk-in
+CUST00077,Kiambu,2025-11-23,Referral
+CUST00078,Nairobi,2024-09-17,Online
+CUST00079,Nairobi,2025-11-01,Referral
+CUST00080,Mombasa,2024-01-24,Online
+CUST00081,Uasin Gishu,2025-06-04,Online
+CUST00082,Nakuru,2024-10-29,Referral
+CUST00083,Kisumu,2025-06-26,Social Media
+CUST00084,Nakuru,2024-11-23,Online
+CUST00085,Nakuru,2025-02-09,Walk-in
+CUST00086,Mombasa,2025-05-02,Social Media
+CUST00087,Nakuru,2024-01-14,Referral
+CUST00088,Kiambu,2024-07-16,Walk-in
+CUST00089,Kiambu,2025-10-03,Referral
+CUST00090,Uasin Gishu,2024-08-24,Social Media
+CUST00091,Kiambu,2024-12-06,Social Media
+CUST00092,Nairobi,2025-03-19,Online
+CUST00093,Nairobi,2025-03-02,Walk-in
+CUST00094,Mombasa,2024-07-05,Online
+CUST00095,Nairobi,2024-02-06,Social Media
+CUST00096,Uasin Gishu,2025-12-11,Walk-in
+CUST00097,Kiambu,2025-02-12,Social Media
+CUST00098,Mombasa,2024-03-10,Referral
+CUST00099,Nairobi,2024-01-28,Social Media
+CUST00100,Mombasa,2024-07-30,Social Media
+CUST00101,Nairobi,2025-04-16,Referral
+CUST00102,Mombasa,2025-07-10,Referral
+CUST00103,Mombasa,2025-01-18,Social Media
+CUST00104,Uasin Gishu,2024-06-30,Walk-in
+CUST00105,Mombasa,2025-07-24,Online
+CUST00106,Nairobi,2024-12-10,Walk-in
+CUST00107,Mombasa,2024-01-16,Social Media
+CUST00108,Nakuru,2024-09-30,Social Media
+CUST00109,Mombasa,2025-01-20,Referral
+CUST00110,Nairobi,2025-06-18,Social Media
+CUST00111,Uasin Gishu,2024-04-03,Online
+CUST00112,Nairobi,2024-11-08,Referral
+CUST00113,Kisumu,2025-07-21,Referral
+CUST00114,Nakuru,2025-06-24,Walk-in
+CUST00115,Kiambu,2025-01-31,Social Media
+CUST00116,Kisumu,2025-03-10,Referral
+CUST00117,Nairobi,2025-11-25,Online
+CUST00118,Nairobi,2024-07-25,Referral
+CUST00119,Nairobi,2024-08-09,Referral
+CUST00120,Kisumu,2024-05-09,Walk-in
+CUST00121,Nairobi,2024-10-20,Referral
+CUST00122,Nairobi,2024-05-26,Social Media
+CUST00123,Mombasa,2025-02-16,Online
+CUST00124,Nairobi,2024-06-26,Online
+CUST00125,Uasin Gishu,2024-08-14,Social Media
+CUST00126,Kisumu,2025-10-10,Walk-in
+CUST00127,Kisumu,2025-05-25,Referral
+CUST00128,Kiambu,2024-09-08,Social Media
+CUST00129,Uasin Gishu,2025-01-02,Social Media
+CUST00130,Nairobi,2025-02-02,Referral
+CUST00131,Kiambu,2024-08-29,Social Media
+CUST00132,Kiambu,2024-06-01,Walk-in
+CUST00133,Nakuru,2024-09-20,Social Media
+CUST00134,Nairobi,2024-02-05,Online
+CUST00135,Kiambu,2025-10-09,Referral
+CUST00136,Nairobi,2024-11-18,Referral
+CUST00137,Uasin Gishu,2025-04-06,Social Media
+CUST00138,Nairobi,2025-08-24,Social Media
+CUST00139,Kiambu,2024-12-06,Online
+CUST00140,Kisumu,2025-06-24,Walk-in
+CUST00141,Kisumu,2024-10-01,Walk-in
+CUST00142,Kisumu,2024-01-25,Social Media
+CUST00143,Nairobi,2024-11-15,Walk-in
+CUST00144,Nairobi,2024-05-01,Online
+CUST00145,Kisumu,2024-11-21,Walk-in
+CUST00146,Nakuru,2025-11-25,Social Media
+CUST00147,Nairobi,2024-09-19,Referral
+CUST00148,Kiambu,2025-11-02,Online
+CUST00149,Kiambu,2025-10-29,Social Media
+CUST00150,Kiambu,2024-05-23,Online
+CUST00151,Nairobi,2024-05-17,Social Media
+CUST00152,Kiambu,2025-12-21,Walk-in
+CUST00153,Mombasa,2025-01-16,Referral
+CUST00154,Kiambu,2024-12-18,Social Media
+CUST00155,Kiambu,2024-06-08,Walk-in
+CUST00156,Kisumu,2024-04-03,Walk-in
+CUST00157,Nakuru,2025-11-17,Referral
+CUST00158,Nakuru,2025-09-16,Online
+CUST00159,Nakuru,2025-04-08,Online
+CUST00160,Nakuru,2025-01-16,Walk-in
+CUST00161,Uasin Gishu,2024-08-07,Online
+CUST00162,Nairobi,2025-06-21,Social Media
+CUST00163,Kiambu,2025-06-22,Referral
+CUST00164,Uasin Gishu,2024-03-23,Referral
+CUST00165,Kisumu,2025-06-15,Online
+CUST00166,Uasin Gishu,2024-12-02,Walk-in
+CUST00167,Mombasa,2025-07-12,Online
+CUST00168,Kisumu,2024-05-25,Online
+CUST00169,Nakuru,2024-05-11,Referral
+CUST00170,Mombasa,2025-06-09,Social Media
+CUST00171,Nairobi,2024-03-26,Referral
+CUST00172,Uasin Gishu,2024-12-29,Referral
+CUST00173,Nairobi,2025-06-01,Walk-in
+CUST00174,Kiambu,2025-03-12,Online
+CUST00175,Uasin Gishu,2025-11-21,Walk-in
+CUST00176,Nakuru,2024-02-14,Online
+CUST00177,Nairobi,2024-11-11,Social Media
+CUST00178,Nakuru,2025-01-29,Social Media
+CUST00179,Nakuru,2024-05-17,Online
+CUST00180,Mombasa,2025-06-28,Social Media
+CUST00181,Kisumu,2025-07-28,Online
+CUST00182,Kiambu,2025-02-17,Walk-in
+CUST00183,Kisumu,2025-10-01,Walk-in
+CUST00184,Nairobi,2024-05-31,Walk-in
+CUST00185,Uasin Gishu,2025-03-10,Walk-in
+CUST00186,Mombasa,2024-02-11,Referral
+CUST00187,Uasin Gishu,2024-03-13,Online
+CUST00188,Mombasa,2025-10-25,Social Media
+CUST00189,Kisumu,2024-02-24,Social Media
+CUST00190,Mombasa,2025-06-01,Referral
+CUST00191,Kisumu,2024-03-18,Online
+CUST00192,Kiambu,2025-05-26,Online
+CUST00193,Kiambu,2025-04-15,Referral
+CUST00194,Nakuru,2025-11-14,Referral
+CUST00195,Nakuru,2025-10-29,Online
+CUST00196,Nakuru,2025-02-22,Referral
+CUST00197,Kisumu,2024-01-23,Referral
+CUST00198,Kiambu,2025-09-26,Social Media
+CUST00199,Nairobi,2025-11-06,Online
+CUST00200,Nairobi,2024-01-08,Referral
+CUST00201,Nairobi,2025-08-13,Walk-in
+CUST00202,Mombasa,2024-10-09,Online
+CUST00203,Mombasa,2024-05-06,Online
+CUST00204,Mombasa,2024-03-24,Social Media
+CUST00205,Mombasa,2025-06-10,Referral
+CUST00206,Uasin Gishu,2025-12-20,Social Media
+CUST00207,Nairobi,2024-05-02,Walk-in
+CUST00208,Kisumu,2024-01-21,Walk-in
+CUST00209,Mombasa,2024-03-24,Online
+CUST00210,Nairobi,2024-05-08,Social Media
+CUST00211,Nakuru,2025-03-01,Referral
+CUST00212,Kiambu,2024-02-11,Referral
+CUST00213,Nairobi,2024-12-07,Online
+CUST00214,Uasin Gishu,2025-04-24,Walk-in
+CUST00215,Nairobi,2024-11-21,Referral
+CUST00216,Kisumu,2024-09-13,Social Media
+CUST00217,Kiambu,2024-06-05,Online
+CUST00218,Uasin Gishu,2024-10-04,Walk-in
+CUST00219,Kisumu,2025-10-12,Walk-in
+CUST00220,Nakuru,2024-07-10,Referral
+CUST00221,Nairobi,2024-12-21,Online
+CUST00222,Uasin Gishu,2025-07-28,Walk-in
+CUST00223,Kisumu,2025-06-29,Walk-in
+CUST00224,Nairobi,2024-09-17,Social Media
+CUST00225,Nakuru,2025-02-03,Referral
+CUST00226,Nakuru,2024-12-29,Online
+CUST00227,Uasin Gishu,2025-06-05,Online
+CUST00228,Nairobi,2025-11-17,Walk-in
+CUST00229,Mombasa,2025-04-25,Referral
+CUST00230,Kiambu,2024-08-22,Referral
+CUST00231,Uasin Gishu,2024-07-15,Walk-in
+CUST00232,Nairobi,2025-08-03,Online
+CUST00233,Kiambu,2025-11-29,Walk-in
+CUST00234,Nairobi,2024-02-25,Online
+CUST00235,Mombasa,2024-04-07,Social Media
+CUST00236,Kiambu,2024-01-11,Referral
+CUST00237,Kisumu,2025-07-31,Walk-in
+CUST00238,Nairobi,2024-09-03,Social Media
+CUST00239,Nakuru,2024-10-03,Social Media
+CUST00240,Mombasa,2024-06-15,Walk-in
+CUST00241,Nairobi,2025-06-14,Referral
+CUST00242,Nairobi,2025-05-18,Walk-in
+CUST00243,Nakuru,2024-07-07,Walk-in
+CUST00244,Mombasa,2024-04-11,Referral
+CUST00245,Mombasa,2024-06-04,Referral
+CUST00246,Nairobi,2024-02-26,Referral
+CUST00247,Nakuru,2024-08-28,Social Media
+CUST00248,Kiambu,2025-02-14,Online
+CUST00249,Kiambu,2025-04-12,Walk-in
+CUST00250,Nairobi,2024-06-21,Walk-in
+CUST00251,Nairobi,2024-07-18,Social Media
+CUST00252,Mombasa,2025-12-02,Walk-in
+CUST00253,Mombasa,2025-11-10,Social Media
+CUST00254,Mombasa,2025-06-22,Walk-in
+CUST00255,Mombasa,2024-08-14,Online
+CUST00256,Kisumu,2024-08-27,Walk-in
+CUST00257,Kiambu,2025-09-01,Referral
+CUST00258,Kisumu,2024-02-22,Referral
+CUST00259,Nakuru,2025-06-04,Online
+CUST00260,Kisumu,2025-03-13,Social Media
+CUST00261,Nakuru,2024-07-07,Walk-in
+CUST00262,Nairobi,2024-11-12,Social Media
+CUST00263,Nairobi,2024-03-25,Social Media
+CUST00264,Uasin Gishu,2025-11-24,Referral
+CUST00265,Nairobi,2025-07-23,Referral
+CUST00266,Nairobi,2025-11-22,Social Media
+CUST00267,Nakuru,2024-04-14,Social Media
+CUST00268,Uasin Gishu,2024-02-27,Social Media
+CUST00269,Nairobi,2024-01-13,Walk-in
+CUST00270,Kiambu,2024-01-03,Social Media
+CUST00271,Nairobi,2024-11-21,Online
+CUST00272,Nairobi,2024-12-18,Online
+CUST00273,Mombasa,2024-06-08,Walk-in
+CUST00274,Kisumu,2024-05-07,Referral
+CUST00275,Uasin Gishu,2024-05-05,Social Media
+CUST00276,Nairobi,2024-07-28,Social Media
+CUST00277,Mombasa,2025-10-05,Referral
+CUST00278,Mombasa,2024-12-01,Walk-in
+CUST00279,Nairobi,2024-02-02,Online
+CUST00280,Nairobi,2024-10-01,Referral
+CUST00281,Kiambu,2024-01-17,Referral
+CUST00282,Uasin Gishu,2024-09-15,Social Media
+CUST00283,Nairobi,2024-06-08,Social Media
+CUST00284,Nairobi,2024-11-24,Referral
+CUST00285,Kiambu,2024-01-24,Referral
+CUST00286,Nairobi,2025-05-12,Referral
+CUST00287,Uasin Gishu,2024-08-27,Social Media
+CUST00288,Mombasa,2025-01-14,Online
+CUST00289,Mombasa,2024-08-07,Walk-in
+CUST00290,Mombasa,2025-10-09,Online
+CUST00291,Nairobi,2024-12-24,Referral
+CUST00292,Mombasa,2025-06-26,Walk-in
+CUST00293,Mombasa,2024-06-26,Referral
+CUST00294,Nakuru,2025-08-13,Social Media
+CUST00295,Nairobi,2025-07-06,Online
+CUST00296,Nairobi,2025-04-25,Online
+CUST00297,Uasin Gishu,2025-07-20,Online
+CUST00298,Mombasa,2024-03-21,Social Media
+CUST00299,Nairobi,2025-08-24,Social Media
+CUST00300,Nakuru,2025-11-02,Online
+CUST00301,Uasin Gishu,2024-02-25,Online
+CUST00302,Kiambu,2025-04-27,Referral
+CUST00303,Mombasa,2024-10-17,Walk-in
+CUST00304,Nairobi,2025-12-13,Referral
+CUST00305,Nairobi,2024-05-11,Online
+CUST00306,Uasin Gishu,2025-10-15,Social Media
+CUST00307,Mombasa,2024-07-08,Referral
+CUST00308,Nakuru,2024-11-15,Social Media
+CUST00309,Nairobi,2024-06-09,Social Media
+CUST00310,Nakuru,2025-07-31,Online
+CUST00311,Kiambu,2024-12-24,Online
+CUST00312,Kiambu,2024-01-03,Social Media
+CUST00313,Uasin Gishu,2025-02-24,Referral
+CUST00314,Mombasa,2025-08-15,Online
+CUST00315,Mombasa,2025-05-29,Referral
+CUST00316,Kisumu,2024-06-22,Online
+CUST00317,Nairobi,2025-03-23,Social Media
+CUST00318,Nairobi,2025-08-24,Referral
+CUST00319,Mombasa,2025-12-28,Social Media
+CUST00320,Uasin Gishu,2024-06-15,Social Media
+CUST00321,Uasin Gishu,2024-02-16,Walk-in
+CUST00322,Mombasa,2025-02-21,Social Media
+CUST00323,Kiambu,2025-07-01,Online
+CUST00324,Nairobi,2025-03-15,Walk-in
+CUST00325,Kisumu,2024-12-29,Social Media
+CUST00326,Mombasa,2024-07-22,Online
+CUST00327,Uasin Gishu,2025-09-08,Walk-in
+CUST00328,Mombasa,2025-12-06,Social Media
+CUST00329,Nairobi,2024-09-29,Referral
+CUST00330,Mombasa,2024-01-23,Referral
+CUST00331,Kiambu,2025-12-18,Referral
+CUST00332,Nairobi,2025-04-23,Referral
+CUST00333,Kisumu,2024-01-22,Online
+CUST00334,Nairobi,2025-10-27,Walk-in
+CUST00335,Nairobi,2025-10-25,Online
+CUST00336,Mombasa,2024-04-06,Referral
+CUST00337,Kisumu,2025-07-28,Online
+CUST00338,Nairobi,2024-06-30,Walk-in
+CUST00339,Nairobi,2025-05-29,Referral
+CUST00340,Kiambu,2024-11-15,Social Media
+CUST00341,Uasin Gishu,2024-02-15,Online
+CUST00342,Nairobi,2025-05-30,Social Media
+CUST00343,Kiambu,2025-04-04,Online
+CUST00344,Nakuru,2025-08-16,Online
+CUST00345,Nairobi,2024-04-10,Walk-in
+CUST00346,Nairobi,2024-04-28,Referral
+CUST00347,Nakuru,2024-05-08,Referral
+CUST00348,Kisumu,2025-07-17,Social Media
+CUST00349,Nairobi,2025-08-08,Online
+CUST00350,Kisumu,2024-04-07,Social Media
+CUST00351,Kiambu,2025-02-05,Referral
+CUST00352,Nakuru,2025-02-14,Online
+CUST00353,Nakuru,2025-09-29,Referral
+CUST00354,Mombasa,2025-11-20,Online
+CUST00355,Nairobi,2024-07-30,Online
+CUST00356,Kisumu,2024-08-09,Social Media
+CUST00357,Nairobi,2024-12-28,Walk-in
+CUST00358,Kisumu,2025-08-04,Walk-in
+CUST00359,Kisumu,2024-01-17,Online
+CUST00360,Nairobi,2025-02-28,Referral
+CUST00361,Mombasa,2024-08-25,Walk-in
+CUST00362,Mombasa,2024-01-13,Social Media
+CUST00363,Mombasa,2024-03-15,Social Media
+CUST00364,Kiambu,2025-06-24,Online
+CUST00365,Nairobi,2024-08-03,Walk-in
+CUST00366,Uasin Gishu,2024-07-05,Online
+CUST00367,Mombasa,2024-03-12,Online
+CUST00368,Kiambu,2025-03-02,Referral
+CUST00369,Nairobi,2024-05-25,Walk-in
+CUST00370,Nairobi,2024-11-19,Referral
+CUST00371,Nairobi,2025-04-29,Online
+CUST00372,Uasin Gishu,2024-08-14,Social Media
+CUST00373,Nairobi,2025-01-07,Referral
+CUST00374,Kiambu,2025-06-16,Social Media
+CUST00375,Nairobi,2025-12-05,Walk-in
+CUST00376,Nairobi,2024-06-14,Walk-in
+CUST00377,Uasin Gishu,2025-02-12,Referral
+CUST00378,Uasin Gishu,2025-04-12,Walk-in
+CUST00379,Nairobi,2024-03-30,Online
+CUST00380,Mombasa,2024-03-16,Walk-in
+CUST00381,Uasin Gishu,2024-01-23,Walk-in
+CUST00382,Mombasa,2025-04-01,Referral
+CUST00383,Nakuru,2024-08-09,Online
+CUST00384,Uasin Gishu,2025-05-23,Online
+CUST00385,Uasin Gishu,2024-08-05,Online
+CUST00386,Nairobi,2025-11-15,Online
+CUST00387,Kiambu,2025-02-15,Walk-in
+CUST00388,Mombasa,2025-08-17,Social Media
+CUST00389,Kiambu,2024-08-28,Walk-in
+CUST00390,Kiambu,2024-09-17,Walk-in
+CUST00391,Kiambu,2024-06-20,Referral
+CUST00392,Mombasa,2024-11-29,Online
+CUST00393,Uasin Gishu,2024-05-06,Online
+CUST00394,Uasin Gishu,2024-03-13,Online
+CUST00395,Nakuru,2025-10-13,Referral
+CUST00396,Nairobi,2025-08-23,Social Media
+CUST00397,Kiambu,2025-04-01,Walk-in
+CUST00398,Kisumu,2025-02-13,Walk-in
+CUST00399,Mombasa,2025-04-30,Online
+CUST00400,Nairobi,2025-05-05,Social Media
+CUST00401,Nairobi,2025-06-17,Online
+CUST00402,Mombasa,2025-04-17,Online
+CUST00403,Nairobi,2025-11-16,Walk-in
+CUST00404,Kiambu,2025-07-22,Online
+CUST00405,Nairobi,2024-01-17,Social Media
+CUST00406,Nakuru,2025-10-11,Social Media
+CUST00407,Kiambu,2025-04-09,Walk-in
+CUST00408,Kiambu,2025-09-18,Online
+CUST00409,Uasin Gishu,2024-10-03,Online
+CUST00410,Nakuru,2025-03-27,Walk-in
+CUST00411,Mombasa,2025-02-06,Referral
+CUST00412,Nairobi,2025-11-03,Online
+CUST00413,Nakuru,2025-11-01,Social Media
+CUST00414,Nakuru,2025-03-26,Referral
+CUST00415,Nairobi,2025-05-08,Online
+CUST00416,Nairobi,2025-06-16,Social Media
+CUST00417,Nakuru,2025-01-03,Referral
+CUST00418,Kiambu,2024-04-16,Online
+CUST00419,Nairobi,2025-06-23,Online
+CUST00420,Kisumu,2025-05-16,Referral
+CUST00421,Nairobi,2024-03-27,Referral
+CUST00422,Mombasa,2025-03-30,Walk-in
+CUST00423,Kisumu,2025-04-17,Walk-in
+CUST00424,Kisumu,2025-04-26,Online
+CUST00425,Mombasa,2025-05-24,Online
+CUST00426,Nairobi,2024-05-19,Online
+CUST00427,Nairobi,2024-10-29,Referral
+CUST00428,Kisumu,2024-01-18,Walk-in
+CUST00429,Mombasa,2024-06-18,Referral
+CUST00430,Kiambu,2024-04-21,Walk-in
+CUST00431,Mombasa,2024-06-07,Walk-in
+CUST00432,Kiambu,2025-05-04,Social Media
+CUST00433,Uasin Gishu,2024-06-30,Walk-in
+CUST00434,Nairobi,2025-03-01,Social Media
+CUST00435,Mombasa,2024-11-10,Social Media
+CUST00436,Nairobi,2025-04-26,Social Media
+CUST00437,Nairobi,2025-04-18,Social Media
+CUST00438,Mombasa,2025-01-18,Social Media
+CUST00439,Nairobi,2025-12-03,Social Media
+CUST00440,Nakuru,2024-06-08,Online
+CUST00441,Mombasa,2025-08-19,Referral
+CUST00442,Kisumu,2024-12-10,Online
+CUST00443,Mombasa,2024-11-20,Online
+CUST00444,Mombasa,2024-12-12,Walk-in
+CUST00445,Nairobi,2024-12-14,Walk-in
+CUST00446,Kiambu,2024-11-02,Referral
+CUST00447,Mombasa,2025-04-23,Walk-in
+CUST00448,Nairobi,2024-04-12,Referral
+CUST00449,Nakuru,2024-08-18,Social Media
+CUST00450,Uasin Gishu,2024-08-18,Online
+CUST00451,Nairobi,2024-08-27,Referral
+CUST00452,Kiambu,2024-05-27,Online
+CUST00453,Nairobi,2024-04-03,Referral
+CUST00454,Kiambu,2025-01-16,Referral
+CUST00455,Kiambu,2025-03-07,Social Media
+CUST00456,Nairobi,2025-12-08,Online
+CUST00457,Mombasa,2025-04-17,Social Media
+CUST00458,Kiambu,2024-10-06,Social Media
+CUST00459,Mombasa,2024-07-03,Social Media
+CUST00460,Kiambu,2024-04-15,Referral
+CUST00461,Kisumu,2025-08-09,Social Media
+CUST00462,Nairobi,2025-09-07,Referral
+CUST00463,Kiambu,2024-09-02,Social Media
+CUST00464,Nairobi,2025-06-15,Walk-in
+CUST00465,Nairobi,2025-03-03,Referral
+CUST00466,Nakuru,2024-12-28,Walk-in
+CUST00467,Kiambu,2024-01-24,Walk-in
+CUST00468,Nakuru,2025-06-13,Referral
+CUST00469,Kisumu,2024-02-03,Social Media
+CUST00470,Kiambu,2024-02-21,Referral
+CUST00471,Nairobi,2024-11-07,Social Media
+CUST00472,Nairobi,2024-07-01,Social Media
+CUST00473,Nakuru,2025-12-07,Social Media
+CUST00474,Nairobi,2024-05-16,Referral
+CUST00475,Nakuru,2024-05-11,Social Media
+CUST00476,Nakuru,2025-11-16,Social Media
+CUST00477,Nairobi,2025-03-06,Online
+CUST00478,Nakuru,2024-08-20,Social Media
+CUST00479,Nakuru,2024-01-03,Social Media
+CUST00480,Kiambu,2024-11-19,Social Media
+CUST00481,Kiambu,2025-06-18,Social Media
+CUST00482,Nakuru,2024-03-29,Online
+CUST00483,Kisumu,2025-10-23,Social Media
+CUST00484,Kiambu,2025-04-20,Social Media
+CUST00485,Uasin Gishu,2025-06-20,Referral
+CUST00486,Nairobi,2024-01-05,Walk-in
+CUST00487,Nairobi,2024-12-27,Social Media
+CUST00488,Kiambu,2025-02-25,Social Media
+CUST00489,Nairobi,2024-07-30,Walk-in
+CUST00490,Mombasa,2025-04-20,Referral
+CUST00491,Uasin Gishu,2025-12-25,Social Media
+CUST00492,Nairobi,2024-02-23,Referral
+CUST00493,Nairobi,2025-07-15,Referral
+CUST00494,Kisumu,2025-04-04,Walk-in
+CUST00495,Nakuru,2024-10-29,Online
+CUST00496,Nairobi,2025-05-15,Online
+CUST00497,Nairobi,2024-05-14,Social Media
+CUST00498,Kiambu,2025-06-02,Online
+CUST00499,Nairobi,2024-01-30,Walk-in
+CUST00500,Kiambu,2025-01-17,Referral
+CUST00501,Nairobi,2024-07-09,Walk-in
+CUST00502,Nairobi,2025-12-29,Social Media
+CUST00503,Nakuru,2025-10-22,Walk-in
+CUST00504,Nairobi,2024-02-28,Referral
+CUST00505,Kisumu,2025-02-16,Online
+CUST00506,Uasin Gishu,2025-04-16,Referral
+CUST00507,Nairobi,2024-09-29,Walk-in
+CUST00508,Kisumu,2024-03-02,Social Media
+CUST00509,Nakuru,2024-01-02,Referral
+CUST00510,Nakuru,2024-05-14,Referral
+CUST00511,Nairobi,2025-06-27,Walk-in
+CUST00512,Nakuru,2025-07-03,Social Media
+CUST00513,Nairobi,2025-01-19,Online
+CUST00514,Kisumu,2025-02-24,Walk-in
+CUST00515,Uasin Gishu,2025-04-27,Walk-in
+CUST00516,Mombasa,2024-11-01,Social Media
+CUST00517,Nakuru,2024-07-24,Referral
+CUST00518,Kiambu,2024-09-05,Referral
+CUST00519,Uasin Gishu,2024-02-06,Social Media
+CUST00520,Nakuru,2024-12-02,Referral
+CUST00521,Uasin Gishu,2024-08-27,Referral
+CUST00522,Nakuru,2025-08-04,Social Media
+CUST00523,Nairobi,2025-09-15,Online
+CUST00524,Kisumu,2024-05-20,Referral
+CUST00525,Nakuru,2024-09-08,Referral
+CUST00526,Nairobi,2025-07-02,Social Media
+CUST00527,Nairobi,2025-02-10,Walk-in
+CUST00528,Nakuru,2024-09-07,Online
+CUST00529,Nairobi,2025-02-17,Online
+CUST00530,Nairobi,2025-12-17,Online
+CUST00531,Mombasa,2024-05-27,Social Media
+CUST00532,Nakuru,2024-09-22,Social Media
+CUST00533,Mombasa,2025-02-20,Walk-in
+CUST00534,Kiambu,2024-04-18,Referral
+CUST00535,Nakuru,2024-05-17,Referral
+CUST00536,Mombasa,2024-07-03,Online
+CUST00537,Nairobi,2024-02-26,Walk-in
+CUST00538,Mombasa,2024-10-04,Referral
+CUST00539,Uasin Gishu,2025-12-14,Social Media
+CUST00540,Kisumu,2025-12-08,Walk-in
+CUST00541,Kiambu,2024-06-24,Social Media
+CUST00542,Nairobi,2024-05-04,Walk-in
+CUST00543,Nairobi,2024-09-09,Social Media
+CUST00544,Kiambu,2024-03-06,Referral
+CUST00545,Kisumu,2024-04-09,Referral
+CUST00546,Nairobi,2025-06-13,Social Media
+CUST00547,Kisumu,2025-08-31,Referral
+CUST00548,Nairobi,2024-02-16,Social Media
+CUST00549,Mombasa,2024-05-19,Social Media
+CUST00550,Kiambu,2024-10-29,Walk-in
+CUST00551,Nairobi,2024-09-02,Online
+CUST00552,Kiambu,2025-11-02,Social Media
+CUST00553,Kisumu,2025-04-08,Online
+CUST00554,Mombasa,2024-11-13,Online
+CUST00555,Uasin Gishu,2025-02-05,Online
+CUST00556,Nakuru,2025-04-28,Referral
+CUST00557,Nairobi,2025-07-22,Online
+CUST00558,Kiambu,2024-09-28,Social Media
+CUST00559,Nairobi,2024-03-31,Referral
+CUST00560,Nairobi,2024-07-07,Walk-in
+CUST00561,Uasin Gishu,2025-02-20,Referral
+CUST00562,Uasin Gishu,2025-06-21,Social Media
+CUST00563,Mombasa,2025-08-11,Walk-in
+CUST00564,Nairobi,2025-04-25,Online
+CUST00565,Nakuru,2024-06-17,Online
+CUST00566,Mombasa,2024-05-31,Referral
+CUST00567,Nairobi,2025-05-20,Social Media
+CUST00568,Uasin Gishu,2024-08-13,Social Media
+CUST00569,Nairobi,2024-04-27,Walk-in
+CUST00570,Kiambu,2024-07-19,Social Media
+CUST00571,Nairobi,2024-05-20,Referral
+CUST00572,Uasin Gishu,2025-08-11,Social Media
+CUST00573,Kisumu,2024-03-01,Walk-in
+CUST00574,Nairobi,2025-02-28,Referral
+CUST00575,Nakuru,2024-05-08,Online
+CUST00576,Nairobi,2025-03-03,Online
+CUST00577,Mombasa,2025-04-15,Walk-in
+CUST00578,Nairobi,2025-06-22,Social Media
+CUST00579,Kiambu,2024-11-11,Referral
+CUST00580,Nakuru,2024-11-03,Social Media
+CUST00581,Nakuru,2025-06-13,Referral
+CUST00582,Mombasa,2024-12-15,Social Media
+CUST00583,Mombasa,2024-07-19,Referral
+CUST00584,Kisumu,2025-03-17,Social Media
+CUST00585,Mombasa,2024-05-22,Referral
+CUST00586,Kiambu,2025-05-05,Walk-in
+CUST00587,Uasin Gishu,2024-08-04,Social Media
+CUST00588,Nakuru,2024-11-18,Social Media
+CUST00589,Kisumu,2024-09-22,Online
+CUST00590,Mombasa,2024-12-16,Online
+CUST00591,Nakuru,2024-01-11,Walk-in
+CUST00592,Kisumu,2024-08-09,Walk-in
+CUST00593,Kiambu,2025-11-18,Walk-in
+CUST00594,Nairobi,2024-05-22,Social Media
+CUST00595,Kisumu,2025-08-17,Social Media
+CUST00596,Nairobi,2024-09-11,Online
+CUST00597,Mombasa,2024-11-12,Social Media
+CUST00598,Nakuru,2025-05-20,Online
+CUST00599,Nairobi,2025-07-18,Social Media
+CUST00600,Nakuru,2025-06-02,Walk-in
+CUST00601,Kiambu,2024-10-19,Walk-in
+CUST00602,Uasin Gishu,2025-09-25,Online
+CUST00603,Mombasa,2025-04-15,Social Media
+CUST00604,Kisumu,2025-04-27,Social Media
+CUST00605,Kiambu,2024-11-22,Referral
+CUST00606,Uasin Gishu,2024-04-07,Social Media
+CUST00607,Nairobi,2024-10-31,Referral
+CUST00608,Kiambu,2024-07-30,Referral
+CUST00609,Nairobi,2025-10-02,Social Media
+CUST00610,Nakuru,2025-01-03,Referral
+CUST00611,Nakuru,2024-08-20,Walk-in
+CUST00612,Nairobi,2024-11-20,Online
+CUST00613,Nairobi,2024-02-26,Social Media
+CUST00614,Mombasa,2024-11-01,Social Media
+CUST00615,Nairobi,2025-02-26,Online
+CUST00616,Nairobi,2025-10-12,Referral
+CUST00617,Kisumu,2025-09-27,Walk-in
+CUST00618,Mombasa,2024-12-04,Referral
+CUST00619,Mombasa,2024-06-02,Walk-in
+CUST00620,Mombasa,2024-06-29,Walk-in
+CUST00621,Kisumu,2024-10-06,Online
+CUST00622,Kisumu,2025-10-07,Online
+CUST00623,Kiambu,2024-01-05,Online
+CUST00624,Mombasa,2024-03-19,Social Media
+CUST00625,Nakuru,2025-03-16,Online
+CUST00626,Kisumu,2024-08-03,Online
+CUST00627,Kisumu,2025-07-06,Referral
+CUST00628,Nairobi,2025-03-13,Online
+CUST00629,Kiambu,2024-07-25,Social Media
+CUST00630,Nairobi,2025-10-21,Social Media
+CUST00631,Kisumu,2024-05-29,Online
+CUST00632,Nakuru,2025-11-12,Walk-in
+CUST00633,Kiambu,2024-01-25,Walk-in
+CUST00634,Nairobi,2024-01-08,Online
+CUST00635,Mombasa,2024-06-16,Social Media
+CUST00636,Nairobi,2024-06-25,Online
+CUST00637,Mombasa,2024-09-27,Walk-in
+CUST00638,Nakuru,2025-06-20,Social Media
+CUST00639,Nakuru,2024-11-06,Online
+CUST00640,Nairobi,2024-10-15,Social Media
+CUST00641,Nakuru,2024-09-11,Social Media
+CUST00642,Mombasa,2024-05-10,Online
+CUST00643,Kiambu,2024-05-19,Online
+CUST00644,Nairobi,2024-09-06,Social Media
+CUST00645,Nairobi,2024-07-20,Online
+CUST00646,Mombasa,2024-06-13,Referral
+CUST00647,Mombasa,2024-05-10,Referral
+CUST00648,Mombasa,2024-01-30,Online
+CUST00649,Nakuru,2025-03-05,Referral
+CUST00650,Uasin Gishu,2024-10-27,Referral
+CUST00651,Nairobi,2024-04-20,Social Media
+CUST00652,Uasin Gishu,2024-12-05,Walk-in
+CUST00653,Mombasa,2024-03-06,Social Media
+CUST00654,Nakuru,2025-05-25,Online
+CUST00655,Kisumu,2024-11-11,Walk-in
+CUST00656,Uasin Gishu,2024-04-24,Social Media
+CUST00657,Nairobi,2024-10-02,Online
+CUST00658,Nairobi,2024-09-11,Walk-in
+CUST00659,Nairobi,2024-03-28,Social Media
+CUST00660,Kiambu,2024-12-21,Referral
+CUST00661,Mombasa,2024-05-20,Social Media
+CUST00662,Mombasa,2024-11-17,Walk-in
+CUST00663,Nairobi,2025-07-19,Social Media
+CUST00664,Mombasa,2024-02-09,Social Media
+CUST00665,Nakuru,2025-10-15,Online
+CUST00666,Nairobi,2024-02-15,Online
+CUST00667,Mombasa,2024-10-06,Referral
+CUST00668,Uasin Gishu,2025-09-23,Social Media
+CUST00669,Kisumu,2024-02-07,Online
+CUST00670,Mombasa,2024-05-15,Online
+CUST00671,Mombasa,2024-06-17,Walk-in
+CUST00672,Kiambu,2024-12-15,Social Media
+CUST00673,Nairobi,2025-06-01,Walk-in
+CUST00674,Mombasa,2024-03-27,Social Media
+CUST00675,Kisumu,2024-09-06,Walk-in
+CUST00676,Nairobi,2024-01-24,Online
+CUST00677,Nakuru,2024-08-28,Walk-in
+CUST00678,Nakuru,2024-02-16,Walk-in
+CUST00679,Nairobi,2024-04-04,Social Media
+CUST00680,Kisumu,2025-11-26,Referral
+CUST00681,Uasin Gishu,2025-09-16,Online
+CUST00682,Kiambu,2025-02-17,Referral
+CUST00683,Mombasa,2025-09-01,Walk-in
+CUST00684,Nairobi,2024-07-01,Online
+CUST00685,Kiambu,2024-11-13,Walk-in
+CUST00686,Nairobi,2024-03-26,Online
+CUST00687,Mombasa,2024-08-14,Social Media
+CUST00688,Nairobi,2024-02-14,Social Media
+CUST00689,Kisumu,2025-01-31,Social Media
+CUST00690,Nakuru,2024-07-25,Referral
+CUST00691,Nakuru,2025-06-14,Walk-in
+CUST00692,Mombasa,2024-07-15,Online
+CUST00693,Kisumu,2025-08-08,Social Media
+CUST00694,Nairobi,2024-03-15,Online
+CUST00695,Nairobi,2025-06-10,Online
+CUST00696,Nairobi,2025-02-06,Referral
+CUST00697,Kisumu,2024-10-31,Walk-in
+CUST00698,Nairobi,2025-08-20,Walk-in
+CUST00699,Kiambu,2024-05-10,Online
+CUST00700,Kisumu,2024-11-20,Social Media
+CUST00701,Nairobi,2025-12-23,Walk-in
+CUST00702,Nakuru,2025-08-27,Online
+CUST00703,Kisumu,2025-03-28,Online
+CUST00704,Nakuru,2025-09-13,Online
+CUST00705,Nairobi,2025-04-05,Referral
+CUST00706,Mombasa,2024-05-17,Online
+CUST00707,Kiambu,2025-02-12,Online
+CUST00708,Mombasa,2025-02-19,Referral
+CUST00709,Kiambu,2024-05-15,Walk-in
+CUST00710,Mombasa,2024-04-16,Referral
+CUST00711,Mombasa,2025-09-01,Referral
+CUST00712,Kisumu,2024-03-14,Social Media
+CUST00713,Nakuru,2025-01-25,Referral
+CUST00714,Kiambu,2025-04-13,Social Media
+CUST00715,Nairobi,2025-11-27,Walk-in
+CUST00716,Uasin Gishu,2025-11-13,Referral
+CUST00717,Nairobi,2025-06-28,Walk-in
+CUST00718,Uasin Gishu,2025-01-24,Walk-in
+CUST00719,Mombasa,2024-09-27,Walk-in
+CUST00720,Mombasa,2025-10-18,Walk-in
+CUST00721,Nairobi,2024-10-04,Walk-in
+CUST00722,Kiambu,2025-12-12,Social Media
+CUST00723,Kiambu,2025-05-16,Social Media
+CUST00724,Nakuru,2025-04-27,Referral
+CUST00725,Kisumu,2024-05-29,Referral
+CUST00726,Nairobi,2024-07-21,Online
+CUST00727,Kisumu,2025-04-04,Walk-in
+CUST00728,Kiambu,2024-03-07,Referral
+CUST00729,Uasin Gishu,2024-01-30,Walk-in
+CUST00730,Nakuru,2024-05-25,Referral
+CUST00731,Kiambu,2025-07-13,Social Media
+CUST00732,Mombasa,2025-11-08,Referral
+CUST00733,Nairobi,2025-01-01,Online
+CUST00734,Mombasa,2024-10-18,Social Media
+CUST00735,Kisumu,2025-10-17,Walk-in
+CUST00736,Nakuru,2025-11-14,Online
+CUST00737,Nakuru,2025-09-20,Walk-in
+CUST00738,Nairobi,2024-10-13,Online
+CUST00739,Nairobi,2024-10-24,Referral
+CUST00740,Kisumu,2025-07-02,Walk-in
+CUST00741,Kisumu,2025-07-08,Social Media
+CUST00742,Uasin Gishu,2024-01-02,Referral
+CUST00743,Uasin Gishu,2025-10-22,Referral
+CUST00744,Kisumu,2024-09-11,Referral
+CUST00745,Nakuru,2024-01-03,Social Media
+CUST00746,Kiambu,2025-10-17,Online
+CUST00747,Kiambu,2024-09-19,Walk-in
+CUST00748,Nairobi,2024-02-17,Referral
+CUST00749,Nairobi,2025-02-22,Social Media
+CUST00750,Nakuru,2024-09-17,Walk-in
+CUST00751,Nairobi,2025-07-05,Referral
+CUST00752,Mombasa,2024-04-02,Online
+CUST00753,Nairobi,2025-10-10,Online
+CUST00754,Kisumu,2025-06-17,Social Media
+CUST00755,Nakuru,2025-05-21,Referral
+CUST00756,Nairobi,2025-09-15,Referral
+CUST00757,Kisumu,2025-11-12,Referral
+CUST00758,Kisumu,2024-02-05,Referral
+CUST00759,Nairobi,2024-06-26,Online
+CUST00760,Kisumu,2025-04-17,Online
+CUST00761,Kiambu,2024-09-24,Referral
+CUST00762,Mombasa,2025-07-10,Referral
+CUST00763,Nairobi,2024-08-17,Referral
+CUST00764,Kiambu,2024-04-13,Referral
+CUST00765,Kisumu,2024-02-19,Walk-in
+CUST00766,Nairobi,2024-04-21,Walk-in
+CUST00767,Nairobi,2024-02-16,Social Media
+CUST00768,Uasin Gishu,2024-05-04,Online
+CUST00769,Nakuru,2025-08-31,Referral
+CUST00770,Nakuru,2025-06-15,Online
+CUST00771,Kisumu,2025-10-05,Referral
+CUST00772,Kisumu,2024-07-19,Walk-in
+CUST00773,Nakuru,2024-05-18,Online
+CUST00774,Uasin Gishu,2025-05-22,Referral
+CUST00775,Mombasa,2025-02-06,Online
+CUST00776,Nairobi,2024-02-23,Online
+CUST00777,Nairobi,2024-03-25,Social Media
+CUST00778,Nairobi,2025-06-24,Online
+CUST00779,Nairobi,2024-08-10,Referral
+CUST00780,Kisumu,2025-05-14,Walk-in
+CUST00781,Nakuru,2024-09-07,Referral
+CUST00782,Nairobi,2024-11-09,Referral
+CUST00783,Uasin Gishu,2025-03-15,Online
+CUST00784,Kisumu,2024-11-20,Social Media
+CUST00785,Nairobi,2024-11-29,Online
+CUST00786,Nairobi,2025-10-20,Social Media
+CUST00787,Nairobi,2025-01-11,Walk-in
+CUST00788,Mombasa,2024-05-17,Online
+CUST00789,Kisumu,2025-09-25,Referral
+CUST00790,Mombasa,2024-11-04,Social Media
+CUST00791,Uasin Gishu,2025-04-10,Social Media
+CUST00792,Nairobi,2024-12-12,Social Media
+CUST00793,Uasin Gishu,2024-02-13,Online
+CUST00794,Kisumu,2024-04-28,Online
+CUST00795,Kiambu,2024-08-24,Online
+CUST00796,Kiambu,2024-08-06,Social Media
+CUST00797,Uasin Gishu,2025-12-12,Referral
+CUST00798,Mombasa,2024-05-01,Online
+CUST00799,Mombasa,2024-08-05,Social Media
+CUST00800,Uasin Gishu,2024-02-16,Online
+CUST00801,Mombasa,2024-10-04,Online
+CUST00802,Nairobi,2025-09-30,Referral
+CUST00803,Kiambu,2024-11-27,Social Media
+CUST00804,Kisumu,2024-09-14,Walk-in
+CUST00805,Nairobi,2025-05-20,Social Media
+CUST00806,Uasin Gishu,2024-09-24,Walk-in
+CUST00807,Nairobi,2025-06-06,Online
+CUST00808,Nairobi,2025-04-12,Walk-in
+CUST00809,Nakuru,2025-10-04,Walk-in
+CUST00810,Kiambu,2024-05-18,Walk-in
+CUST00811,Nakuru,2024-07-13,Walk-in
+CUST00812,Nakuru,2025-01-06,Online
+CUST00813,Mombasa,2024-06-05,Online
+CUST00814,Nakuru,2025-07-22,Walk-in
+CUST00815,Mombasa,2025-08-29,Online
+CUST00816,Kiambu,2024-07-10,Online
+CUST00817,Nakuru,2024-07-18,Online
+CUST00818,Nakuru,2024-05-02,Social Media
+CUST00819,Nairobi,2024-01-20,Referral
+CUST00820,Mombasa,2024-07-12,Online
+CUST00821,Nairobi,2024-11-26,Online
+CUST00822,Kiambu,2025-12-12,Walk-in
+CUST00823,Mombasa,2024-11-12,Referral
+CUST00824,Uasin Gishu,2025-10-22,Walk-in
+CUST00825,Kiambu,2024-05-31,Online
+CUST00826,Nairobi,2025-05-26,Online
+CUST00827,Nakuru,2024-10-27,Referral
+CUST00828,Mombasa,2024-10-31,Walk-in
+CUST00829,Mombasa,2024-10-05,Online
+CUST00830,Uasin Gishu,2024-08-18,Walk-in
+CUST00831,Nakuru,2024-05-03,Referral
+CUST00832,Nakuru,2024-10-23,Walk-in
+CUST00833,Nakuru,2024-07-06,Walk-in
+CUST00834,Kisumu,2024-04-17,Referral
+CUST00835,Nakuru,2025-05-28,Walk-in
+CUST00836,Nakuru,2025-06-02,Referral
+CUST00837,Kisumu,2024-03-08,Social Media
+CUST00838,Kisumu,2024-03-01,Walk-in
+CUST00839,Mombasa,2024-11-05,Referral
+CUST00840,Nairobi,2024-10-28,Social Media
+CUST00841,Mombasa,2024-03-28,Social Media
+CUST00842,Kiambu,2025-08-13,Social Media
+CUST00843,Nairobi,2024-12-15,Walk-in
+CUST00844,Nakuru,2025-03-03,Social Media
+CUST00845,Nairobi,2025-11-09,Online
+CUST00846,Nakuru,2025-09-15,Walk-in
+CUST00847,Nairobi,2024-07-15,Referral
+CUST00848,Kiambu,2024-03-04,Online
+CUST00849,Nakuru,2024-02-27,Online
+CUST00850,Kisumu,2025-06-26,Online
+CUST00851,Nairobi,2024-03-10,Social Media
+CUST00852,Nairobi,2024-06-28,Online
+CUST00853,Kiambu,2025-02-03,Social Media
+CUST00854,Mombasa,2025-03-02,Social Media
+CUST00855,Mombasa,2025-03-18,Walk-in
+CUST00856,Nairobi,2025-05-18,Online
+CUST00857,Mombasa,2024-07-14,Walk-in
+CUST00858,Nakuru,2025-10-29,Online
+CUST00859,Kisumu,2024-09-24,Social Media
+CUST00860,Nairobi,2024-10-14,Walk-in
+CUST00861,Nakuru,2024-11-03,Social Media
+CUST00862,Kisumu,2025-01-17,Referral
+CUST00863,Mombasa,2025-09-22,Online
+CUST00864,Kiambu,2024-05-24,Social Media
+CUST00865,Nairobi,2024-08-08,Walk-in
+CUST00866,Kisumu,2025-04-29,Online
+CUST00867,Kiambu,2024-09-28,Online
+CUST00868,Mombasa,2024-11-05,Walk-in
+CUST00869,Mombasa,2024-10-17,Social Media
+CUST00870,Uasin Gishu,2025-06-13,Social Media
+CUST00871,Mombasa,2025-03-20,Online
+CUST00872,Kiambu,2025-05-25,Referral
+CUST00873,Mombasa,2025-05-05,Social Media
+CUST00874,Kisumu,2024-05-07,Social Media
+CUST00875,Kisumu,2024-04-21,Social Media
+CUST00876,Mombasa,2024-01-01,Online
+CUST00877,Kiambu,2025-12-04,Online
+CUST00878,Uasin Gishu,2025-06-27,Social Media
+CUST00879,Nakuru,2025-01-09,Walk-in
+CUST00880,Nakuru,2025-05-20,Online
+CUST00881,Kiambu,2025-07-04,Referral
+CUST00882,Uasin Gishu,2024-10-24,Online
+CUST00883,Kiambu,2024-07-01,Social Media
+CUST00884,Nairobi,2024-05-14,Social Media
+CUST00885,Kiambu,2025-10-31,Online
+CUST00886,Nairobi,2025-02-17,Walk-in
+CUST00887,Nakuru,2025-07-05,Referral
+CUST00888,Nairobi,2025-12-09,Walk-in
+CUST00889,Nairobi,2025-03-04,Online
+CUST00890,Nairobi,2025-10-02,Online
+CUST00891,Uasin Gishu,2025-01-19,Online
+CUST00892,Nairobi,2024-09-02,Social Media
+CUST00893,Mombasa,2024-07-22,Referral
+CUST00894,Nairobi,2024-11-19,Walk-in
+CUST00895,Nairobi,2024-08-01,Referral
+CUST00896,Nairobi,2024-10-23,Walk-in
+CUST00897,Mombasa,2025-11-18,Walk-in
+CUST00898,Mombasa,2025-06-07,Social Media
+CUST00899,Kisumu,2025-02-03,Social Media
+CUST00900,Kisumu,2025-06-11,Referral
+CUST00901,Kisumu,2024-11-16,Social Media
+CUST00902,Kiambu,2024-09-13,Walk-in
+CUST00903,Mombasa,2024-11-25,Online
+CUST00904,Mombasa,2025-10-14,Referral
+CUST00905,Mombasa,2024-12-17,Online
+CUST00906,Nairobi,2024-10-28,Social Media
+CUST00907,Nairobi,2024-08-11,Online
+CUST00908,Uasin Gishu,2024-09-23,Social Media
+CUST00909,Nakuru,2025-09-10,Online
+CUST00910,Mombasa,2024-03-27,Online
+CUST00911,Nairobi,2024-08-05,Social Media
+CUST00912,Kiambu,2024-10-08,Referral
+CUST00913,Nairobi,2025-11-27,Online
+CUST00914,Kisumu,2024-06-13,Social Media
+CUST00915,Uasin Gishu,2025-05-06,Walk-in
+CUST00916,Uasin Gishu,2024-02-29,Walk-in
+CUST00917,Kisumu,2024-05-11,Referral
+CUST00918,Nakuru,2025-06-12,Social Media
+CUST00919,Mombasa,2025-05-20,Walk-in
+CUST00920,Kiambu,2024-08-23,Walk-in
+CUST00921,Kiambu,2024-03-23,Online
+CUST00922,Nairobi,2024-10-22,Referral
+CUST00923,Nairobi,2025-05-01,Social Media
+CUST00924,Uasin Gishu,2025-03-05,Social Media
+CUST00925,Nairobi,2024-02-17,Online
+CUST00926,Kiambu,2024-10-29,Referral
+CUST00927,Nakuru,2024-05-15,Online
+CUST00928,Kiambu,2025-01-16,Social Media
+CUST00929,Uasin Gishu,2024-08-15,Walk-in
+CUST00930,Nairobi,2025-07-04,Walk-in
+CUST00931,Nairobi,2024-11-04,Social Media
+CUST00932,Uasin Gishu,2024-10-19,Online
+CUST00933,Nairobi,2024-03-18,Referral
+CUST00934,Uasin Gishu,2025-04-24,Referral
+CUST00935,Uasin Gishu,2025-11-14,Walk-in
+CUST00936,Kiambu,2025-01-26,Walk-in
+CUST00937,Kiambu,2024-08-31,Referral
+CUST00938,Mombasa,2025-10-29,Online
+CUST00939,Kisumu,2025-04-18,Social Media
+CUST00940,Kiambu,2024-11-24,Referral
+CUST00941,Mombasa,2024-06-30,Referral
+CUST00942,Nairobi,2024-09-23,Online
+CUST00943,Uasin Gishu,2025-06-26,Walk-in
+CUST00944,Kisumu,2024-06-11,Walk-in
+CUST00945,Nairobi,2025-05-28,Online
+CUST00946,Nakuru,2025-10-06,Referral
+CUST00947,Nairobi,2024-07-24,Walk-in
+CUST00948,Nairobi,2025-06-01,Referral
+CUST00949,Mombasa,2025-10-22,Social Media
+CUST00950,Uasin Gishu,2024-09-13,Walk-in
+CUST00951,Kiambu,2024-08-15,Social Media
+CUST00952,Nairobi,2025-06-05,Online
+CUST00953,Uasin Gishu,2024-11-15,Walk-in
+CUST00954,Nairobi,2024-04-22,Referral
+CUST00955,Kiambu,2024-01-02,Walk-in
+CUST00956,Mombasa,2025-03-26,Social Media
+CUST00957,Nairobi,2024-05-29,Referral
+CUST00958,Kiambu,2024-03-20,Social Media
+CUST00959,Nakuru,2024-05-09,Social Media
+CUST00960,Nairobi,2024-04-09,Walk-in
+CUST00961,Nakuru,2025-07-01,Social Media
+CUST00962,Nairobi,2025-03-29,Online
+CUST00963,Kisumu,2024-06-08,Online
+CUST00964,Uasin Gishu,2025-12-24,Referral
+CUST00965,Kisumu,2025-09-15,Online
+CUST00966,Kiambu,2025-03-08,Referral
+CUST00967,Uasin Gishu,2024-02-25,Online
+CUST00968,Mombasa,2024-03-22,Referral
+CUST00969,Mombasa,2024-12-04,Social Media
+CUST00970,Nairobi,2024-08-21,Walk-in
+CUST00971,Uasin Gishu,2024-01-02,Referral
+CUST00972,Mombasa,2025-05-01,Online
+CUST00973,Mombasa,2025-07-24,Social Media
+CUST00974,Nairobi,2025-01-16,Walk-in
+CUST00975,Mombasa,2025-05-23,Walk-in
+CUST00976,Nairobi,2024-02-08,Walk-in
+CUST00977,Nairobi,2025-07-23,Social Media
+CUST00978,Nakuru,2024-02-05,Online
+CUST00979,Nairobi,2024-01-11,Walk-in
+CUST00980,Uasin Gishu,2025-11-26,Referral
+CUST00981,Kiambu,2025-03-29,Social Media
+CUST00982,Mombasa,2025-11-13,Walk-in
+CUST00983,Nairobi,2024-08-24,Online
+CUST00984,Nakuru,2024-11-08,Online
+CUST00985,Nakuru,2024-09-16,Online
+CUST00986,Mombasa,2024-06-13,Walk-in
+CUST00987,Nakuru,2025-07-02,Referral
+CUST00988,Nairobi,2025-11-15,Online
+CUST00989,Kiambu,2024-06-02,Walk-in
+CUST00990,Uasin Gishu,2025-01-04,Online
+CUST00991,Nakuru,2025-02-01,Walk-in
+CUST00992,Kiambu,2024-11-25,Online
+CUST00993,Nairobi,2024-01-19,Online
+CUST00994,Kisumu,2024-02-22,Walk-in
+CUST00995,Nairobi,2024-05-29,Referral
+CUST00996,Nairobi,2024-10-26,Referral
+CUST00997,Nakuru,2025-08-17,Walk-in
+CUST00998,Kiambu,2024-08-25,Online
+CUST00999,Uasin Gishu,2025-06-21,Online
+CUST01000,Nairobi,2024-05-03,Online
+CUST01001,Nairobi,2025-04-19,Referral
+CUST01002,Nakuru,2025-09-05,Referral
+CUST01003,Nakuru,2025-06-13,Online
+CUST01004,Uasin Gishu,2025-11-17,Online
+CUST01005,Uasin Gishu,2024-03-18,Online
+CUST01006,Mombasa,2024-11-27,Social Media
+CUST01007,Kiambu,2025-08-05,Referral
+CUST01008,Mombasa,2025-11-14,Referral
+CUST01009,Kiambu,2025-09-07,Social Media
+CUST01010,Mombasa,2024-07-29,Social Media
+CUST01011,Kisumu,2025-11-03,Walk-in
+CUST01012,Uasin Gishu,2024-01-11,Online
+CUST01013,Nakuru,2025-08-10,Online
+CUST01014,Uasin Gishu,2024-04-05,Walk-in
+CUST01015,Mombasa,2024-06-12,Social Media
+CUST01016,Mombasa,2024-06-04,Online
+CUST01017,Uasin Gishu,2025-01-17,Walk-in
+CUST01018,Uasin Gishu,2024-06-15,Walk-in
+CUST01019,Kisumu,2024-10-05,Walk-in
+CUST01020,Kisumu,2024-03-09,Social Media
+CUST01021,Kisumu,2025-03-25,Referral
+CUST01022,Mombasa,2025-01-06,Referral
+CUST01023,Nakuru,2024-08-24,Social Media
+CUST01024,Kisumu,2025-08-10,Online
+CUST01025,Uasin Gishu,2025-09-30,Online
+CUST01026,Kiambu,2024-12-12,Online
+CUST01027,Mombasa,2025-12-31,Walk-in
+CUST01028,Nakuru,2025-06-02,Walk-in
+CUST01029,Mombasa,2024-09-27,Social Media
+CUST01030,Nakuru,2024-01-20,Online
+CUST01031,Nairobi,2025-01-18,Walk-in
+CUST01032,Nairobi,2024-05-10,Online
+CUST01033,Mombasa,2024-09-28,Online
+CUST01034,Kiambu,2024-12-18,Online
+CUST01035,Nairobi,2025-10-30,Walk-in
+CUST01036,Uasin Gishu,2025-04-06,Online
+CUST01037,Mombasa,2024-08-08,Referral
+CUST01038,Nakuru,2024-08-07,Walk-in
+CUST01039,Nairobi,2025-12-30,Online
+CUST01040,Nairobi,2025-09-02,Online
+CUST01041,Mombasa,2025-05-14,Walk-in
+CUST01042,Nairobi,2024-05-04,Social Media
+CUST01043,Uasin Gishu,2024-07-06,Online
+CUST01044,Nakuru,2025-09-12,Walk-in
+CUST01045,Kisumu,2024-12-16,Referral
+CUST01046,Nakuru,2024-03-04,Walk-in
+CUST01047,Nairobi,2024-12-23,Referral
+CUST01048,Nairobi,2024-02-02,Walk-in
+CUST01049,Kisumu,2024-10-31,Social Media
+CUST01050,Kisumu,2024-05-13,Referral
+CUST01051,Mombasa,2024-05-18,Referral
+CUST01052,Nakuru,2025-12-22,Referral
+CUST01053,Nairobi,2024-09-12,Social Media
+CUST01054,Mombasa,2025-11-27,Walk-in
+CUST01055,Kisumu,2024-05-26,Social Media
+CUST01056,Nakuru,2025-04-01,Online
+CUST01057,Nairobi,2025-01-31,Referral
+CUST01058,Nairobi,2024-05-19,Social Media
+CUST01059,Kisumu,2025-09-07,Online
+CUST01060,Kisumu,2024-08-16,Referral
+CUST01061,Nairobi,2025-10-25,Walk-in
+CUST01062,Kiambu,2024-11-28,Referral
+CUST01063,Mombasa,2024-10-11,Online
+CUST01064,Uasin Gishu,2024-06-26,Social Media
+CUST01065,Nairobi,2025-12-10,Online
+CUST01066,Uasin Gishu,2025-12-08,Referral
+CUST01067,Uasin Gishu,2025-11-12,Walk-in
+CUST01068,Nairobi,2025-07-27,Online
+CUST01069,Nakuru,2025-10-13,Walk-in
+CUST01070,Uasin Gishu,2025-02-18,Walk-in
+CUST01071,Kisumu,2024-07-01,Online
+CUST01072,Nairobi,2024-07-12,Online
+CUST01073,Kiambu,2024-10-26,Online
+CUST01074,Nairobi,2025-08-16,Referral
+CUST01075,Mombasa,2024-07-27,Referral
+CUST01076,Uasin Gishu,2024-12-16,Referral
+CUST01077,Kisumu,2025-10-02,Online
+CUST01078,Mombasa,2025-05-16,Social Media
+CUST01079,Kiambu,2025-09-20,Walk-in
+CUST01080,Uasin Gishu,2024-06-11,Social Media
+CUST01081,Kiambu,2024-11-17,Online
+CUST01082,Mombasa,2024-09-25,Walk-in
+CUST01083,Nakuru,2025-03-29,Walk-in
+CUST01084,Nairobi,2024-09-21,Walk-in
+CUST01085,Kiambu,2025-01-10,Referral
+CUST01086,Nairobi,2025-11-09,Online
+CUST01087,Nakuru,2024-04-17,Social Media
+CUST01088,Kisumu,2024-12-29,Social Media
+CUST01089,Kisumu,2024-03-28,Online
+CUST01090,Nakuru,2025-11-02,Online
+CUST01091,Nakuru,2024-12-11,Social Media
+CUST01092,Nairobi,2024-07-24,Online
+CUST01093,Kiambu,2025-05-06,Walk-in
+CUST01094,Nakuru,2024-02-12,Referral
+CUST01095,Nairobi,2024-05-10,Online
+CUST01096,Nairobi,2025-04-24,Walk-in
+CUST01097,Nairobi,2024-08-31,Walk-in
+CUST01098,Kisumu,2024-09-29,Online
+CUST01099,Nakuru,2025-01-08,Online
+CUST01100,Kiambu,2025-04-25,Walk-in
+CUST01101,Kiambu,2024-05-06,Referral
+CUST01102,Kisumu,2024-06-29,Referral
+CUST01103,Nairobi,2025-12-18,Social Media
+CUST01104,Mombasa,2025-07-11,Social Media
+CUST01105,Mombasa,2024-04-07,Walk-in
+CUST01106,Mombasa,2024-07-09,Social Media
+CUST01107,Uasin Gishu,2024-03-26,Online
+CUST01108,Nakuru,2024-04-27,Referral
+CUST01109,Mombasa,2024-03-04,Referral
+CUST01110,Nairobi,2025-02-25,Online
+CUST01111,Nairobi,2025-10-16,Walk-in
+CUST01112,Kisumu,2025-06-06,Referral
+CUST01113,Mombasa,2024-03-22,Social Media
+CUST01114,Nakuru,2025-06-11,Referral
+CUST01115,Kisumu,2024-07-24,Social Media
+CUST01116,Nairobi,2024-06-18,Social Media
+CUST01117,Uasin Gishu,2024-10-04,Social Media
+CUST01118,Nairobi,2024-02-21,Walk-in
+CUST01119,Nairobi,2024-04-11,Walk-in
+CUST01120,Uasin Gishu,2025-04-24,Walk-in
+CUST01121,Nairobi,2025-11-03,Online
+CUST01122,Nairobi,2024-01-24,Social Media
+CUST01123,Nairobi,2025-02-03,Walk-in
+CUST01124,Uasin Gishu,2024-01-13,Online
+CUST01125,Nairobi,2024-12-12,Online
+CUST01126,Nakuru,2024-07-12,Social Media
+CUST01127,Nairobi,2024-08-26,Online
+CUST01128,Mombasa,2025-08-19,Online
+CUST01129,Kiambu,2024-10-02,Online
+CUST01130,Mombasa,2025-10-21,Referral
+CUST01131,Kiambu,2025-06-19,Online
+CUST01132,Mombasa,2025-12-11,Social Media
+CUST01133,Nakuru,2024-09-26,Social Media
+CUST01134,Nairobi,2024-09-15,Social Media
+CUST01135,Kisumu,2025-04-26,Walk-in
+CUST01136,Kiambu,2024-04-17,Walk-in
+CUST01137,Mombasa,2024-02-17,Referral
+CUST01138,Nairobi,2025-09-17,Referral
+CUST01139,Uasin Gishu,2024-09-03,Social Media
+CUST01140,Nairobi,2024-01-14,Online
+CUST01141,Nairobi,2025-11-17,Online
+CUST01142,Mombasa,2024-01-20,Walk-in
+CUST01143,Nairobi,2024-08-29,Walk-in
+CUST01144,Nakuru,2024-10-06,Social Media
+CUST01145,Kisumu,2024-09-20,Online
+CUST01146,Mombasa,2024-03-22,Online
+CUST01147,Nairobi,2024-01-18,Walk-in
+CUST01148,Mombasa,2024-03-09,Walk-in
+CUST01149,Mombasa,2025-05-25,Walk-in
+CUST01150,Mombasa,2024-07-26,Walk-in
+CUST01151,Kisumu,2025-10-21,Walk-in
+CUST01152,Nairobi,2025-03-02,Online
+CUST01153,Kisumu,2024-06-27,Referral
+CUST01154,Mombasa,2025-06-30,Online
+CUST01155,Kiambu,2025-01-06,Referral
+CUST01156,Kisumu,2025-09-04,Online
+CUST01157,Nakuru,2024-09-06,Referral
+CUST01158,Kisumu,2025-03-19,Referral
+CUST01159,Nairobi,2024-04-25,Walk-in
+CUST01160,Mombasa,2024-02-28,Online
+CUST01161,Kisumu,2025-06-08,Referral
+CUST01162,Uasin Gishu,2024-06-27,Social Media
+CUST01163,Nakuru,2025-03-14,Walk-in
+CUST01164,Nakuru,2025-12-06,Walk-in
+CUST01165,Nairobi,2024-08-30,Online
+CUST01166,Nakuru,2025-07-17,Walk-in
+CUST01167,Nakuru,2024-06-12,Referral
+CUST01168,Kiambu,2024-09-10,Online
+CUST01169,Nakuru,2024-12-30,Walk-in
+CUST01170,Nairobi,2025-12-04,Social Media
+CUST01171,Uasin Gishu,2024-10-31,Referral
+CUST01172,Kisumu,2024-08-07,Online
+CUST01173,Kiambu,2025-05-09,Referral
+CUST01174,Kiambu,2025-12-09,Social Media
+CUST01175,Kisumu,2024-01-04,Referral
+CUST01176,Nakuru,2024-10-10,Walk-in
+CUST01177,Mombasa,2025-10-27,Online
+CUST01178,Kisumu,2025-01-23,Walk-in
+CUST01179,Kisumu,2024-08-03,Online
+CUST01180,Kiambu,2025-04-09,Walk-in
+CUST01181,Kisumu,2024-07-04,Online
+CUST01182,Nairobi,2025-09-28,Referral
+CUST01183,Uasin Gishu,2024-07-07,Referral
+CUST01184,Nairobi,2024-04-22,Referral
+CUST01185,Nairobi,2025-07-02,Online
+CUST01186,Nakuru,2025-02-08,Referral
+CUST01187,Nakuru,2025-06-03,Referral
+CUST01188,Uasin Gishu,2025-09-21,Walk-in
+CUST01189,Nakuru,2024-10-09,Walk-in
+CUST01190,Nairobi,2025-07-08,Social Media
+CUST01191,Kisumu,2024-09-30,Referral
+CUST01192,Nakuru,2024-10-20,Referral
+CUST01193,Kisumu,2024-01-16,Online
+CUST01194,Kisumu,2024-11-01,Online
+CUST01195,Nairobi,2024-04-27,Referral
+CUST01196,Kisumu,2024-12-09,Referral
+CUST01197,Nairobi,2025-01-25,Referral
+CUST01198,Mombasa,2024-10-28,Social Media
+CUST01199,Kiambu,2024-02-05,Referral
+CUST01200,Kisumu,2025-07-20,Walk-in
+CUST01201,Nakuru,2024-05-13,Referral
+CUST01202,Kiambu,2024-08-25,Social Media
+CUST01203,Mombasa,2024-09-04,Walk-in
+CUST01204,Kiambu,2024-11-29,Referral
+CUST01205,Nakuru,2024-01-26,Social Media
+CUST01206,Nairobi,2024-01-17,Social Media
+CUST01207,Kisumu,2025-01-22,Referral
+CUST01208,Mombasa,2024-12-23,Social Media
+CUST01209,Nairobi,2024-05-07,Social Media
+CUST01210,Nakuru,2025-12-04,Social Media
+CUST01211,Nairobi,2025-12-14,Online
+CUST01212,Nakuru,2025-11-07,Social Media
+CUST01213,Uasin Gishu,2024-09-28,Walk-in
+CUST01214,Nairobi,2024-04-10,Referral
+CUST01215,Nakuru,2024-07-09,Social Media
+CUST01216,Nakuru,2025-06-17,Social Media
+CUST01217,Kiambu,2025-11-25,Walk-in
+CUST01218,Kiambu,2024-09-04,Walk-in
+CUST01219,Nairobi,2024-02-12,Social Media
+CUST01220,Uasin Gishu,2025-02-11,Referral
+CUST01221,Nairobi,2024-11-16,Referral
+CUST01222,Mombasa,2025-02-17,Social Media
+CUST01223,Nairobi,2024-07-28,Referral
+CUST01224,Mombasa,2025-02-01,Walk-in
+CUST01225,Nairobi,2025-08-10,Social Media
+CUST01226,Nairobi,2025-11-07,Social Media
+CUST01227,Nakuru,2024-07-22,Social Media
+CUST01228,Kiambu,2024-11-08,Online
+CUST01229,Nairobi,2025-05-08,Online
+CUST01230,Kiambu,2024-04-28,Online
+CUST01231,Nairobi,2024-05-29,Walk-in
+CUST01232,Kiambu,2024-10-22,Online
+CUST01233,Mombasa,2024-01-29,Walk-in
+CUST01234,Kiambu,2024-06-16,Referral
+CUST01235,Nairobi,2024-09-22,Referral
+CUST01236,Nairobi,2025-04-08,Referral
+CUST01237,Kiambu,2024-10-02,Walk-in
+CUST01238,Mombasa,2025-07-26,Online
+CUST01239,Nairobi,2024-09-18,Walk-in
+CUST01240,Nairobi,2024-12-08,Referral
+CUST01241,Uasin Gishu,2024-04-06,Referral
+CUST01242,Nairobi,2025-03-17,Online
+CUST01243,Nairobi,2025-05-21,Online
+CUST01244,Nakuru,2024-07-01,Referral
+CUST01245,Nairobi,2025-02-12,Social Media
+CUST01246,Mombasa,2024-01-22,Online
+CUST01247,Uasin Gishu,2024-03-26,Referral
+CUST01248,Kisumu,2025-08-15,Social Media
+CUST01249,Nairobi,2025-05-06,Online
+CUST01250,Kisumu,2025-09-17,Social Media
+CUST01251,Nakuru,2024-01-13,Online
+CUST01252,Kisumu,2025-06-29,Online
+CUST01253,Uasin Gishu,2025-05-26,Walk-in
+CUST01254,Nairobi,2024-04-15,Social Media
+CUST01255,Kisumu,2025-09-24,Referral
+CUST01256,Kisumu,2025-11-24,Online
+CUST01257,Nakuru,2024-04-26,Online
+CUST01258,Nairobi,2024-09-15,Social Media
+CUST01259,Uasin Gishu,2025-03-16,Referral
+CUST01260,Mombasa,2025-08-21,Referral
+CUST01261,Uasin Gishu,2024-07-04,Online
+CUST01262,Uasin Gishu,2025-07-29,Online
+CUST01263,Mombasa,2024-09-13,Online
+CUST01264,Kisumu,2025-06-29,Online
+CUST01265,Uasin Gishu,2025-03-02,Walk-in
+CUST01266,Nairobi,2025-02-14,Social Media
+CUST01267,Nakuru,2025-06-09,Referral
+CUST01268,Kiambu,2024-01-11,Social Media
+CUST01269,Kisumu,2025-08-19,Online
+CUST01270,Uasin Gishu,2025-01-31,Online
+CUST01271,Kisumu,2025-02-28,Social Media
+CUST01272,Kiambu,2024-10-02,Walk-in
+CUST01273,Nakuru,2025-12-17,Online
+CUST01274,Kiambu,2025-03-18,Walk-in
+CUST01275,Nairobi,2024-12-16,Social Media
+CUST01276,Kisumu,2024-06-24,Referral
+CUST01277,Nairobi,2024-02-29,Online
+CUST01278,Kisumu,2024-07-03,Walk-in
+CUST01279,Uasin Gishu,2024-12-02,Referral
+CUST01280,Mombasa,2024-11-24,Referral
+CUST01281,Nakuru,2024-09-07,Referral
+CUST01282,Uasin Gishu,2024-06-01,Referral
+CUST01283,Nairobi,2025-04-24,Referral
+CUST01284,Mombasa,2024-01-10,Social Media
+CUST01285,Nairobi,2024-08-07,Social Media
+CUST01286,Kiambu,2025-05-16,Online
+CUST01287,Uasin Gishu,2024-09-05,Social Media
+CUST01288,Kiambu,2025-10-17,Referral
+CUST01289,Uasin Gishu,2025-12-13,Online
+CUST01290,Nakuru,2024-11-22,Online
+CUST01291,Kisumu,2025-06-11,Walk-in
+CUST01292,Mombasa,2024-05-02,Social Media
+CUST01293,Nairobi,2025-08-30,Online
+CUST01294,Nakuru,2025-08-25,Social Media
+CUST01295,Mombasa,2024-08-23,Referral
+CUST01296,Kisumu,2025-09-16,Online
+CUST01297,Nakuru,2025-10-12,Online
+CUST01298,Nairobi,2025-06-03,Walk-in
+CUST01299,Uasin Gishu,2024-07-05,Walk-in
+CUST01300,Uasin Gishu,2024-02-20,Walk-in
+CUST01301,Nakuru,2024-07-22,Online
+CUST01302,Mombasa,2025-03-15,Referral
+CUST01303,Nairobi,2024-07-08,Social Media
+CUST01304,Kiambu,2025-10-12,Social Media
+CUST01305,Kisumu,2025-06-06,Referral
+CUST01306,Uasin Gishu,2024-06-25,Online
+CUST01307,Nairobi,2024-03-11,Walk-in
+CUST01308,Uasin Gishu,2025-12-27,Referral
+CUST01309,Nairobi,2024-10-14,Online
+CUST01310,Nakuru,2025-04-05,Online
+CUST01311,Uasin Gishu,2025-01-31,Walk-in
+CUST01312,Nairobi,2025-07-13,Referral
+CUST01313,Kisumu,2024-01-05,Online
+CUST01314,Nakuru,2025-03-03,Walk-in
+CUST01315,Nairobi,2024-09-12,Social Media
+CUST01316,Kisumu,2025-09-08,Social Media
+CUST01317,Mombasa,2024-12-20,Walk-in
+CUST01318,Nairobi,2025-09-02,Referral
+CUST01319,Nakuru,2024-07-14,Social Media
+CUST01320,Uasin Gishu,2024-06-19,Social Media
+CUST01321,Kisumu,2025-03-05,Social Media
+CUST01322,Nakuru,2024-10-01,Social Media
+CUST01323,Kiambu,2025-02-18,Social Media
+CUST01324,Nakuru,2024-06-14,Referral
+CUST01325,Uasin Gishu,2024-12-01,Social Media
+CUST01326,Mombasa,2025-08-17,Walk-in
+CUST01327,Kisumu,2025-03-25,Walk-in
+CUST01328,Mombasa,2025-09-24,Referral
+CUST01329,Nairobi,2025-11-20,Walk-in
+CUST01330,Nairobi,2024-10-05,Social Media
+CUST01331,Nairobi,2024-10-29,Social Media
+CUST01332,Nakuru,2025-01-18,Social Media
+CUST01333,Kisumu,2024-06-26,Walk-in
+CUST01334,Nairobi,2025-04-19,Online
+CUST01335,Nakuru,2025-05-23,Online
+CUST01336,Uasin Gishu,2025-01-18,Walk-in
+CUST01337,Nakuru,2025-02-21,Referral
+CUST01338,Kiambu,2025-10-29,Social Media
+CUST01339,Mombasa,2025-06-02,Walk-in
+CUST01340,Kiambu,2025-10-26,Walk-in
+CUST01341,Kisumu,2025-10-19,Online
+CUST01342,Nairobi,2025-10-21,Walk-in
+CUST01343,Uasin Gishu,2025-03-28,Walk-in
+CUST01344,Nairobi,2025-12-20,Referral
+CUST01345,Uasin Gishu,2025-08-26,Online
+CUST01346,Mombasa,2025-11-14,Referral
+CUST01347,Nairobi,2025-12-07,Social Media
+CUST01348,Uasin Gishu,2024-07-16,Referral
+CUST01349,Uasin Gishu,2025-12-10,Referral
+CUST01350,Nairobi,2024-05-05,Online
+CUST01351,Kisumu,2024-02-07,Referral
+CUST01352,Nairobi,2025-05-21,Online
+CUST01353,Nairobi,2025-08-23,Social Media
+CUST01354,Uasin Gishu,2025-03-07,Referral
+CUST01355,Nakuru,2025-10-31,Social Media
+CUST01356,Nairobi,2024-06-09,Walk-in
+CUST01357,Mombasa,2025-01-18,Walk-in
+CUST01358,Nakuru,2024-10-08,Online
+CUST01359,Kisumu,2024-07-03,Walk-in
+CUST01360,Kisumu,2024-07-26,Online
+CUST01361,Kisumu,2024-06-12,Walk-in
+CUST01362,Kiambu,2025-02-26,Referral
+CUST01363,Mombasa,2024-03-29,Social Media
+CUST01364,Nakuru,2024-09-09,Social Media
+CUST01365,Kiambu,2025-06-30,Referral
+CUST01366,Kiambu,2024-08-12,Online
+CUST01367,Uasin Gishu,2024-12-20,Social Media
+CUST01368,Kisumu,2024-01-03,Social Media
+CUST01369,Nairobi,2024-04-03,Online
+CUST01370,Mombasa,2024-07-28,Online
+CUST01371,Kiambu,2025-12-21,Walk-in
+CUST01372,Mombasa,2024-03-12,Referral
+CUST01373,Mombasa,2025-08-22,Walk-in
+CUST01374,Kisumu,2025-03-29,Social Media
+CUST01375,Nairobi,2025-08-17,Walk-in
+CUST01376,Nakuru,2024-05-17,Referral
+CUST01377,Nairobi,2024-10-08,Social Media
+CUST01378,Nairobi,2025-05-15,Social Media
+CUST01379,Mombasa,2024-11-28,Walk-in
+CUST01380,Kiambu,2024-08-02,Social Media
+CUST01381,Nairobi,2024-09-07,Referral
+CUST01382,Nairobi,2024-10-17,Social Media
+CUST01383,Kiambu,2025-09-06,Walk-in
+CUST01384,Nairobi,2025-05-27,Online
+CUST01385,Nairobi,2024-01-15,Social Media
+CUST01386,Kiambu,2025-12-18,Referral
+CUST01387,Nairobi,2024-04-09,Referral
+CUST01388,Nairobi,2024-11-27,Social Media
+CUST01389,Nairobi,2024-05-14,Social Media
+CUST01390,Nairobi,2024-11-27,Online
+CUST01391,Nairobi,2025-01-10,Online
+CUST01392,Mombasa,2025-05-05,Social Media
+CUST01393,Kisumu,2025-03-14,Walk-in
+CUST01394,Kiambu,2025-04-08,Referral
+CUST01395,Kiambu,2025-07-25,Walk-in
+CUST01396,Mombasa,2025-12-03,Referral
+CUST01397,Nairobi,2024-02-28,Walk-in
+CUST01398,Nairobi,2025-10-25,Online
+CUST01399,Kisumu,2024-09-13,Referral
+CUST01400,Nairobi,2024-04-13,Walk-in
+CUST01401,Kiambu,2024-02-01,Social Media
+CUST01402,Kiambu,2025-02-16,Online
+CUST01403,Kisumu,2024-04-24,Referral
+CUST01404,Nairobi,2025-10-04,Referral
+CUST01405,Uasin Gishu,2024-01-06,Referral
+CUST01406,Kiambu,2025-06-07,Walk-in
+CUST01407,Kisumu,2024-03-29,Referral
+CUST01408,Kiambu,2025-01-22,Walk-in
+CUST01409,Nakuru,2024-08-29,Referral
+CUST01410,Mombasa,2025-01-27,Walk-in
+CUST01411,Nakuru,2024-07-13,Referral
+CUST01412,Kiambu,2025-12-20,Walk-in
+CUST01413,Nakuru,2025-10-04,Social Media
+CUST01414,Nairobi,2025-07-31,Social Media
+CUST01415,Kisumu,2024-10-18,Referral
+CUST01416,Nairobi,2025-04-07,Referral
+CUST01417,Nairobi,2024-12-16,Referral
+CUST01418,Mombasa,2025-01-31,Online
+CUST01419,Nairobi,2025-09-19,Online
+CUST01420,Mombasa,2024-04-28,Online
+CUST01421,Uasin Gishu,2025-06-15,Referral
+CUST01422,Kiambu,2024-10-07,Online
+CUST01423,Nairobi,2025-05-25,Social Media
+CUST01424,Nairobi,2025-11-13,Social Media
+CUST01425,Uasin Gishu,2024-12-03,Online
+CUST01426,Nairobi,2025-06-27,Social Media
+CUST01427,Nairobi,2024-10-12,Online
+CUST01428,Mombasa,2025-03-04,Referral
+CUST01429,Nakuru,2025-05-18,Online
+CUST01430,Nairobi,2025-06-08,Social Media
+CUST01431,Kisumu,2024-04-17,Online
+CUST01432,Kisumu,2024-02-20,Walk-in
+CUST01433,Nakuru,2025-06-20,Walk-in
+CUST01434,Nairobi,2024-01-20,Social Media
+CUST01435,Kiambu,2025-02-16,Walk-in
+CUST01436,Nairobi,2024-12-16,Referral
+CUST01437,Nairobi,2024-01-12,Referral
+CUST01438,Uasin Gishu,2025-05-08,Social Media
+CUST01439,Uasin Gishu,2025-05-09,Online
+CUST01440,Mombasa,2024-09-14,Referral
+CUST01441,Kiambu,2025-10-30,Walk-in
+CUST01442,Nairobi,2025-09-29,Online
+CUST01443,Nairobi,2024-02-11,Online
+CUST01444,Mombasa,2025-03-14,Referral
+CUST01445,Kisumu,2025-01-20,Online
+CUST01446,Mombasa,2025-01-19,Walk-in
+CUST01447,Kisumu,2025-06-02,Referral
+CUST01448,Mombasa,2025-01-05,Referral
+CUST01449,Mombasa,2025-07-24,Social Media
+CUST01450,Nairobi,2024-04-07,Referral
+CUST01451,Nakuru,2025-08-03,Walk-in
+CUST01452,Uasin Gishu,2024-10-18,Social Media
+CUST01453,Nakuru,2025-07-16,Walk-in
+CUST01454,Mombasa,2025-01-17,Referral
+CUST01455,Kisumu,2024-12-14,Online
+CUST01456,Mombasa,2024-05-05,Walk-in
+CUST01457,Mombasa,2024-06-29,Social Media
+CUST01458,Nakuru,2024-03-26,Online
+CUST01459,Kiambu,2024-11-22,Online
+CUST01460,Nairobi,2025-03-24,Social Media
+CUST01461,Mombasa,2024-09-20,Walk-in
+CUST01462,Kiambu,2025-05-20,Online
+CUST01463,Mombasa,2025-03-07,Online
+CUST01464,Nakuru,2024-02-27,Online
+CUST01465,Nairobi,2024-12-23,Online
+CUST01466,Mombasa,2024-04-26,Online
+CUST01467,Nairobi,2024-07-16,Online
+CUST01468,Nairobi,2024-05-10,Online
+CUST01469,Mombasa,2025-02-19,Referral
+CUST01470,Nairobi,2024-08-20,Referral
+CUST01471,Nairobi,2025-12-07,Online
+CUST01472,Uasin Gishu,2025-01-03,Online
+CUST01473,Kiambu,2024-08-29,Walk-in
+CUST01474,Nairobi,2024-06-03,Online
+CUST01475,Nairobi,2024-09-18,Online
+CUST01476,Nakuru,2024-03-01,Walk-in
+CUST01477,Kisumu,2024-07-22,Referral
+CUST01478,Mombasa,2024-08-17,Online
+CUST01479,Mombasa,2025-11-18,Referral
+CUST01480,Mombasa,2024-06-09,Social Media
+CUST01481,Mombasa,2025-09-01,Online
+CUST01482,Nairobi,2024-10-13,Walk-in
+CUST01483,Uasin Gishu,2025-09-07,Walk-in
+CUST01484,Uasin Gishu,2025-03-20,Walk-in
+CUST01485,Nairobi,2024-12-01,Walk-in
+CUST01486,Nakuru,2025-05-11,Online
+CUST01487,Nairobi,2024-09-25,Walk-in
+CUST01488,Kiambu,2025-05-04,Referral
+CUST01489,Uasin Gishu,2025-02-27,Walk-in
+CUST01490,Kiambu,2024-10-23,Online
+CUST01491,Nakuru,2025-06-14,Walk-in
+CUST01492,Kisumu,2025-05-17,Walk-in
+CUST01493,Nairobi,2024-07-22,Online
+CUST01494,Nairobi,2025-11-12,Online
+CUST01495,Kiambu,2025-06-09,Walk-in
+CUST01496,Uasin Gishu,2024-04-10,Online
+CUST01497,Kisumu,2024-11-06,Walk-in
+CUST01498,Kisumu,2024-12-30,Social Media
+CUST01499,Uasin Gishu,2025-02-02,Walk-in
+CUST01500,Nairobi,2025-06-02,Social Media
